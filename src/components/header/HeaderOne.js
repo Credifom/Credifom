@@ -1,0 +1,22 @@
+import Logo from "./elements/logo";
+import Navbar from "./elements/navbar/Navbar";
+import HeaderContainer from "container/header/HeaderContainerOne";
+import HeaderConfig from "components/header/elements/config/HeaderConfigOne";
+
+const HeaderOne = () => {
+
+    return (
+        <HeaderContainer
+            logoVersion={'dark'}
+            transparent={true}
+            sticky={true}
+        >
+            <div className="header-flex-right flex-80">
+                <Navbar />
+                <HeaderConfig />
+            </div>
+        </HeaderContainer>
+    );
+};
+
+export default HeaderOne;
