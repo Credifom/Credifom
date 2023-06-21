@@ -7,7 +7,9 @@ const Navbar = ({className}) => {
             <nav className="page_nav">
                 <ul className="mainmenu">
                     <NavbarItem start={0} end={3}/>
-                    <Logo/>
+                </ul>
+                <Logo/>
+                <ul className="mainmenu">
                     <NavbarItem start={3} end={6}/>
                 </ul>
             </nav>

@@ -445,6 +445,12 @@ Section Separation
   }
 }
 
+@for $i from 1 through 100 {
+  .bk-separator--#{$i} {
+    height: 1px*$i;
+  }
+}
+
 .bk-separator--600 {
   height: 600px;
 }

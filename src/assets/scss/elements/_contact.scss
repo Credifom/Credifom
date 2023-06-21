@@ -2,7 +2,109 @@
     Contact Area 
     http://prntscr.com/m3ajf8
 =================================*/
+input[type="range"] {
+  -webkit-appearance: none;
+  height: 16px;
+  border-radius: 100px;
+  background-image: linear-gradient(#ff4500, #ff4500);
+  background-size: 00% 100%;
+  background-repeat: no-repeat;
+  border: transparent;
+}
 
+/* Input Thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  cursor: ew-resize;
+  box-shadow: 0 0 2px 0 #555;
+}
+
+input[type="range"]::-moz-range-thumb {
+  -webkit-appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  cursor: ew-resize;
+  box-shadow: 0 0 2px 0 #555;
+}
+
+input[type="range"]::-ms-thumb {
+  -webkit-appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  cursor: ew-resize;
+  box-shadow: 0 0 2px 0 #555;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: #FFFFFF;
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+  background: #FFFFFF;
+}
+
+input[type="range"]::-ms-thumb:hover {
+  background: #FFFFFF;
+}
+
+/* Input Track */
+input[type=range]::-webkit-slider-runnable-track {
+  -webkit-appearance: none;
+  box-shadow: none;
+  border: none;
+  background: transparent;
+}
+
+input[type=range]::-moz-range-track {
+  -webkit-appearance: none;
+  box-shadow: none;
+  border: none;
+  background: transparent;
+}
+
+input[type="range"]::-ms-track {
+  -webkit-appearance: none;
+  box-shadow: none;
+  border: none;
+  background: transparent;
+}
+
+.request-form {
+  input {
+    background-color: #5D47A8;
+    width: 100%;
+    outline: none;
+
+    &[type="submit"] {
+      padding: 0 41px;
+      height: 55px;
+      line-height: 53px;
+      color: #ffffff;
+      border-color: #0038E3;
+      background-color: #0038E3;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: $bodyFont;
+      border-radius: 6px;
+      -webkit-transition: all .3s cubic-bezier(.645, .045, .355, 1);
+      transition: all .3s cubic-bezier(.645, .045, .355, 1);
+
+      &:hover {
+        -webkit-transform: translateY(-3px);
+        -ms-transform: translateY(-3px);
+        transform: translateY(-3px);
+      }
+    }
+  }
+}
 
 .bg_image--23 {
   background-attachment: fixed;
@@ -171,6 +273,7 @@ Contact Form Style 01
       font-weight: 700;
       font-size: 16px;
       font-family: $heading-font;
+
       @media #{$sm-layout} {
         margin-right: 40px;
         margin-bottom: 27px;
@@ -226,7 +329,6 @@ Contact Form Style 01
     outline: none;
     border: 1px solid #eee;
     border-radius: 0;
-    padding: 3px 20px;
     height: 62px;
 
     &[type="submit"] {
@@ -284,6 +386,7 @@ Contact Form Style 01
     @media #{$lg-layout} {
       padding: 60px 30px 60px;
     }
+
     @media #{$md-layout} {
       padding: 60px 30px 60px;
     }
@@ -427,6 +530,7 @@ Contact Form Style 01
   &.contact-form--5 {
     background: #fff;
     padding: 60px 50px;
+
     @media #{$sm-layout} {
       padding: 60px 13px;
     }
@@ -498,15 +602,3 @@ Contact Form Style 01
   /* Firefox 18- */
   color: #001029;
 }
-
-
-
-
-
-
-
-
-
-
-
-

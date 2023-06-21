@@ -7,7 +7,7 @@ const HeaderOne = () => {
 
     return (
         <HeaderContainer
-            logoVersion={'dark'}
+            logoVersion={'light'}
             transparent={true}
             sticky={true}
         >

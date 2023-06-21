@@ -3,6 +3,10 @@
 =========================================*/
 
 .page_nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
   ul {
     &.mainmenu {
       display: flex;
@@ -35,7 +39,7 @@
             display: inline-block;
             padding: 41px 9px 41px 0;
 
-            > a {
+            >a {
               position: relative;
               overflow: hidden;
               z-index: 1;
@@ -69,7 +73,7 @@
             }
 
             &:hover {
-              > a {
+              >a {
                 span {
                   &::after {
                     width: 100%;
@@ -81,7 +85,7 @@
             }
 
             &.with--drop {
-              > a {
+              >a {
                 position: relative;
                 margin-left: 13px;
                 padding-right: 21px;
@@ -112,18 +116,21 @@
 }
 
 .lg-not-transparent {
+
   // Responsive
-  @media #{$lg-layout}{
+  @media #{$lg-layout} {
     position: fixed !important;
     background-color: $white !important;
     padding-top: 0px !important;
   }
-  @media #{$md-layout}{
+
+  @media #{$md-layout} {
     position: fixed !important;
     background-color: $white !important;
     padding-top: 0px !important;
   }
-  @media #{$sm-layout}{
+
+  @media #{$sm-layout} {
     position: fixed !important;
     background-color: $white !important;
     padding-top: 10px !important;
@@ -201,31 +208,31 @@ header.br_header.header-default.vertical-slide-portfolio {
       }
     }
 
-    .container-fluid {
-      padding-left: 100px;
-      padding-right: 100px;
+    // .container-fluid {
+    //   padding-left: 100px;
+    //   padding-right: 100px;
 
-      @media #{$lg-layout} {
-        padding-left: 50px;
-        padding-right: 50px;
-      }
+    //   @media #{$lg-layout} {
+    //     padding-left: 50px;
+    //     padding-right: 50px;
+    //   }
 
-      @media #{$md-layout} {
-        padding-left: 50px;
-        padding-right: 50px;
-      }
+    //   @media #{$md-layout} {
+    //     padding-left: 50px;
+    //     padding-right: 50px;
+    //   }
 
-      @media #{$sm-layout} {
-        padding-left: 50px;
-        padding-right: 50px;
-      }
+    //   @media #{$sm-layout} {
+    //     padding-left: 50px;
+    //     padding-right: 50px;
+    //   }
 
-      @media #{$small-mobile} {
-        padding-left: 20px;
-        padding-right: 20px;
-      }
+    //   @media #{$small-mobile} {
+    //     padding-left: 20px;
+    //     padding-right: 20px;
+    //   }
 
-    }
+    // }
   }
 
   // Header Transparent
@@ -287,7 +294,7 @@ header.br_header.header-default.vertical-slide-portfolio {
         flex-basis: 50%;
       }
 
-      &.flex-80{
+      &.flex-80 {
         flex-basis: 80%;
       }
 
@@ -403,7 +410,7 @@ header.br_header.header-default.vertical-slide-portfolio {
   .header-right {
     margin: 0 -12px;
 
-    > div {
+    >div {
       margin: 0 12px;
     }
 
@@ -455,8 +462,7 @@ header.br_header.header-default.vertical-slide-portfolio {
                 }
               }
 
-              &.label-1 {
-              }
+              &.label-1 {}
 
               &.with--drop {
                 &::before {
@@ -496,7 +502,8 @@ header.br_header.header-default.vertical-slide-portfolio {
   }
 
 
-  &.black-logo--version, &.dark-logo--version {
+  &.black-logo--version,
+  &.dark-logo--version {
     .mainmenu-wrapper {
       .page_nav {
         ul {
@@ -510,8 +517,7 @@ header.br_header.header-default.vertical-slide-portfolio {
                 }
               }
 
-              &.label-1 {
-              }
+              &.label-1 {}
 
               &.with--drop {
                 &::before {
@@ -587,11 +593,11 @@ header.br_header.header-default.vertical-slide-portfolio {
   justify-content: flex-start;
 }
 
-.header-left--align .mainmenu-wrapper .page_nav ul.mainmenu li.label-1.with--drop > a::before {
+.header-left--align .mainmenu-wrapper .page_nav ul.mainmenu li.label-1.with--drop>a::before {
   display: none;
 }
 
-.header-left--align .mainmenu-wrapper .page_nav ul.mainmenu li.label-1.with--drop > a {
+.header-left--align .mainmenu-wrapper .page_nav ul.mainmenu li.label-1.with--drop>a {
   margin-left: 8px;
   padding-right: 8px;
 }
@@ -601,7 +607,8 @@ header.br_header.header-default.vertical-slide-portfolio {
     Sticky Header Css 
 ================================*/
 
-.black-logo--version, .dark-logo--version {
+.black-logo--version,
+.dark-logo--version {
   &.is-sticky {
     &.sticky {
       background-color: rgba(255, 255, 255, 0.9);
@@ -611,7 +618,7 @@ header.br_header.header-default.vertical-slide-portfolio {
 
 .is-sticky {
   &.sticky {
-    background-color: rgba(0, 0, 0, 0.9);
+    background-color: #483293;
     background-repeat: no-repeat;
     background-position: center center;
     background-attachment: scroll;
@@ -626,7 +633,7 @@ header.br_header.header-default.vertical-slide-portfolio {
     left: 0;
     z-index: 99;
     width: 100%;
-    box-shadow: 0 8px 20px 0 rgba(0, 0, 0, .1);
+    // box-shadow: 0 8px 20px 0 rgba(0, 0, 0, .1);
     -webkit-animation: headerSlideDown .95s ease forwards;
     animation: headerSlideDown .95s ease forwards;
   }
@@ -637,7 +644,7 @@ header.br_header.header-default.vertical-slide-portfolio {
   padding-bottom: 31px;
 }
 
-.is-sticky.sticky .mainmenu-wrapper .page_nav ul.mainmenu li.label-1 > a {
+.is-sticky.sticky .mainmenu-wrapper .page_nav ul.mainmenu li.label-1>a {
   padding-top: 31px;
   padding-bottom: 31px;
 }
@@ -693,6 +700,7 @@ header.br_header.header-default.vertical-slide-portfolio {
       -ms-flex-align: center;
       align-items: center;
       width: 50%;
+
       @media #{$large-mobile} {
         width: 100%;
       }
