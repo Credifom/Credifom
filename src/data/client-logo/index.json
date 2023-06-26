@@ -1,34 +1,34 @@
 [
   {
     "id": 1,
-    "logo": "client-logo-01.png"
+    "logo": "agreement_1.jpg"
   },
   {
     "id": 2,
-    "logo": "client-logo-02.png"
+    "logo": "agreement_2.jpg"
   },
   {
     "id": 3,
-    "logo": "client-logo-03.png"
+    "logo": "agreement_3.jpg"
   },
   {
     "id": 4,
-    "logo": "client-logo-04.png"
+    "logo": "agreement_4.jpg"
   },
   {
     "id": 5,
-    "logo": "client-logo-05.png"
+    "logo": "agreement_5.jpg"
   },
   {
     "id": 6,
-    "logo": "client-logo-06.png"
+    "logo": "agreement_6.jpg"
   },
   {
     "id": 7,
-    "logo": "client-logo-07.png"
+    "logo": "agreement_7.jpg"
   },
   {
     "id": 8,
-    "logo": "client-logo-08.png"
+    "logo": "agreement_8.jpg"
   }
 ]

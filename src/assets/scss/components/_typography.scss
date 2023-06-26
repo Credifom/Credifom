@@ -13,7 +13,7 @@ Typography Area
 .heading {
   color: $heading-color;
   font-family: $bodyFont;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0em;
   line-height: 1.23;
   margin: 0;
@@ -271,7 +271,7 @@ Typography Area
 
 
 h2, .heading-h2 {
-  font-size: 48px;
+  font-size: 46px;
 
   @media #{$lg-layout} {
     br {
@@ -280,7 +280,7 @@ h2, .heading-h2 {
   }
 
   @media #{$laptop-device} {
-    font-size: 36px;
+    font-size: 46px;
   }
 
   @media #{$md-layout} {
@@ -367,7 +367,7 @@ h4 {
 }
 
 .heading-h5 {
-  font-size: 18px;
+  font-size: 24px;
   @media #{$sm-layout} {
     font-size: 16px;
     br {
@@ -414,9 +414,9 @@ p {
     margin-bottom: 0;
     word-wrap: break-word;
     max-width: 100%;
-    font-weight: 500;
+    font-weight: 400;
     line-height: 1.58;
-    font-size: 14px;
+    font-size: 18px;
     font-family: $bodyFont;
     @media #{$sm-layout} {
       br {

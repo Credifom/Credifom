@@ -8,6 +8,7 @@ import CarouselSliderOne from 'container/carousel-slider/CarouselSliderOne'
 import AboutTwo from 'container/about-us/AboutTwo'
 import IconBoxOne from 'container/icon-box/elements/IconBoxOne'
 import FooterOne from 'container/footer/FooterOne'
+import ImageSection from 'container/image-section/ImageSection'
 
 export default function Home() {
 
@@ -31,7 +32,7 @@ export default function Home() {
         />
         <AboutOne/>
         <CarouselSliderOne/>
-        <CarouselSliderOne/>
+        <ImageSection/>
         <AboutTwo/>
         <IconBoxOne/>
         <FooterOne/>

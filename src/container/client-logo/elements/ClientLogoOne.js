@@ -8,15 +8,14 @@ const ClientLogoOne = ({arrows, dots, wrapClasses, variant}) => {
     const [swiper, updateSwiper] = useState(null);
 
     const params = {
-        ...dots && {
-            pagination: {
-                el: '.swiper-pagination',
-                type: 'bullets',
-                clickable: true
-            }
+        autoplay: {
+            delay: 1,
+            disableOnInteraction: false
         },
-        slidesPerView: 1,
+        slidesPerView: 'auto',
+        speed: 4000,
         loop: true,
+        grabCursor: true,
         breakpoints: {
             320: {
                 slidesPerView: 2
@@ -42,11 +41,12 @@ const ClientLogoOne = ({arrows, dots, wrapClasses, variant}) => {
     };
 
     return (
-        <div className={`bk-brand-area bg_color--1 ptb--150 ptb-md--80 ptb-sm--60 ${wrapClasses ? wrapClasses : ""}`}>
+        <div className={`bk-brand-area bg_color--1 pt--120 pt-md--80 pt-sm--60 ${wrapClasses ? wrapClasses : ""}`}>
             <Container>
                 <Row>
                     <Col xs={12}>
                         <div className="brand-wrapper">
+                            <p className='brand-logos-heading'>Convenios actuales</p>
                             <div className={`brand__list brand-default ${variant ? variant : ""}`}>
                                 <SliderSwiper settings={params} reference={updateSwiper}>
                                     {clientLogos.slice(0,6).map(logo => (

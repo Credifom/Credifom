@@ -2,11 +2,76 @@
     About Area 
 ===========================*/
 
-.about-cards-container{
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+.image-section {
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  h2 {
+    position: absolute;
+    top: 63%;
+  }
 }
 
+.about-area-one {
+  .about-inner {
+    h2 {
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 24px;
+    }
+  }
+
+  .about-cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 40px;
+  }
+}
+
+.about-area-two {
+  border-radius: 16px;
+  background: #EBE8FD;
+  height: 638px;
+
+  .about-inner {
+    h2 {
+      margin-bottom: 8px;
+    }
+
+    a.brook-btn.btn-lg-size {
+      width: 394px;
+    }
+  }
+
+  .slick-slider {
+    .slick-track {
+      .slick-slide {
+        .carousel-slider {
+          width: 404px;
+          border-radius: 8px;
+          background: #FFF;
+          display: flex;
+          align-items: center;
+          padding: 16px;
+          margin-bottom: 24px;
+          margin-right: auto;
+          margin-left: auto;
+
+          .content{
+            h5{
+              font-size: 18px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
 
 .brook-about-area {
   &.bg-shape {
@@ -115,5 +180,3 @@
     z-index: 2;
   }
 }
-
-

@@ -1,7 +1,7 @@
 const Copyright = ({className}) => {
     return (
         <p className={className ? className : ''}>
-            © {new Date().getFullYear()} Brook. Made with <i className="fa fa-heart text-danger"/> by <a href="//hasthemes.com" target="_blank" rel="noopener noreferrer">HasThemes.</a>
+            CREDIFOM S.A.P.I de C.V SOFOM E.N.R para su constitución y operación en tal carácter, no requiere de autorización de la Secretaría de Hacienda y Crédito Público, no obstante se encuentra sujeta a la supervisión de la Comisión Nacional Bancaria y de valores, únicamente para efectos de lo dispuesto por el artículo 56 de la Ley General de Organizaciones y Actividades Auxiliares del crédito.
         </p>
     );
 };

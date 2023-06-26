@@ -68,7 +68,7 @@ button {
     }
 
     &.space-between {
-      margin: 5px;
+      margin: 0;
     }
 
     &.with-no-shadow {
@@ -259,9 +259,11 @@ button {
 
     &.btn-lg-size {
       padding: 0 40px;
-      height: 62px;
+      height: 66px;
+      width: 100%;
       line-height: 62px;
-      font-size: 16px;
+      font-size: 22px;
+      font-weight: 700;
     }
 
     &:hover {

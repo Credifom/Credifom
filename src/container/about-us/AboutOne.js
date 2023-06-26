@@ -5,20 +5,20 @@ import iconBoxData from '../../data/icon-box/IconBoxOne.json';
 
 const AboutOne = () => {
     return (
-        <div className="brook-about-area bg_color--1 ptb--120 ptb-md--80 ptb-sm--80">
+        <div className="about-area-one bg_color--1 pt--120 pt-md--80 pt-sm--80">
             <Container>
-                <Row className="align-items-center">
-                    <Col lg={5}>
+                <Row>
+                    <Col lg={4}>
                         <div className="about-inner authentic-about pr--30">
-                            <h3 className="heading heading-h3 heading-font line-height-1-5 wow move-up">
+                            <h2 className="heading heading-h2 heading-font wow move-up">
                                 Créditos de nómina
-                            </h3>
+                            </h2>
 
-                            <div className="bk-separator--40" />
-                            <p className="bk_pra font-20 line-height-1-6 dark-2 heading-font2 wow move-up">
+                            <p className="wow move-up">
                                 Somos una financiera especializada en ofrecer créditos de nómina a trabajadores del sector público
                             </p>
-                            <div className="bk-separator--65" />
+
+                            <div className="bk-separator--40" />
 
                             <Button
                                 type={'link'}
@@ -31,10 +31,10 @@ const AboutOne = () => {
                         </div>
                     </Col>
 
-                    <Col lg={7} className="about-cards-container">
+                    <Col lg={8} className="about-cards-container">
                         {iconBoxData.map(iconbox => (
                             <Col xs={12} key={iconbox.id}>
-                                <IconBoxItemOne data={iconbox} border={false} padding={true} showBtn={false} />
+                                <IconBoxItemOne iconType={"img"} data={iconbox} border={false} padding={true} showBtn={false} />
                             </Col>
                         ))}
                     </Col>

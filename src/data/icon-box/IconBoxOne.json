@@ -1,33 +1,33 @@
 [
   {
     "id": 1,
-    "title": "Modern Design",
-    "content": "Brook embraces a modern look with various enhanced pre-defined page elements.",
-    "iconClass": "ion-ios-eye-outline",
+    "title": "Cobertura",
+    "content": "Contamos con presencia en ocho entidades federativas",
+    "icon": "about_one_icon-1.svg",
     "btnText": "More Details",
     "btnLink": "/"
   },
   {
     "id": 2,
-    "title": "UI/UX Design",
-    "content": "This is the theme for businesses & companies operating in a wide range of areas.",
-    "iconClass": "ion-ios-bookmarks-outline",
+    "title": "Fuerza comercial",
+    "content": "Tenemos una fuerza comercial de más de 500 vendedores",
+    "icon": "about_one_icon-2.svg",
     "btnText": "More Details",
     "btnLink": "/"
   },
   {
     "id": 3,
-    "title": "Creative Design",
-    "content": "Brook is highly responsive thanks to built-in WPBakery Page Builder & Slider Revolution",
-    "iconClass": "ion-ios-browsers-outline",
+    "title": "Convenios",
+    "content": "Hemos establecido convenio con los gobiernos estatales y algunas dependencias federales y municipios",
+    "icon": "about_one_icon-3.svg",
     "btnText": "More Details",
     "btnLink": "/"
   },
   {
     "id": 4,
-    "title": "Creative Design",
-    "content": "Brook is highly responsive thanks to built-in WPBakery Page Builder & Slider Revolution",
-    "iconClass": "ion-ios-browsers-outline",
+    "title": "Experiencia",
+    "content": "Llegamos a más personas en busca de un crédito accesible y confiable",
+    "icon": "about_one_icon-4.svg",
     "btnText": "More Details",
     "btnLink": "/"
   }

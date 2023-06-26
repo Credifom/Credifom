@@ -1,15 +1,16 @@
-import {Container, Row, Col} from 'react-bootstrap';
+import { Container, Row, Col } from 'react-bootstrap';
 import IconBoxItemOne from "components/icon-box/IconBoxItemOne";
-import iconBoxData from '../../../data/icon-box/IconBoxOne.json';
+import iconBoxData from '../../../data/icon-box/IconBoxTwo.json';
 
 const IconBoxOne = () => {
     return (
-        <div className="brook-icon-boxes-area ptb--120 ptb-md--80 ptb-sm--60 bg_color--5">
+        <div className="icon-box-locations ptb--120 ptb-md--80 ptb-sm--60">
             <Container>
-                <Row className="mt--n30">
+                <h2 className='text-center mb--60'>Visítanos en nuestras 4 sucursales</h2>
+                <Row className='row-icon-box-locations'>
                     {iconBoxData.map(iconbox => (
-                        <Col xs={12} md={6} lg={3} key={iconbox.id}>
-                            <IconBoxItemOne data={iconbox} border={false} padding={true} showBtn={true}/>
+                        <Col key={iconbox.id}>
+                            <IconBoxItemOne data={iconbox} border={false} padding={true} showBtn={true} iconType={"img"} />
                         </Col>
                     ))}
                 </Row>

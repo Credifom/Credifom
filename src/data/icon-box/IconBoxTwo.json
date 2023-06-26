@@ -1,26 +1,34 @@
 [
   {
     "id": 1,
-    "title": "Icon box title 01",
-    "content": "Brook embraces a modern look with various enhanced pre-defined page elements.",
-    "icon": "basic_helm.svg",
-    "btnText": "More Details",
-    "btnLink": "/"
+    "title": "CDMX",
+    "content": "Jose María Izazaga 65, Planta Baja Isabel la Católica, Ciudad de México, C.P. 06090",
+    "icon": "location.svg",
+    "btnText": "Llámanos (55) 55311453",
+    "btnLink": "tel:(55)55311453"
   },
   {
     "id": 2,
-    "title": "Icon box title 02",
-    "content": "This is the theme for businesses & companies operating in a wide range of areas.",
-    "icon": "basic_pencil_ruler.svg",
-    "btnText": "More Details",
-    "btnLink": "/"
+    "title": "Toluca",
+    "content": "Calle Allende Sur número 106, colonia Centro, Toluca Estado de México C.P. 50000",
+    "icon": "location.svg",
+    "btnText": "Llámanos (55) 55311453",
+    "btnLink": "tel:(55)55311453"
   },
   {
     "id": 3,
-    "title": "Icon box title 03",
-    "content": "Brook is highly responsive thanks to built-in WPBakery Page Builder & Slider Revolution",
-    "icon": "basic_tablet.svg",
-    "btnText": "More Details",
+    "title": "Ensenada",
+    "content": "Jose María Izazaga 65, Planta Baja Isabel la Católica, Ciudad de México, C.P. 06090",
+    "icon": "location.svg",
+    "btnText": "Llámanos (646) 5961824",
+    "btnLink": "tel:(646)5961824"
+  },
+  {
+    "id": 4,
+    "title": "Tabasco",
+    "content": "Av. Paseo Tabasco 114, Local 4, Col. Centro Delegacional 1, Centro, Tabasco, C.P. 86077",
+    "icon": "location.svg",
+    "btnText": "Llámanos",
     "btnLink": "/"
   }
 ]

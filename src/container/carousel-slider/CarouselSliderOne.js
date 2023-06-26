@@ -1,61 +1,69 @@
-import {Container, Row, Col} from 'react-bootstrap'
+import { Container, Row, Col } from 'react-bootstrap'
 import SlickSlider from "components/slick";
 import CarouselSliderItem from "components/carousel-slider";
-import carouselSliderData from '../../data/carousel-slider';
+import carouselSliderData from '../../data/carousel-slider/CarouselSliderOne.json';
+import carouselSliderDataTwo from '../../data/carousel-slider/CarouselSliderTwo.json';
+
 
 const CarouselSliderOne = () => {
 
-    const NextArrow = ({className, onClick}) => {
+    const NextArrow = ({ className, onClick }) => {
         return (
             <button className={`slick-btn ${className}`} onClick={onClick}>
-                <i className="fa fa-angle-right"/>
+                <i className="fa fa-angle-right" />
             </button>
         );
     };
 
-    const PrevArrow = ({className, onClick}) => {
+    const PrevArrow = ({ className, onClick }) => {
         return (
             <button className={`slick-btn ${className}`} onClick={onClick}>
-                <i className="fa fa-angle-left"/>
+                <i className="fa fa-angle-left" />
             </button>
         );
     };
 
     const settings = {
-        slidesToShow: 3,
-        nextArrow: <NextArrow/>,
-        prevArrow: <PrevArrow/>,
-        dots: true,
-        responsive: [
-            {
-                "breakpoint": 801,
-                "settings": {
-                    slidesToShow: 2
-                }
-            },
-            {
-                "breakpoint": 577,
-                "settings": {
-                    slidesToShow: 1
-                }
-            }
-        ]
+        variableWidth: true,
+        dots: false,
+        arrows: false,
+        infinite: true,
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        autoplay: true,
+        speed: 4000,
+        autoplaySpeed: 4000,
+        cssEase: "linear",
+        pauseOnHover:false
+        
     };
 
     return (
-        <div className="bk-carousel-slider bg_color--1 section-separator-with--border ptb--150 slick-arrow-hover ptb-md--80 ptb-sm--60">
+        <div className="carousel-slider-entities bg_color--1 section-separator-with--border pt--150 pt-md--80 pt-sm--60">
             <Container>
                 <Row>
-                    <Col xs={12} className="pb--60">
+                    <h2 className='text-center mb--60'>Estamos presentes en estas entidades</h2>
+                    <Col xs={12} className="pb--40">
                         <SlickSlider settings={settings}
-                                     classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
+                            classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
                             {carouselSliderData.map(carousel => (
                                 <CarouselSliderItem
                                     key={carousel.id}
                                     center={false}
                                     title={carousel.title}
-                                    content={carousel.content}
-                                    thumb={carousel.thumb}
+                                />
+                            ))}
+                        </SlickSlider>
+                    </Col>
+
+                    <Col xs={12}>
+                        <SlickSlider settings={settings}
+                            classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
+                            {carouselSliderDataTwo.map(carousel => (
+                                <CarouselSliderItem
+                                    key={carousel.id}
+                                    center={false}
+                                    title={carousel.title}
                                 />
                             ))}
                         </SlickSlider>

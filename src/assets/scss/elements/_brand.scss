@@ -2,6 +2,24 @@
     Brand Area
 ==========================*/
 
+.brand__list {
+  .swiper-container {
+    overflow: visible;
+
+    .swiper-wrapper {
+      transition-timing-function: linear;
+    }
+  }
+}
+
+.brand-logos-heading {
+  color: #483293;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
 .brook-brand-area {
   &.bg-shape {
     background-image: url(../../img/slider/revolution/slider-4.png);
@@ -25,11 +43,11 @@
 
     a {
       img {
-        -webkit-filter: grayscale(100%);
-        filter: grayscale(100%);
-        opacity: .3;
-        -webkit-transition: all .3s linear;
-        transition: all .3s linear;
+        // -webkit-filter: grayscale(100%);
+        // filter: grayscale(100%);
+        // opacity: .3;
+        // -webkit-transition: all .3s linear;
+        // transition: all .3s linear;
         display: inline-block;
       }
 
@@ -54,6 +72,7 @@
     grid-template-columns: repeat(3, 1fr);
     display: -ms-grid;
     display: grid;
+
     @media #{$large-mobile} {
       grid-template-columns: repeat(1, 1fr);
     }
@@ -103,7 +122,8 @@
       margin-top: 50px;
     }
 
-    &-next, &-prev {
+    &-next,
+    &-prev {
       border: none;
       font-size: 30px;
       color: $headings-color;
@@ -230,4 +250,3 @@
     }
   }
 }
-

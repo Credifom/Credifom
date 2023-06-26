@@ -2,6 +2,28 @@
     Custom Carousel Area 
 ===========================*/
 
+.carousel-vertical-container{
+  position: absolute;
+  right: 0;
+
+  .slick-list{
+    height: 638px !important;
+  }
+}
+
+.carousel-slider-entities {
+  .slick-list {
+    overflow: visible;
+    .carousel-slider {
+      display: flex;
+      justify-content: center;
+      border-radius: 8px;
+      background: #EBE8FD;
+      padding: 16px;
+    }
+  }
+}
+
 /*-- Hero Item --*/
 .hero-item {
   width: 100%;
@@ -14,17 +36,21 @@
   background-repeat: no-repeat;
   background-position: center center;
   z-index: 1;
+
   // Responsive
-  @media #{$laptop-device}{
+  @media #{$laptop-device} {
     height: 650px;
   }
-  @media #{$lg-layout}{
+
+  @media #{$lg-layout} {
     height: 500px;
   }
-  @media #{$md-layout}{
+
+  @media #{$md-layout} {
     height: 450px;
   }
-  @media #{$sm-layout}{
+
+  @media #{$sm-layout} {
     height: 350px;
   }
 }
@@ -49,7 +75,7 @@
   }
 
   // All Element Selector
-  & > * {
+  &>* {
     animation-duration: 1s;
     animation-fill-mode: both;
     animation-name: fadeOutUp;
@@ -64,19 +90,22 @@
     margin-bottom: 20px;
 
     // Responsive
-    @media #{$laptop-device}{
+    @media #{$laptop-device} {
       font-size: 15px;
       line-height: 28px;
     }
-    @media #{$lg-layout}{
+
+    @media #{$lg-layout} {
       font-size: 17px;
       line-height: 32px;
     }
-    @media #{$md-layout}{
+
+    @media #{$md-layout} {
       font-size: 16px;
       line-height: 33px
     }
-    @media #{$sm-layout}{
+
+    @media #{$sm-layout} {
       font-size: 12px;
       line-height: 24px;
     }
@@ -90,30 +119,30 @@
     margin-bottom: 30px;
 
     // Responsive
-    @media #{$laptop-device}{
+    @media #{$laptop-device} {
       font-size: 68px;
       line-height: 76px;
     }
-    @media #{$lg-layout}{
+
+    @media #{$lg-layout} {
       font-size: 58px;
       line-height: 65px;
     }
-    @media #{$md-layout}{
+
+    @media #{$md-layout} {
       font-size: 44px;
       line-height: 49px;
     }
-    @media #{$sm-layout}{
+
+    @media #{$sm-layout} {
       font-size: 33px;
       line-height: 37px;
     }
   }
 
-  & p {
+  & p {}
 
-  }
-
-  & .btn {
-  }
+  & .btn {}
 }
 
 /*-- Slide Content In Animation --*/
@@ -123,7 +152,7 @@
   & .hero-content-2 {
 
     // All Element Selector
-    & > * {
+    &>* {
       animation-name: fadeInUp;
 
       // Child Selector
@@ -164,18 +193,17 @@
   }
 
   .content {
-    padding: 0 30px 0 0;
+    padding: 0 0 0 16px;
 
     .spacing {
       height: 28px;
     }
 
     h5 {
-      font-size: 18px;
-      margin-bottom: 14px;
-      font-weight: 600;
+      color: #000;
+      font-weight: 400;
       font-family: $bodyFont;
-      line-height: 1.23;
+      line-height: inherit;
     }
 
     p {
@@ -188,13 +216,3 @@
     }
   }
 }
-
-
-
-
-
-
-
-
-
-

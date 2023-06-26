@@ -3,11 +3,11 @@ import Image from "next/image";
 const IconBoxItemOne = ({data, border, padding, iconType, className, showBtn}) => {
     return (
         <div
-            className={`${className} icon-box mt--30 text-center ${border ? '' : 'no-border'} ${!border && padding ? 'with-padding' : ''}`}>
+            className={`${className} icon-box ${border ? '' : 'no-border'} ${!border && padding ? 'with-padding' : ''}`}>
             <div className="inner">
                 <div className="icon">
                     {iconType === 'img' ? (
-                        <Image src={'assets/img/' + data.icon} alt={data.title}/>
+                        <Image src={'/img/icons/' + data.icon} width={90} height={90} alt={data.title}/>
                     ) : (
                         <i className={data.iconClass}/>
                     )}

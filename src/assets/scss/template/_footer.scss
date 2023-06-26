@@ -1,6 +1,71 @@
 /*-----------------------------
  * Footer Area
 --------------------------------*/
+.page-footer {
+  background-color: $theme-color;
+
+  .footer-inner {
+    h1 {
+      padding-bottom: 16px;
+    }
+
+    p {
+      color: #9C8ECD;
+      font-size: 24px;
+    }
+  }
+
+  .request-form {
+    .question {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+
+      p {
+        color: #FFF;
+        font-size: 18px;
+      }
+    }
+
+    .range-text {
+      display: flex;
+      justify-content: space-between;
+
+      p {
+        color: #9C8ECD;
+        font-size: 16px;
+      }
+    }
+
+    input {
+      background-color: #5D47A8;
+      width: 100%;
+      outline: none;
+      margin-bottom: 12px;
+
+      &[type="submit"] {
+        padding: 0 41px;
+        height: 66px;
+        line-height: 63px;
+        color: #483293;
+        border-color: #FCB62D;
+        background: #FCB62D;
+        font-size: 22px;
+        font-weight: 700;
+        font-family: $bodyFont;
+        border-radius: 6px;
+        -webkit-transition: all .3s cubic-bezier(.645, .045, .355, 1);
+        transition: all .3s cubic-bezier(.645, .045, .355, 1);
+
+        &:hover {
+          -webkit-transform: translateY(-3px);
+          -ms-transform: translateY(-3px);
+          transform: translateY(-3px);
+        }
+      }
+    }
+  }
+}
 
 /* Footer Widget */
 .footer-widget {
@@ -109,7 +174,7 @@
   .instagram-grid-wrap {
     display: -ms-grid;
     display: grid;
-    grid-template-columns: repeat( 3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     grid-column-gap: 10px;
     grid-row-gap: 10px;
   }
@@ -235,6 +300,10 @@
 
 
 .copyright {
+  padding-top: 32px;
+  padding-bottom: 60px;
+  border-top: 1px solid #534194;
+
   .copyright-left,
   .copyright-right {
     ul {
@@ -291,11 +360,10 @@
   .copyright-right {
     p {
       margin: 0;
-      font-size: 14px;
-      font-weight: 500;
-      line-height: 2;
+      color: #7262AA;
+      font-size: 16px;
+      font-weight: 400;
       font-family: $heading-font;
-      color: #ffffff;
     }
 
   }
@@ -377,9 +445,9 @@
     }
   }
 
-  .hvr-theme-color{
-    a{
-      &:hover{
+  .hvr-theme-color {
+    a {
+      &:hover {
         color: $theme-color;
       }
     }
@@ -431,6 +499,7 @@ Extra Footer
     position: fixed;
     bottom: 200px;
     right: 0;
+
     @media #{$sm-layout} {
       position: static;
       background: transparent;
@@ -440,18 +509,10 @@ Extra Footer
 
     p.bk_pra.heading-font {
       transform: rotate(90deg);
+
       @media #{$sm-layout} {
         transform: rotate(0deg);
       }
     }
   }
 }
-
-
-
-
-
-
-
-
-

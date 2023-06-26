@@ -5,7 +5,8 @@ import { useEffect } from "react";
 const ContactFormOne = () => {
 
     useEffect(() => {
-        const rangeInputs = document.querySelectorAll('input[type="range"]')
+        const rangeInputOne = document.getElementById('input-range')
+        const rangeInputTwo = document.getElementById('input-range2')
 
         const handleInputChange = (e) => {
             let target = e.target
@@ -19,9 +20,20 @@ const ContactFormOne = () => {
             target.style.backgroundSize = (val - min) * 100 / (max - min) + '% 100%'
         }
 
-        rangeInputs.forEach(input => {
-            input.addEventListener('input', handleInputChange)
-        })
+        const handleInputChangeTwo = (e) => {
+            let target = e.target
+            if (e.target.type !== 'range') {
+                target = document.getElementById('input-range2')
+            }
+            const min = target.min
+            const max = target.max
+            const val = target.value
+
+            target.style.backgroundSize = (val - min) * 100 / (max - min) + '% 100%'
+        }
+
+        rangeInputOne.addEventListener('input', handleInputChange)
+        rangeInputTwo.addEventListener('input', handleInputChangeTwo)
     }, [])
 
     return (
@@ -29,18 +41,46 @@ const ContactFormOne = () => {
             <form>
                 <Row>
                     <Col xs={12}>
+                        <div className="question">
+                            <p>¿Cuánto dinero necesitas?</p>
+                            <p id="rangeValue">$0</p>
+                        </div>
                         <div className="slider">
-                            <input id="input-range" type="range" min="0" max="100" defaultValue="0" onInput={() => rangeValue.innerText = document.getElementById("input-range").value} />
-                            <p id="rangeValue">0</p>
+                            <input id="input-range" type="range" min="0" max="100" defaultValue="0" onInput={() => rangeValue.innerText = "$" + document.getElementById("input-range").value} />
+                            <div className="range-text">
+                                <p>$2,000</p>
+                                <p>$300,000</p>
+                            </div>
                         </div>
                     </Col>
 
-                    <Col xs={12} className="mt--30 text-center">
+                    <div className="bk-separator--40"/>
+
+                    <Col xs={12}>
+                        <div className="question">
+                            <p>¿En cuántas quincenas quieres pagar?</p>
+                            <p id="rangeValue2">0 quincenas</p>
+                        </div>
+                        <div className="slider">
+                            <input id="input-range2" type="range" min="0" max="104" defaultValue="0" onInput={() => {rangeValue2.innerText = document.getElementById("input-range2").value + " quincenas"}} />
+                            <div className="range-text">
+                                <p>0</p>
+                                <p>26</p>
+                                <p>52</p>
+                                <p>78</p>
+                                <p>104</p>
+                            </div>
+                        </div>
+                    </Col>
+
+                    <div className="bk-separator--40"/>
+
+                    <Col xs={12} className="text-center">
                         <Input
                             id={'submit_btn'}
                             name={'submit_btn'}
                             type={'submit'}
-                            value={'Send Message'}
+                            value={'Solicitar crédito'}
                             className=""
                         />
                     </Col>

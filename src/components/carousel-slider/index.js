@@ -1,17 +1,21 @@
 import Image from "next/image";
+import thumb from "../../../public/img/icons/check.svg"
 
-const CarouselSliderItem = ({center, title, content, thumb}) => {
+const CarouselSliderItem = ({center, title, icon}) => {
     return (
         <div className={`carousel-slider ${center ? "text-center" : 'text-left'}`}>
             {thumb && (
                 <div className="thumb">
-                    <Image src={require('assets/img/carousel/' + thumb)} alt="Carousel"/>
+                {
+                    icon ? 
+                    <Image src={"/img/icons/"+icon} width={60} height={60} alt="Carousel"/>
+                    :
+                    <Image src={'/img/icons/check.svg'} width={40} height={40} alt="Carousel"/>
+                }
                 </div>
             )}
             <div className="content">
-                <div className="spacing"/>
                 <h5>{title}</h5>
-                <p>{content}</p>
             </div>
         </div>
     );

@@ -1,6 +1,6 @@
 //===== Colors =====//
 
-$theme-color: #0038E3;
+$theme-color: #483293;
 $theme-color-2: #0069FF;
 
 $secondary-color: #FF5EE1;
@@ -22,7 +22,7 @@ $red-color: #F0263F;
 $tarkis-color: #19D2A8;
 $purple-color: #B013FE;
 $purple-color-2: #AC61EE;
-$bodyColor: #333333;
+$bodyColor: #000;
 $heading-color: #483293;
 $bg-grey: #f5f5f5;
 $border-color: #eee;
@@ -90,16 +90,16 @@ $colorList: $color-1, $color-2, $color-3, $color-4, $color-5, $color-6, $color-7
 
 
 //===== Line Height =====//
-$body-line-height: 24px;
+$body-line-height: inherit;
 $placeholder-color: #333;
 
 //==== Font size =====//
 $bodyFontSize: 24px;
-$h1: 42px;
-$h2: 30px;
+$h1: 48px;
+$h2: 46px;
 $h3: 26px;
 $h4: 22px;
-$h5: 18px;
+$h5: 24px;
 $h6: 14px;
 
 

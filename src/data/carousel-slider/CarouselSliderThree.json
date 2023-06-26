@@ -1,0 +1,32 @@
+[
+    {
+      "id": 1,
+      "title": "Cuotas fijas",
+      "icon":"icon_vertical-1.svg"
+    },
+    {
+      "id": 2,
+      "title": "Sin garantías ni aval",
+      "icon":"icon_vertical-2.svg"
+    },
+    {
+      "id": 3,
+      "title": "Tasas de interés competitivas",
+      "icon":"icon_vertical-3.svg"
+    },
+    {
+      "id": 4,
+      "title": "Flexibilidad en plazo de pago",
+      "icon":"icon_vertical-4.svg"
+    },
+    {
+      "id": 5,
+      "title": "Proceso rápido y sencillo",
+      "icon":"icon_vertical-5.svg"
+    },
+    {
+      "id": 6,
+      "title": "Ajustado a tus necesidades",
+      "icon":"icon_vertical-6.svg"
+    }
+  ]

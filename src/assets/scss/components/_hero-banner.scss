@@ -1,7 +1,84 @@
 .hero-banner{
   background-color: #483293;
 
+  .card-hero-image{
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+
+    img{
+      margin-right: 20px;
+    }
+
+    .inner{
+
+      p{
+        color: #483293;
+        font-size: 15px;
+      }
+    }
+  }
+
   .hero-inner{
+
+    .request-form {
+      .question {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+    
+        p {
+          color: #FFF;
+          font-size: 18px;
+        }
+      }
+    
+      .range-text {
+        display: flex;
+        justify-content: space-between;
+    
+        p {
+          color: #9C8ECD;
+          font-size: 16px;
+        }
+      }
+    
+      input {
+        background-color: #5D47A8;
+        width: 100%;
+        outline: none;
+        margin-bottom: 12px;
+    
+        &[type="submit"] {
+          padding: 0 41px;
+          height: 66px;
+          line-height: 63px;
+          color: #483293;
+          border-color: #FCB62D;
+          background: #FCB62D;
+          font-size: 22px;  
+          font-weight: 700;
+          font-family: $bodyFont;
+          border-radius: 6px;
+          -webkit-transition: all .3s cubic-bezier(.645, .045, .355, 1);
+          transition: all .3s cubic-bezier(.645, .045, .355, 1);
+    
+          &:hover {
+            -webkit-transform: translateY(-3px);
+            -ms-transform: translateY(-3px);
+            transform: translateY(-3px);
+          }
+        }
+      }
+    }
+
     .heading{
       color: #fff;
 
@@ -12,6 +89,7 @@
 
     p{
       color: #9C8ECD;
+      line-height: 1.23;
     }
 
     .heading-h5{
