@@ -8,7 +8,7 @@ import Image from 'next/image';
 
 const HeroBannerOne = () => {
     return (
-        <div className="hero-banner bg_color--1 ptb--120 ptb-md--80 ptb-sm--80">
+        <div className="hero-banner bg_color--1 pt--120 pb--60 pt-md--80 pt-sm--80" id='nosotros'>
             <Container>
                 <Row>
                     <Col lg={5} className='pt--60'>

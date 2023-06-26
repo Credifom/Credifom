@@ -2,42 +2,42 @@
   {
     "id": 1,
     "title": "Nosotros",
-    "link": "/",
+    "link": "/#nosotros",
     "subMenu": false,
     "megaMenu": false
   },
   {
     "id": 2,
     "title": "Descuento de nómina",
-    "link": "/",
+    "link": "/#descuento",
     "subMenu": false,
     "megaMenu": false
   },
   {
     "id": 3,
     "title": "Proceso",
-    "link": "/nosotros",
+    "link": "/#proceso",
     "subMenu": false,
     "megaMenu": false
   },
   {
     "id": 4,
     "title": "Sucursales",
-    "link": "/clientes",
+    "link": "/#sucursales",
     "subMenu": false,
     "megaMenu": false
   },
   {
     "id": 5,
     "title": "Educación Financiera",
-    "link": "/envio",
+    "link": "/#educacion",
     "subMenu": false,
     "megaMenu": false
   },
   {
     "id": 6,
     "title": "Contacto",
-    "link": "/envio",
+    "link": "/#contacto",
     "subMenu": false,
     "megaMenu": false
   }

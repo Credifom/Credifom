@@ -17,6 +17,7 @@ const AboutTwo = () => {
         autoplaySpeed: 4000,
         cssEase: "linear",
         vertical: true,
+
         pauseOnHover:false
         
     };
@@ -24,7 +25,7 @@ const AboutTwo = () => {
     return (
         <div className="about-area-two bg_color--1 mt--120 mt-md--80 mt-sm--80 ptb--90 ptb-md--80 ptb-sm--80">
             <Container>
-                <Row className="align-items-center position-relative">
+                <Row className="align-items-center">
                     <Col lg={6}>
                         <div className="about-inner authentic-about pr--30">
                             <h2 className="heading heading-h2 wow move-up">
