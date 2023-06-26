@@ -2,6 +2,12 @@ import Head from 'next/head'
 import LayoutDefault from 'layouts/LayoutDefault'
 import HeaderOne from 'components/header/HeaderOne'
 import HeroBannerOne from 'container/hero-banner/HeroBannerOne'
+import AboutOne from 'container/about-us/AboutOne'
+import ClientLogoOne from 'container/client-logo/elements/ClientLogoOne'
+import CarouselSliderOne from 'container/carousel-slider/CarouselSliderOne'
+import AboutTwo from 'container/about-us/AboutTwo'
+import IconBoxOne from 'container/icon-box/elements/IconBoxOne'
+import FooterOne from 'container/footer/FooterOne'
 
 export default function Home() {
 
@@ -17,6 +23,18 @@ export default function Home() {
       <LayoutDefault className="template-color-1 template-font-1 bg_color--1">
         <HeaderOne />
         <HeroBannerOne />
+        <ClientLogoOne
+          arrows={true}
+          dots={true}
+          variant="brand-style--1"
+          wrapClasses="section-separator-with--border"
+        />
+        <AboutOne/>
+        <CarouselSliderOne/>
+        <CarouselSliderOne/>
+        <AboutTwo/>
+        <IconBoxOne/>
+        <FooterOne/>
       </LayoutDefault>
     </>
   )

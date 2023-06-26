@@ -1,0 +1,13 @@
+import Image from "next/image";
+
+const ClientLogoItemOne = ({clientLogo, slideClass}) => {
+    return (
+        <div className={`brand ${slideClass && slideClass}`}>
+            <a href={process.env.PUBLIC_URL + "/"}>
+                <Image src={require('assets/img/testimonial/client-2/' + clientLogo)} alt="Client Logo"/>
+            </a>
+        </div>
+    );
+};
+
+export default ClientLogoItemOne;

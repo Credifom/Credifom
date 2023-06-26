@@ -2,6 +2,11 @@
     About Area 
 ===========================*/
 
+.about-cards-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
 
 .brook-about-area {
   &.bg-shape {
