@@ -23,8 +23,8 @@ const AboutTwo = () => {
     };
 
     return (
-        <div className="about-area-two bg_color--1 mt--120 mt-md--80 mt-sm--80 ptb--90 ptb-md--80 ptb-sm--80">
-            <Container>
+        <div className="about-area-two bg_color--1 mt--120 mt-md--80 mt-sm--80 ptb--90 ptb-md--80 ptb-sm--80"  id="descuentoDeNomina" style={{scrollMarginTop:"80px"}}>
+            <Container className='position-relative'>
                 <Row className="align-items-center">
                     <Col lg={6}>
                         <div className="about-inner authentic-about pr--30">

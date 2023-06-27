@@ -8,7 +8,7 @@ const NavbarItem = ({start, end}) => {
         navbarData.slice(start, end).map(navbar => (
             <li key={navbar.id}
                 className={`label-1 ${navbar.megaMenu || navbar.subMenu ? 'with--drop' : ''} ${navbar.megaMenu ? 'slide--megamenu' : ''} ${navbar.subMenu ? 'slide-dropdown' : ''}`}>
-                <Link href={`${navbar.link}`}><span>{navbar.title}</span></Link>
+                <Link href={`#${navbar.link}`} ><span data-to-scrollspy-id={`${navbar.link}`}>{navbar.title}</span></Link>
                 {navbar.subMenu ? (
                     <ul className="dropdown__menu">
                         {navbar.subMenu.lists.map(subItem => (

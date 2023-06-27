@@ -6,7 +6,7 @@ import ContactFormTwo from 'components/forms/ContactFormTwo';
 const FooterOne = () => {
     return (
         <footer
-            className="page-footer pl--150 pr--150 pl_lp--70 pr_lp--70 pl_lg--70 pr_lg--70 pl_md--50 pr_md--50 pl_sm--30 pr_sm--30">
+            className="page-footer pl--150 pr--150 pl_lp--70 pr_lp--70 pl_lg--70 pr_lg--70 pl_md--50 pr_md--50 pl_sm--30 pr_sm--30" id="contacto" style={{scrollMarginTop:"40px"}}>
             <div className="footer-inner pt--120 pb--90 pt_md--90 pt_sm--90 pb_md--30 pb_sm--20">
                 <Row>
                     <Col lg={6}>

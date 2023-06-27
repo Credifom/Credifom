@@ -9,6 +9,8 @@ import AboutTwo from 'container/about-us/AboutTwo'
 import IconBoxOne from 'container/icon-box/elements/IconBoxOne'
 import FooterOne from 'container/footer/FooterOne'
 import ImageSection from 'container/image-section/ImageSection'
+import ScrollSpy from "react-ui-scrollspy";
+
 
 export default function Home() {
 
@@ -23,19 +25,22 @@ export default function Home() {
 
       <LayoutDefault className="template-color-1 template-font-1 bg_color--1">
         <HeaderOne />
-        <HeroBannerOne />
-        <ClientLogoOne
-          arrows={true}
-          dots={true}
-          variant="brand-style--1"
-          wrapClasses="section-separator-with--border"
-        />
-        <AboutOne/>
-        <CarouselSliderOne/>
-        <ImageSection/>
-        <AboutTwo/>
-        <IconBoxOne/>
-        <FooterOne/>
+        <ScrollSpy>
+          <HeroBannerOne />
+          <ClientLogoOne
+            arrows={true}
+            dots={true}
+            variant="brand-style--1"
+            wrapClasses="section-separator-with--border"
+          />
+          <AboutOne />
+          <CarouselSliderOne />
+          <ImageSection />
+          <AboutTwo />
+          <IconBoxOne />
+          <FooterOne />
+        </ScrollSpy>
+
       </LayoutDefault>
     </>
   )
