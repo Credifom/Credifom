@@ -636,6 +636,12 @@ header.br_header.header-default.vertical-slide-portfolio {
     // box-shadow: 0 8px 20px 0 rgba(0, 0, 0, .1);
     -webkit-animation: headerSlideDown .95s ease forwards;
     animation: headerSlideDown .95s ease forwards;
+
+    @media #{$sm-layout} {
+      padding-top: 14px;
+      padding-bottom: 14px;
+      padding-right: 20px;
+    }
   }
 }
 

@@ -25,21 +25,19 @@ export default function Home() {
 
       <LayoutDefault className="template-color-1 template-font-1 bg_color--1">
         <HeaderOne />
-        <ScrollSpy>
-          <HeroBannerOne />
-          <ClientLogoOne
-            arrows={true}
-            dots={true}
-            variant="brand-style--1"
-            wrapClasses="section-separator-with--border"
-          />
-          <AboutOne />
-          <CarouselSliderOne />
-          <ImageSection />
-          <AboutTwo />
-          <IconBoxOne />
-          <FooterOne />
-        </ScrollSpy>
+        <HeroBannerOne />
+        <ClientLogoOne
+          arrows={false}
+          dots={false}
+          variant="brand-style--1"
+          wrapClasses="section-separator-with--border"
+        />
+        <AboutOne />
+        <CarouselSliderOne />
+        <ImageSection />
+        <AboutTwo />
+        <IconBoxOne />
+        <FooterOne />
 
       </LayoutDefault>
     </>

@@ -4,8 +4,8 @@ import iconBoxData from '../../../data/icon-box/IconBoxTwo.json';
 
 const IconBoxOne = () => {
     return (
-        <div className="icon-box-locations ptb--120 ptb-md--80 ptb-sm--60" id="sucursales" style={{scrollMarginTop:"40px"}}>
-            <Container>
+        <div className="icon-box-locations ptb--120 ptb-md--80 ptb-sm--80" id="sucursales" style={{scrollMarginTop:"40px"}}>
+            <Container fluid="sm">
                 <h2 className='text-center mb--60'>Visítanos en nuestras 4 sucursales</h2>
                 <Row className='row-icon-box-locations'>
                     {iconBoxData.map(iconbox => (

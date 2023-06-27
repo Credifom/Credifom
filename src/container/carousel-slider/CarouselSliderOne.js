@@ -34,13 +34,32 @@ const CarouselSliderOne = () => {
         speed: 4000,
         autoplaySpeed: 4000,
         cssEase: "linear",
-        pauseOnHover:false
+        pauseOnHover:false,
+
+        responsive:[
+            {
+                "breakpoint": 801,
+                "settings": {
+                    arrows: false,
+                    variableWidth: false,
+                    slidesToShow: 1
+                }
+            },
+            {
+                "breakpoint": 577,
+                "settings": {
+                    arrows: false,
+                    variableWidth: false,
+                    slidesToShow: 1
+                }
+            }
+        ]
         
     };
 
     return (
-        <div className="carousel-slider-entities bg_color--1 section-separator-with--border pt--150 pt-md--80 pt-sm--60">
-            <Container>
+        <div className="carousel-slider-entities bg_color--1 section-separator-with--border pt--150 pt_md--80 pt_sm--80">
+            <Container fluid="sm">
                 <Row>
                     <h2 className='text-center mb--60'>Estamos presentes en estas entidades</h2>
                     <Col xs={12} className="pb--40">

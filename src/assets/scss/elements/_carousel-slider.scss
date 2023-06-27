@@ -2,19 +2,29 @@
     Custom Carousel Area 
 ===========================*/
 
-.carousel-vertical-container{
+.carousel-vertical-container {
   position: absolute;
   right: 0;
   top: -90px;
 
-  .slick-list{
+  @media #{$sm-layout} {
+    position: static;
+  }
+
+  .slick-list {
     height: 638px !important;
+
+
+    @media #{$sm-layout} {
+      height: auto !important;
+    }
   }
 }
 
 .carousel-slider-entities {
   .slick-list {
     overflow: visible;
+
     .carousel-slider {
       display: flex;
       justify-content: center;

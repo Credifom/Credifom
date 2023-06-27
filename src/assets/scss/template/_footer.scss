@@ -24,6 +24,11 @@
       p {
         color: #FFF;
         font-size: 18px;
+
+        @media #{$sm-layout} {
+          font-size: 14px;
+        }
+        
       }
     }
 

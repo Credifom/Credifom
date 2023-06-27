@@ -18,16 +18,34 @@ const AboutTwo = () => {
         cssEase: "linear",
         vertical: true,
 
-        pauseOnHover:false
+        pauseOnHover:false,
+
+        responsive:[
+            {
+                "breakpoint": 801,
+                "settings": {
+                    slidesToShow: 2,
+                    arrows: false,
+                }
+            },
+            {
+                "breakpoint": 577,
+                "settings": {
+                    vertical: false,
+                    slidesToShow: 1,
+                    arrows: false,
+                }
+            }
+        ]
         
     };
 
     return (
-        <div className="about-area-two bg_color--1 mt--120 mt-md--80 mt-sm--80 ptb--90 ptb-md--80 ptb-sm--80"  id="descuentoDeNomina" style={{scrollMarginTop:"80px"}}>
-            <Container className='position-relative'>
+        <div className="about-area-two bg_color--1 mt--120 mt_md--80 mt_sm--80 ptb--90 ptb-md--80 ptb-sm--80"  id="descuentoDeNomina" style={{scrollMarginTop:"80px"}}>
+            <Container className='position-relative' fluid="sm">
                 <Row className="align-items-center">
                     <Col lg={6}>
-                        <div className="about-inner authentic-about pr--30">
+                        <div className="about-inner authentic-about">
                             <h2 className="heading heading-h2 wow move-up">
                                 Descuento de nómina
                             </h2>
@@ -51,7 +69,7 @@ const AboutTwo = () => {
                         </div>
                     </Col>
 
-                    <Col lg={6} className="carousel-vertical-container">
+                    <Col lg={6} className="carousel-vertical-container pt_sm--40">
                         <SlickSlider settings={settings}
                             classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
                             {carouselSliderData.map(carousel => (

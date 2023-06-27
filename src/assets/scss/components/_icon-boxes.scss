@@ -6,6 +6,10 @@
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr;
   grid-gap: 31px;
+
+  @media #{$sm-layout} {
+    grid-template-columns: 1fr;
+  }
 }
 
 .icon-box-locations {

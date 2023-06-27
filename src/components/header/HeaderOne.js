@@ -11,6 +11,9 @@ const HeaderOne = () => {
             transparent={true}
             sticky={true}
         >
+            <div className="header-left flex-20  d-lg-none">
+                <Logo/>
+            </div>
             <div className="header-flex-right flex-80">
                 <Navbar />
                 <HeaderConfig />

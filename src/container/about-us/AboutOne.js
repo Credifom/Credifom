@@ -5,8 +5,8 @@ import iconBoxData from '../../data/icon-box/IconBoxOne.json';
 
 const AboutOne = () => {
     return (
-        <div className="about-area-one bg_color--1 pt--120 pt-md--80 pt-sm--80" id='nosotros' style={{scrollMarginTop:"40px"}}>
-            <Container>
+        <div className="about-area-one bg_color--1 pt--120 pt_md--80 pt_sm--80" id='nosotros' style={{scrollMarginTop:"40px"}}>
+            <Container fluid="sm">
                 <Row>
                     <Col lg={4}>
                         <div className="about-inner authentic-about pr--30">

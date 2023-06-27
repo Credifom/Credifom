@@ -11,6 +11,11 @@
   h2 {
     position: absolute;
     top: 63%;
+
+    @media #{$sm-layout} {
+      top: 62%;
+      width: 300px;
+    }
   }
 }
 
@@ -30,6 +35,11 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-gap: 40px;
+
+    @media #{$sm-layout} {
+      margin-top: 40px;
+      grid-template-columns: 1fr;
+    }
   }
 }
 
@@ -39,6 +49,10 @@
   height: 638px;
   position: relative;
 
+  @media #{$sm-layout} {
+    height: auto !important;
+  }
+
   .about-inner {
     h2 {
       margin-bottom: 8px;
@@ -46,6 +60,10 @@
 
     a.brook-btn.btn-lg-size {
       width: 394px;
+
+      @media #{$sm-layout} {
+        width: 100%;
+      }
     }
   }
 
@@ -62,6 +80,10 @@
           margin-bottom: 24px;
           margin-right: auto;
           margin-left: auto;
+
+          @media #{$sm-layout} {
+            width: auto;
+          }
 
           .content{
             h5{
