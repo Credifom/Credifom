@@ -12,7 +12,7 @@ const HeroBannerOne = () => {
             <Container>
                 <Row>
                     <Col lg={5} className='pt--60'>
-                        <div className="hero-inner authentic-about pr--30">
+                        <div className="hero-inner authentic-about">
                             <h5 className="heading heading-h5 wow move-up">👌 Así de fácil, así de rápido</h5>
                             <h1 className="heading heading-h1 heading-font wow move-up">
                                 ¿Eres trabajador del <span className='highlighted'>sector público</span>?

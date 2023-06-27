@@ -43,10 +43,10 @@ const ContactFormOne = () => {
                     <Col xs={12}>
                         <div className="question">
                             <p>¿Cuánto dinero necesitas?</p>
-                            <p id="rangeValue">$0</p>
+                            <p id="rangeValue">$2000</p>
                         </div>
                         <div className="slider">
-                            <input id="input-range" type="range" min="0" max="100" defaultValue="0" onInput={() => rangeValue.innerText = "$" + document.getElementById("input-range").value} />
+                            <input id="input-range" type="range" min="2000" max="300000" defaultValue="2000" onInput={() => rangeValue.innerText = "$" + document.getElementById("input-range").value} />
                             <div className="range-text">
                                 <p>$2,000</p>
                                 <p>$300,000</p>

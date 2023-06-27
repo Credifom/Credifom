@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'Geometr212 BkCn BT';
+    src: url('../fonts/geometric 212 book condensed bt.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Geometr212 BkCn BT';
+    src: url('../fonts/geometric 212 heavy condensed bt.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
