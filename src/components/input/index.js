@@ -1,4 +1,4 @@
-const Input = ({type, name, id, placeholder, required, value, className}) => {
+const Input = ({type, name, id, placeholder, required, value, className, onClick, onChange}) => {
     return (
         type === 'textarea' ? (
             <textarea id={id} name={name} placeholder={placeholder} required={required} className={className}/>
@@ -10,6 +10,8 @@ const Input = ({type, name, id, placeholder, required, value, className}) => {
                 value={value && value}
                 required={required}
                 className={className}
+                onClick={onClick}
+                onChange={onChange}
             />
         )
     );

@@ -338,7 +338,8 @@
 
     .contact-form {
       input,
-      textarea {
+      textarea,
+      select {
         &:focus {
           border-color: nth($colorList, $i);
         }

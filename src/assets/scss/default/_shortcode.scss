@@ -568,6 +568,10 @@ Section Separation
   .mt--#{5 * $i} {
     margin-top: 5px *$i;
   }
+
+  .mt--#{$i} {
+    margin-top: 1px *$i;
+  }
 }
 
 /*-- Margin Top Minus --*/

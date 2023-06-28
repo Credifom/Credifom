@@ -2,6 +2,28 @@
     Contact Area 
     http://prntscr.com/m3ajf8
 =================================*/
+.results-section{
+  h2{
+    margin-bottom: 44px;
+  }
+
+  .data-calculated {
+    max-width: 600px;
+  }
+
+  .element{
+    border-bottom: 1px solid #C8C8C8;
+    padding: 16px 0;
+    p{
+      font-size: 18px;
+    }
+
+    .result-number{
+      font-weight: 700;
+    }
+  }
+}
+
 input[type="range"] {
   -webkit-appearance: none;
   height: 16px;
@@ -292,25 +314,33 @@ Contact Form Style 01
 ============================*/
 
 .contact-form {
-  input {
-    color: #777;
-    border-color: #eee;
-    background-color: #fff;
+  select {
+    appearance: none;
+    background: url('/img/icons/arrow-down-s-line.svg') no-repeat right;
+    background-position-x: 360px;
+  }
+
+  input,
+  select {
+    color: #757575;
+    background-color: #F5F5F5;
     width: 100%;
     outline: none;
-    border: 1px solid #eee;
     border-radius: 0;
-    height: 62px;
+    height: 48px;
+    border-radius: 4px;
+    padding: 0 8px;
+
 
     &[type="submit"] {
       padding: 0 41px;
-      height: 55px;
-      line-height: 53px;
+      height: 66px;
+      line-height: 64px;
       color: #ffffff;
       border-color: #0038E3;
       background-color: #0038E3;
-      font-size: 14px;
-      font-weight: 600;
+      font-size: 22px;
+      font-weight: 700;
       font-family: $bodyFont;
       border-radius: 6px;
       -webkit-transition: all .3s cubic-bezier(.645, .045, .355, 1);

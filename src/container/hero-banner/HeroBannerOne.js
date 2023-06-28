@@ -6,7 +6,7 @@ import ContactFormOne from 'components/forms/ContactFormOne';
 import icon from '../../../public/img/icons/icon-plant-dollar.svg'
 import Image from 'next/image';
 
-const HeroBannerOne = () => {
+const HeroBannerOne = ({formData, setFormData}) => {
     return (
         <div className="hero-banner bg_color--1 pt--120 pb--60 pt_md--80 pt_sm--80">
             <Container fluid="sm">
@@ -21,7 +21,7 @@ const HeroBannerOne = () => {
                                 Te prestamos desde $2,000 a $300,000 pesos
                             </p>
                             <div className="bk-separator--42" />
-                            <ContactFormOne />
+                            <ContactFormOne formData={formData} setFormData={setFormData}/>
                         </div>
                     </Col>
 

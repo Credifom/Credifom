@@ -1,7 +1,17 @@
 /* ==========================
     Popup Style 
 =============================*/
+.accept-checkbox{
+  label{
+    display: flex;
+    align-items: center;
+  }
 
+  input{
+    width: auto;
+    height: auto;
+  }
+}
 
 .brook-search-popup {
   position: fixed;
@@ -21,26 +31,31 @@
     top: 0;
     height: 100%;
     width: 100%;
-    background: rgba(0, 0, 0, .9);
+    background: rgba(0, 0, 0, 0.70);
+    backdrop-filter: blur(5px);
     cursor: url(../../img/icons/light-close.png) 16 16, pointer;
   }
 
   & .inner {
-    background: #000000;
+    border-radius: 16px;
+    background: #fff;
     position: relative;
-    width: 400px;
+    top: 10%;
+    width: 500px;
     max-width: 80%;
-    height: 100%;
     text-align: left;
     -webkit-transition: all .3s;
     transition: all .3s;
     overflow-y: auto;
-    padding-top: 85px;
+    padding-top: 160px;
     -webkit-transform: translateX(-100%);
     -ms-transform: translateX(-100%);
     transform: translateX(-100%);
     cursor: default;
     z-index: 99991;
+    margin-right: auto;
+    margin-left: auto;
+   
 
     & .search-header {
       position: absolute;
@@ -51,12 +66,13 @@
       display: -webkit-flex;
       display: -ms-flexbox;
       display: flex;
-      padding: 0 15px 0 30px;
-      height: 85px;
+      padding: 24px 24px 0;
+      height: auto;
       -webkit-box-align: center;
       -webkit-align-items: center;
       -ms-flex-align: center;
       align-items: center;
+      flex-direction: column;
       background: #fff;
 
       .logo {
@@ -84,6 +100,8 @@
           -webkit-flex-shrink: 0;
           -ms-flex-negative: 0;
           flex-shrink: 0;
+          align-self: flex-end;
+          margin-bottom: 16px;
 
           &::before,
           &::after {
@@ -126,14 +144,52 @@
     }
 
     & .search-content {
-      padding: 30px 40px;
+      padding: 32px 50px 34px;
 
       form {
         position: relative;
 
         label {
-          color: #fff;
+          color: #000;
           width: 100%;
+
+          input[type="checkbox"] {
+            appearance: none;
+            background-color: #fff;
+            margin: 0;
+            font: inherit;
+            color: currentColor;
+            width: 24px;
+            height: 24px;
+            padding: 0;
+            border: 2px solid #212121;
+            border-radius: 4px;
+            display: grid;
+            place-content: center;
+          }
+          
+          input[type="checkbox"]::before {
+            content: "";
+            width: 14px;
+            height: 14px;
+            transform: scale(0);
+            transition: 120ms transform ease-in-out;
+            box-shadow: inset 1em 1em #483293;
+          }
+          
+          input[type="checkbox"]:checked::before {
+            transform: scale(1);
+          }
+
+          p{
+            font-size: 16px;
+            margin-left: 12px;
+
+            a{
+              color: #483293;
+              text-decoration: underline;
+            }
+          }
 
           input {
             background-color: transparent;
@@ -143,8 +199,7 @@
             -webkit-transition: all .3s cubic-bezier(.645, .045, .355, 1);
             transition: all .3s cubic-bezier(.645, .045, .355, 1);
             color: #fff;
-            width: 100%;
-            height: 62px;
+            width: auto;
 
             &[placeholder]:focus::-webkit-input-placeholder {
               transition: opacity 0.3s 0.3s ease;

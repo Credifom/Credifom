@@ -2,7 +2,14 @@ import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
 import { useEffect } from "react";
 
-const ContactFormTwo = () => {
+const ContactFormTwo = ({ formData, setFormData }) => {
+
+    // const [formData, setFormData] = useState({
+    //     money: '2000',
+    //     fortnightly: '0'
+    // });
+
+    var values = ['24', '36', '48', '72', '96']
 
     useEffect(() => {
         const rangeInputOne = document.getElementById('input-rangeF')
@@ -36,9 +43,21 @@ const ContactFormTwo = () => {
         rangeInputTwo.addEventListener('input', handleInputChangeTwo)
     }, [])
 
+    const onSubmit = (e) => {
+        // display form data on success
+        e.preventDefault();
+        console.log(formData)
+
+        const body = document.querySelector('body');
+        const html = document.querySelector('html');
+
+        body.classList.add('page-search-popup-opened');
+        html.style.overflow = 'hidden'
+    }
+
     return (
         <div className="request-form">
-            <form>
+            <form onSubmit={onSubmit}>
                 <Row>
                     <Col xs={12}>
                         <div className="question">
@@ -46,7 +65,11 @@ const ContactFormTwo = () => {
                             <p id="rangeValueF">$2000</p>
                         </div>
                         <div className="slider">
-                            <input id="input-rangeF" type="range" min="2000" max="300000" defaultValue="2000" onInput={() => rangeValueF.innerText = "$" + document.getElementById("input-rangeF").value} />
+                            <input id="input-rangeF" name="input-rangeF" type="range" min="2000" max="300000" step="1000" value={formData.money}
+                                onChange={(event) => {
+                                    setFormData({ ...formData, money: event.target.value })
+                                }}
+                                onInput={() => rangeValueF.innerText = "$" + document.getElementById("input-rangeF").value} />
                             <div className="range-text">
                                 <p>$2,000</p>
                                 <p>$300,000</p>
@@ -54,26 +77,30 @@ const ContactFormTwo = () => {
                         </div>
                     </Col>
 
-                    <div className="bk-separator--40"/>
+                    <div className="bk-separator--40" />
 
                     <Col xs={12}>
                         <div className="question">
                             <p>¿En cuántas quincenas quieres pagar?</p>
-                            <p id="rangeValue2F">0 quincenas</p>
+                            <p id="rangeValue2F">24 quincenas</p>
                         </div>
                         <div className="slider">
-                            <input id="input-range2F" type="range" min="0" max="104" defaultValue="0" onInput={() => {rangeValue2F.innerText = document.getElementById("input-range2F").value + " quincenas"}} />
+                            <input id="input-range2F" name="input-range2F" type="range" min="0" max="4" step="1" value={formData.fortnightly}
+                                onChange={(event) => {
+                                    setFormData({ ...formData, fortnightly: event.target.value })
+                                }}
+                                onInput={() => { rangeValue2F.innerText = values[document.getElementById("input-range2F").value] + " quincenas" }} />
                             <div className="range-text">
-                                <p>0</p>
-                                <p>26</p>
-                                <p>52</p>
-                                <p>78</p>
-                                <p>104</p>
+                                <p>24</p>
+                                <p>36</p>
+                                <p>48</p>
+                                <p>72</p>
+                                <p>96</p>
                             </div>
                         </div>
                     </Col>
 
-                    <div className="bk-separator--40"/>
+                    <div className="bk-separator--40" />
 
                     <Col xs={12} className="text-center">
                         <Input
@@ -81,7 +108,6 @@ const ContactFormTwo = () => {
                             name={'submit_btn'}
                             type={'submit'}
                             value={'Solicitar crédito'}
-                            className=""
                         />
                     </Col>
                 </Row>
