@@ -21,6 +21,7 @@ const ContactFormThree = ({ formData, setFormData }) => {
             const html = document.querySelector('html');
             body.classList.remove('page-search-popup-opened');
             html.style.overflow = "auto"
+            document.body.scrollTop = document.documentElement.scrollTop = 0;
         }
     }, [formData])
 
