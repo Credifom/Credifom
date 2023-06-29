@@ -10,7 +10,6 @@ import IconBoxOne from 'container/icon-box/elements/IconBoxOne'
 import FooterOne from 'container/footer/FooterOne'
 import ImageSection from 'container/image-section/ImageSection'
 import { useEffect, useState } from 'react'
-import ResultsOne from 'container/results/ResultsOne'
 
 export default function Home() {
 
@@ -27,6 +26,7 @@ export default function Home() {
   const [submitForm, setSubmitForm] = useState(false)
 
   useEffect(() => {
+    console.log(formData)
     document.getElementById("form-three").addEventListener("submit", () => {
       setSubmitForm(true)
     })
@@ -43,24 +43,17 @@ export default function Home() {
 
       <LayoutDefault className="template-color-1 template-font-1 bg_color--1" formData={formData} setFormData={setFormData}>
         <HeaderOne />
+        <HeroBannerOne formData={formData} setFormData={setFormData} />
+        <ClientLogoOne
+          arrows={false}
+          dots={false}
+          variant="brand-style--1"
+          wrapClasses="section-separator-with--border"
+        />
+        <AboutOne />
+        <CarouselSliderOne />
+        <ImageSection />
 
-        {
-          submitForm ?
-            <ResultsOne money={formData.money} fortnightly={formData.fortnightly} />
-            :
-            <>
-              <HeroBannerOne formData={formData} setFormData={setFormData} />
-              <ClientLogoOne
-                arrows={false}
-                dots={false}
-                variant="brand-style--1"
-                wrapClasses="section-separator-with--border"
-              />
-              <AboutOne />
-              <CarouselSliderOne />
-              <ImageSection />
-            </>
-        }
         <AboutTwo />
         <IconBoxOne />
         <FooterOne formData={formData} setFormData={setFormData} submit={submitForm} />

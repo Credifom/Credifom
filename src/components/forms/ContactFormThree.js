@@ -1,8 +1,11 @@
 import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
 import { useEffect } from "react";
+import { useRouter } from 'next/router'
 
 const ContactFormThree = ({ formData, setFormData }) => {
+    
+    const router = useRouter();
 
     // const [formData, setFormData] = useState({
     //     city: '',
@@ -21,7 +24,10 @@ const ContactFormThree = ({ formData, setFormData }) => {
             const html = document.querySelector('html');
             body.classList.remove('page-search-popup-opened');
             html.style.overflow = "auto"
-            document.body.scrollTop = document.documentElement.scrollTop = 0;
+            router.push({
+                pathname: '/simulacion',
+                query: { monto: formData.money, plazo: formData.fortnightly }
+              })
         }
     }, [formData])
 
@@ -122,7 +128,7 @@ const ContactFormThree = ({ formData, setFormData }) => {
                     <Col xs={12} className="mt--26 accept-checkbox">
                         <label>
                             <input type="checkbox" name="checkbox" required />
-                            <p>Acepto los <a href="/" target="_blank" rel="noopener noreferrer" className="form-popup-link">términos y condiciones</a></p>
+                            <p>Acepto los <a href="/terminos-y-condiciones" target="_blank" rel="noopener noreferrer" className="form-popup-link">términos y condiciones</a></p>
                         </label>
                     </Col>
 
