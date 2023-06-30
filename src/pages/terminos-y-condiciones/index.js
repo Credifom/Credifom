@@ -5,7 +5,7 @@ import FooterOne from 'container/footer/FooterOne'
 import { useEffect, useState } from 'react'
 import { Container } from 'react-bootstrap'
 
-export default function Home() {
+export default function TerminosYCondiciones() {
 
     const [formData, setFormData] = useState({
         money: '2000',
@@ -18,6 +18,7 @@ export default function Home() {
     });
 
     const [submitForm, setSubmitForm] = useState(false)
+    const [cities, setCities] = useState([])
 
     useEffect(() => {
         document.getElementById("form-three").addEventListener("submit", () => {
@@ -34,7 +35,7 @@ export default function Home() {
                 <link rel="icon" href="/favicon.ico" />
             </Head>
 
-            <LayoutDefault className="template-color-1 template-font-1 bg_color--1" formData={formData} setFormData={setFormData}>
+            <LayoutDefault className="template-color-1 template-font-1 bg_color--1" formData={formData} setFormData={setFormData} cities={cities}>
                 <HeaderOne />
                 <div className='ptb--200'>
                     <Container>
@@ -90,8 +91,7 @@ export default function Home() {
 
                 </div>
 
-
-                <FooterOne formData={formData} setFormData={setFormData} submit={submitForm} />
+                <FooterOne formData={formData} setFormData={setFormData} submit={submitForm} setCities={setCities} />
 
             </LayoutDefault>
         </>

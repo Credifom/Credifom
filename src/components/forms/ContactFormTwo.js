@@ -75,7 +75,7 @@ const ContactFormTwo = ({ formData, setFormData, setCities}) => {
                                 onChange={(event) => {
                                     setFormData({ ...formData, money: event.target.value })
                                 }}
-                                onInput={() => rangeValueF.innerText = "$" + (parseInt(document.getElementById("input-range").value)).toLocaleString("en-US")} />
+                                onInput={() => rangeValueF.innerText = "$" + (parseInt(document.getElementById("input-rangeF").value)).toLocaleString("en-US")} />
                             <div className="range-text">
                                 <p>$2,000</p>
                                 <p>$300,000</p>

@@ -8,7 +8,7 @@ const FooterOne = ({formData, setFormData, submit, setCities}) => {
         <footer
             className="page-footer" id="contacto" style={{scrollMarginTop:"40px"}}>
             <Container fluid="sm">
-            <div className="footer-inner pt--120 pb--90 pt_md--90 pt_sm--90 pb_md--30 pb_sm--20">
+            <div className={`footer-inner ${submit ? "pt--40" : "pt--120 pt_md--90 pt_sm--90 pb--90 pb_md--30 pb_sm--20"} `}>
             {
                 submit ? 
                 <></>
