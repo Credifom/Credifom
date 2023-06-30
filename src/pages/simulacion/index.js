@@ -15,8 +15,7 @@ export default function Simulacion() {
     const [monto, setMonto] = useState(0)
     const [plazo, setPlazo] = useState(0)
     const [place, setPlace] = useState('')
-
-
+    
     useEffect(() => {
         if (router.isReady){
             setMonto(router.query.monto); 
