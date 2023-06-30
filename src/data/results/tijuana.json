@@ -1,0 +1,1778 @@
+{
+    "5,000.00": {
+       "pago quincena 104": "1,075.20",
+       "pago quincena 78": "806.40",
+       "pago quincena 52": "537.60",
+       "pago quincena 26": "268.80"
+    },
+    "6,000.00": {
+       "pago quincena 104": "1,290.24",
+       "pago quincena 78": "967.68",
+       "pago quincena 52": "645.12",
+       "pago quincena 26": "322.56"
+    },
+    "7,000.00": {
+       "pago quincena 104": "1,505.28",
+       "pago quincena 78": "1,128.96",
+       "pago quincena 52": "752.64",
+       "pago quincena 26": "376.32"
+    },
+    "8,000.00": {
+       "pago quincena 104": "1,720.32",
+       "pago quincena 78": "1,290.24",
+       "pago quincena 52": "860.16",
+       "pago quincena 26": "430.08"
+    },
+    "9,000.00": {
+       "pago quincena 104": "1,935.36",
+       "pago quincena 78": "1,451.52",
+       "pago quincena 52": "967.68",
+       "pago quincena 26": "483.84"
+    },
+    "10,000.00": {
+       "pago quincena 104": "2,150.40",
+       "pago quincena 78": "1,612.80",
+       "pago quincena 52": "1,075.20",
+       "pago quincena 26": "537.60"
+    },
+    "11,000.00": {
+       "pago quincena 104": "2,365.44",
+       "pago quincena 78": "1,774.08",
+       "pago quincena 52": "1,182.72",
+       "pago quincena 26": "591.36"
+    },
+    "12,000.00": {
+       "pago quincena 104": "2,580.48",
+       "pago quincena 78": "1,935.36",
+       "pago quincena 52": "1,290.24",
+       "pago quincena 26": "645.12"
+    },
+    "13,000.00": {
+       "pago quincena 104": "2,795.52",
+       "pago quincena 78": "2,096.64",
+       "pago quincena 52": "1,397.76",
+       "pago quincena 26": "698.88"
+    },
+    "14,000.00": {
+       "pago quincena 104": "3,010.56",
+       "pago quincena 78": "2,257.92",
+       "pago quincena 52": "1,505.28",
+       "pago quincena 26": "752.64"
+    },
+    "15,000.00": {
+       "pago quincena 104": "3,225.60",
+       "pago quincena 78": "2,419.20",
+       "pago quincena 52": "1,612.80",
+       "pago quincena 26": "806.40"
+    },
+    "16,000.00": {
+       "pago quincena 104": "3,440.64",
+       "pago quincena 78": "2,580.48",
+       "pago quincena 52": "1,720.32",
+       "pago quincena 26": "860.16"
+    },
+    "17,000.00": {
+       "pago quincena 104": "3,655.68",
+       "pago quincena 78": "2,741.76",
+       "pago quincena 52": "1,827.84",
+       "pago quincena 26": "913.92"
+    },
+    "18,000.00": {
+       "pago quincena 104": "3,870.72",
+       "pago quincena 78": "2,903.04",
+       "pago quincena 52": "1,935.36",
+       "pago quincena 26": "967.68"
+    },
+    "19,000.00": {
+       "pago quincena 104": "4,085.76",
+       "pago quincena 78": "3,064.32",
+       "pago quincena 52": "2,042.88",
+       "pago quincena 26": "1,021.44"
+    },
+    "20,000.00": {
+       "pago quincena 104": "4,300.80",
+       "pago quincena 78": "3,225.60",
+       "pago quincena 52": "2,150.40",
+       "pago quincena 26": "1,075.20"
+    },
+    "21,000.00": {
+       "pago quincena 104": "4,515.84",
+       "pago quincena 78": "3,386.88",
+       "pago quincena 52": "2,257.92",
+       "pago quincena 26": "1,128.96"
+    },
+    "22,000.00": {
+       "pago quincena 104": "4,730.88",
+       "pago quincena 78": "3,548.16",
+       "pago quincena 52": "2,365.44",
+       "pago quincena 26": "1,182.72"
+    },
+    "23,000.00": {
+       "pago quincena 104": "4,945.92",
+       "pago quincena 78": "3,709.44",
+       "pago quincena 52": "2,472.96",
+       "pago quincena 26": "1,236.48"
+    },
+    "24,000.00": {
+       "pago quincena 104": "5,160.96",
+       "pago quincena 78": "3,870.72",
+       "pago quincena 52": "2,580.48",
+       "pago quincena 26": "1,290.24"
+    },
+    "25,000.00": {
+       "pago quincena 104": "5,376.00",
+       "pago quincena 78": "4,032.00",
+       "pago quincena 52": "2,688.00",
+       "pago quincena 26": "1,344.00"
+    },
+    "26,000.00": {
+       "pago quincena 104": "5,591.04",
+       "pago quincena 78": "4,193.28",
+       "pago quincena 52": "2,795.52",
+       "pago quincena 26": "1,397.76"
+    },
+    "27,000.00": {
+       "pago quincena 104": "5,806.08",
+       "pago quincena 78": "4,354.56",
+       "pago quincena 52": "2,903.04",
+       "pago quincena 26": "1,451.52"
+    },
+    "28,000.00": {
+       "pago quincena 104": "6,021.12",
+       "pago quincena 78": "4,515.84",
+       "pago quincena 52": "3,010.56",
+       "pago quincena 26": "1,505.28"
+    },
+    "29,000.00": {
+       "pago quincena 104": "6,236.16",
+       "pago quincena 78": "4,677.12",
+       "pago quincena 52": "3,118.08",
+       "pago quincena 26": "1,559.04"
+    },
+    "30,000.00": {
+       "pago quincena 104": "6,451.20",
+       "pago quincena 78": "4,838.40",
+       "pago quincena 52": "3,225.60",
+       "pago quincena 26": "1,612.80"
+    },
+    "31,000.00": {
+       "pago quincena 104": "6,666.24",
+       "pago quincena 78": "4,999.68",
+       "pago quincena 52": "3,333.12",
+       "pago quincena 26": "1,666.56"
+    },
+    "32,000.00": {
+       "pago quincena 104": "6,881.28",
+       "pago quincena 78": "5,160.96",
+       "pago quincena 52": "3,440.64",
+       "pago quincena 26": "1,720.32"
+    },
+    "33,000.00": {
+       "pago quincena 104": "7,096.32",
+       "pago quincena 78": "5,322.24",
+       "pago quincena 52": "3,548.16",
+       "pago quincena 26": "1,774.08"
+    },
+    "34,000.00": {
+       "pago quincena 104": "7,311.36",
+       "pago quincena 78": "5,483.52",
+       "pago quincena 52": "3,655.68",
+       "pago quincena 26": "1,827.84"
+    },
+    "35,000.00": {
+       "pago quincena 104": "7,526.40",
+       "pago quincena 78": "5,644.80",
+       "pago quincena 52": "3,763.20",
+       "pago quincena 26": "1,881.60"
+    },
+    "36,000.00": {
+       "pago quincena 104": "7,741.44",
+       "pago quincena 78": "5,806.08",
+       "pago quincena 52": "3,870.72",
+       "pago quincena 26": "1,935.36"
+    },
+    "37,000.00": {
+       "pago quincena 104": "7,956.48",
+       "pago quincena 78": "5,967.36",
+       "pago quincena 52": "3,978.24",
+       "pago quincena 26": "1,989.12"
+    },
+    "38,000.00": {
+       "pago quincena 104": "8,171.52",
+       "pago quincena 78": "6,128.64",
+       "pago quincena 52": "4,085.76",
+       "pago quincena 26": "2,042.88"
+    },
+    "39,000.00": {
+       "pago quincena 104": "8,386.56",
+       "pago quincena 78": "6,289.92",
+       "pago quincena 52": "4,193.28",
+       "pago quincena 26": "2,096.64"
+    },
+    "40,000.00": {
+       "pago quincena 104": "8,601.60",
+       "pago quincena 78": "6,451.20",
+       "pago quincena 52": "4,300.80",
+       "pago quincena 26": "2,150.40"
+    },
+    "41,000.00": {
+       "pago quincena 104": "8,816.64",
+       "pago quincena 78": "6,612.48",
+       "pago quincena 52": "4,408.32",
+       "pago quincena 26": "2,204.16"
+    },
+    "42,000.00": {
+       "pago quincena 104": "9,031.68",
+       "pago quincena 78": "6,773.76",
+       "pago quincena 52": "4,515.84",
+       "pago quincena 26": "2,257.92"
+    },
+    "43,000.00": {
+       "pago quincena 104": "9,246.72",
+       "pago quincena 78": "6,935.04",
+       "pago quincena 52": "4,623.36",
+       "pago quincena 26": "2,311.68"
+    },
+    "44,000.00": {
+       "pago quincena 104": "9,461.76",
+       "pago quincena 78": "7,096.32",
+       "pago quincena 52": "4,730.88",
+       "pago quincena 26": "2,365.44"
+    },
+    "45,000.00": {
+       "pago quincena 104": "9,676.80",
+       "pago quincena 78": "7,257.60",
+       "pago quincena 52": "4,838.40",
+       "pago quincena 26": "2,419.20"
+    },
+    "46,000.00": {
+       "pago quincena 104": "9,891.84",
+       "pago quincena 78": "7,418.88",
+       "pago quincena 52": "4,945.92",
+       "pago quincena 26": "2,472.96"
+    },
+    "47,000.00": {
+       "pago quincena 104": "10,106.88",
+       "pago quincena 78": "7,580.16",
+       "pago quincena 52": "5,053.44",
+       "pago quincena 26": "2,526.72"
+    },
+    "48,000.00": {
+       "pago quincena 104": "10,321.92",
+       "pago quincena 78": "7,741.44",
+       "pago quincena 52": "5,160.96",
+       "pago quincena 26": "2,580.48"
+    },
+    "49,000.00": {
+       "pago quincena 104": "10,536.96",
+       "pago quincena 78": "7,902.72",
+       "pago quincena 52": "5,268.48",
+       "pago quincena 26": "2,634.24"
+    },
+    "50,000.00": {
+       "pago quincena 104": "10,752.00",
+       "pago quincena 78": "8,064.00",
+       "pago quincena 52": "5,376.00",
+       "pago quincena 26": "2,688.00"
+    },
+    "51,000.00": {
+       "pago quincena 104": "10,967.04",
+       "pago quincena 78": "8,225.28",
+       "pago quincena 52": "5,483.52",
+       "pago quincena 26": "2,741.76"
+    },
+    "52,000.00": {
+       "pago quincena 104": "11,182.08",
+       "pago quincena 78": "8,386.56",
+       "pago quincena 52": "5,591.04",
+       "pago quincena 26": "2,795.52"
+    },
+    "53,000.00": {
+       "pago quincena 104": "11,397.12",
+       "pago quincena 78": "8,547.84",
+       "pago quincena 52": "5,698.56",
+       "pago quincena 26": "2,849.28"
+    },
+    "54,000.00": {
+       "pago quincena 104": "11,612.16",
+       "pago quincena 78": "8,709.12",
+       "pago quincena 52": "5,806.08",
+       "pago quincena 26": "2,903.04"
+    },
+    "55,000.00": {
+       "pago quincena 104": "11,827.20",
+       "pago quincena 78": "8,870.40",
+       "pago quincena 52": "5,913.60",
+       "pago quincena 26": "2,956.80"
+    },
+    "56,000.00": {
+       "pago quincena 104": "12,042.24",
+       "pago quincena 78": "9,031.68",
+       "pago quincena 52": "6,021.12",
+       "pago quincena 26": "3,010.56"
+    },
+    "57,000.00": {
+       "pago quincena 104": "12,257.28",
+       "pago quincena 78": "9,192.96",
+       "pago quincena 52": "6,128.64",
+       "pago quincena 26": "3,064.32"
+    },
+    "58,000.00": {
+       "pago quincena 104": "12,472.32",
+       "pago quincena 78": "9,354.24",
+       "pago quincena 52": "6,236.16",
+       "pago quincena 26": "3,118.08"
+    },
+    "59,000.00": {
+       "pago quincena 104": "12,687.36",
+       "pago quincena 78": "9,515.52",
+       "pago quincena 52": "6,343.68",
+       "pago quincena 26": "3,171.84"
+    },
+    "60,000.00": {
+       "pago quincena 104": "12,902.40",
+       "pago quincena 78": "9,676.80",
+       "pago quincena 52": "6,451.20",
+       "pago quincena 26": "3,225.60"
+    },
+    "61,000.00": {
+       "pago quincena 104": "13,117.44",
+       "pago quincena 78": "9,838.08",
+       "pago quincena 52": "6,558.72",
+       "pago quincena 26": "3,279.36"
+    },
+    "62,000.00": {
+       "pago quincena 104": "13,332.48",
+       "pago quincena 78": "9,999.36",
+       "pago quincena 52": "6,666.24",
+       "pago quincena 26": "3,333.12"
+    },
+    "63,000.00": {
+       "pago quincena 104": "13,547.52",
+       "pago quincena 78": "10,160.64",
+       "pago quincena 52": "6,773.76",
+       "pago quincena 26": "3,386.88"
+    },
+    "64,000.00": {
+       "pago quincena 104": "13,762.56",
+       "pago quincena 78": "10,321.92",
+       "pago quincena 52": "6,881.28",
+       "pago quincena 26": "3,440.64"
+    },
+    "65,000.00": {
+       "pago quincena 104": "13,977.60",
+       "pago quincena 78": "10,483.20",
+       "pago quincena 52": "6,988.80",
+       "pago quincena 26": "3,494.40"
+    },
+    "66,000.00": {
+       "pago quincena 104": "14,192.64",
+       "pago quincena 78": "10,644.48",
+       "pago quincena 52": "7,096.32",
+       "pago quincena 26": "3,548.16"
+    },
+    "67,000.00": {
+       "pago quincena 104": "14,407.68",
+       "pago quincena 78": "10,805.76",
+       "pago quincena 52": "7,203.84",
+       "pago quincena 26": "3,601.92"
+    },
+    "68,000.00": {
+       "pago quincena 104": "14,622.72",
+       "pago quincena 78": "10,967.04",
+       "pago quincena 52": "7,311.36",
+       "pago quincena 26": "3,655.68"
+    },
+    "69,000.00": {
+       "pago quincena 104": "14,837.76",
+       "pago quincena 78": "11,128.32",
+       "pago quincena 52": "7,418.88",
+       "pago quincena 26": "3,709.44"
+    },
+    "70,000.00": {
+       "pago quincena 104": "15,052.80",
+       "pago quincena 78": "11,289.60",
+       "pago quincena 52": "7,526.40",
+       "pago quincena 26": "3,763.20"
+    },
+    "71,000.00": {
+       "pago quincena 104": "15,267.84",
+       "pago quincena 78": "11,450.88",
+       "pago quincena 52": "7,633.92",
+       "pago quincena 26": "3,816.96"
+    },
+    "72,000.00": {
+       "pago quincena 104": "15,482.88",
+       "pago quincena 78": "11,612.16",
+       "pago quincena 52": "7,741.44",
+       "pago quincena 26": "3,870.72"
+    },
+    "73,000.00": {
+       "pago quincena 104": "15,697.92",
+       "pago quincena 78": "11,773.44",
+       "pago quincena 52": "7,848.96",
+       "pago quincena 26": "3,924.48"
+    },
+    "74,000.00": {
+       "pago quincena 104": "15,912.96",
+       "pago quincena 78": "11,934.72",
+       "pago quincena 52": "7,956.48",
+       "pago quincena 26": "3,978.24"
+    },
+    "75,000.00": {
+       "pago quincena 104": "16,128.00",
+       "pago quincena 78": "12,096.00",
+       "pago quincena 52": "8,064.00",
+       "pago quincena 26": "4,032.00"
+    },
+    "76,000.00": {
+       "pago quincena 104": "16,343.04",
+       "pago quincena 78": "12,257.28",
+       "pago quincena 52": "8,171.52",
+       "pago quincena 26": "4,085.76"
+    },
+    "77,000.00": {
+       "pago quincena 104": "16,558.08",
+       "pago quincena 78": "12,418.56",
+       "pago quincena 52": "8,279.04",
+       "pago quincena 26": "4,139.52"
+    },
+    "78,000.00": {
+       "pago quincena 104": "16,773.12",
+       "pago quincena 78": "12,579.84",
+       "pago quincena 52": "8,386.56",
+       "pago quincena 26": "4,193.28"
+    },
+    "79,000.00": {
+       "pago quincena 104": "16,988.16",
+       "pago quincena 78": "12,741.12",
+       "pago quincena 52": "8,494.08",
+       "pago quincena 26": "4,247.04"
+    },
+    "80,000.00": {
+       "pago quincena 104": "17,203.20",
+       "pago quincena 78": "12,902.40",
+       "pago quincena 52": "8,601.60",
+       "pago quincena 26": "4,300.80"
+    },
+    "81,000.00": {
+       "pago quincena 104": "17,418.24",
+       "pago quincena 78": "13,063.68",
+       "pago quincena 52": "8,709.12",
+       "pago quincena 26": "4,354.56"
+    },
+    "82,000.00": {
+       "pago quincena 104": "17,633.28",
+       "pago quincena 78": "13,224.96",
+       "pago quincena 52": "8,816.64",
+       "pago quincena 26": "4,408.32"
+    },
+    "83,000.00": {
+       "pago quincena 104": "17,848.32",
+       "pago quincena 78": "13,386.24",
+       "pago quincena 52": "8,924.16",
+       "pago quincena 26": "4,462.08"
+    },
+    "84,000.00": {
+       "pago quincena 104": "18,063.36",
+       "pago quincena 78": "13,547.52",
+       "pago quincena 52": "9,031.68",
+       "pago quincena 26": "4,515.84"
+    },
+    "85,000.00": {
+       "pago quincena 104": "18,278.40",
+       "pago quincena 78": "13,708.80",
+       "pago quincena 52": "9,139.20",
+       "pago quincena 26": "4,569.60"
+    },
+    "86,000.00": {
+       "pago quincena 104": "18,493.44",
+       "pago quincena 78": "13,870.08",
+       "pago quincena 52": "9,246.72",
+       "pago quincena 26": "4,623.36"
+    },
+    "87,000.00": {
+       "pago quincena 104": "18,708.48",
+       "pago quincena 78": "14,031.36",
+       "pago quincena 52": "9,354.24",
+       "pago quincena 26": "4,677.12"
+    },
+    "88,000.00": {
+       "pago quincena 104": "18,923.52",
+       "pago quincena 78": "14,192.64",
+       "pago quincena 52": "9,461.76",
+       "pago quincena 26": "4,730.88"
+    },
+    "89,000.00": {
+       "pago quincena 104": "19,138.56",
+       "pago quincena 78": "14,353.92",
+       "pago quincena 52": "9,569.28",
+       "pago quincena 26": "4,784.64"
+    },
+    "90,000.00": {
+       "pago quincena 104": "19,353.60",
+       "pago quincena 78": "14,515.20",
+       "pago quincena 52": "9,676.80",
+       "pago quincena 26": "4,838.40"
+    },
+    "91,000.00": {
+       "pago quincena 104": "19,568.64",
+       "pago quincena 78": "14,676.48",
+       "pago quincena 52": "9,784.32",
+       "pago quincena 26": "4,892.16"
+    },
+    "92,000.00": {
+       "pago quincena 104": "19,783.68",
+       "pago quincena 78": "14,837.76",
+       "pago quincena 52": "9,891.84",
+       "pago quincena 26": "4,945.92"
+    },
+    "93,000.00": {
+       "pago quincena 104": "19,998.72",
+       "pago quincena 78": "14,999.04",
+       "pago quincena 52": "9,999.36",
+       "pago quincena 26": "4,999.68"
+    },
+    "94,000.00": {
+       "pago quincena 104": "20,213.76",
+       "pago quincena 78": "15,160.32",
+       "pago quincena 52": "10,106.88",
+       "pago quincena 26": "5,053.44"
+    },
+    "95,000.00": {
+       "pago quincena 104": "20,428.80",
+       "pago quincena 78": "15,321.60",
+       "pago quincena 52": "10,214.40",
+       "pago quincena 26": "5,107.20"
+    },
+    "96,000.00": {
+       "pago quincena 104": "20,643.84",
+       "pago quincena 78": "15,482.88",
+       "pago quincena 52": "10,321.92",
+       "pago quincena 26": "5,160.96"
+    },
+    "97,000.00": {
+       "pago quincena 104": "20,858.88",
+       "pago quincena 78": "15,644.16",
+       "pago quincena 52": "10,429.44",
+       "pago quincena 26": "5,214.72"
+    },
+    "98,000.00": {
+       "pago quincena 104": "21,073.92",
+       "pago quincena 78": "15,805.44",
+       "pago quincena 52": "10,536.96",
+       "pago quincena 26": "5,268.48"
+    },
+    "99,000.00": {
+       "pago quincena 104": "21,288.96",
+       "pago quincena 78": "15,966.72",
+       "pago quincena 52": "10,644.48",
+       "pago quincena 26": "5,322.24"
+    },
+    "100,000.00": {
+       "pago quincena 104": "21,504.00",
+       "pago quincena 78": "16,128.00",
+       "pago quincena 52": "10,752.00",
+       "pago quincena 26": "5,376.00"
+    },
+    "101,000.00": {
+       "pago quincena 104": "21,719.04",
+       "pago quincena 78": "16,289.28",
+       "pago quincena 52": "10,859.52",
+       "pago quincena 26": "5,429.76"
+    },
+    "102,000.00": {
+       "pago quincena 104": "21,934.08",
+       "pago quincena 78": "16,450.56",
+       "pago quincena 52": "10,967.04",
+       "pago quincena 26": "5,483.52"
+    },
+    "103,000.00": {
+       "pago quincena 104": "22,149.12",
+       "pago quincena 78": "16,611.84",
+       "pago quincena 52": "11,074.56",
+       "pago quincena 26": "5,537.28"
+    },
+    "104,000.00": {
+       "pago quincena 104": "22,364.16",
+       "pago quincena 78": "16,773.12",
+       "pago quincena 52": "11,182.08",
+       "pago quincena 26": "5,591.04"
+    },
+    "105,000.00": {
+       "pago quincena 104": "22,579.20",
+       "pago quincena 78": "16,934.40",
+       "pago quincena 52": "11,289.60",
+       "pago quincena 26": "5,644.80"
+    },
+    "106,000.00": {
+       "pago quincena 104": "22,794.24",
+       "pago quincena 78": "17,095.68",
+       "pago quincena 52": "11,397.12",
+       "pago quincena 26": "5,698.56"
+    },
+    "107,000.00": {
+       "pago quincena 104": "23,009.28",
+       "pago quincena 78": "17,256.96",
+       "pago quincena 52": "11,504.64",
+       "pago quincena 26": "5,752.32"
+    },
+    "108,000.00": {
+       "pago quincena 104": "23,224.32",
+       "pago quincena 78": "17,418.24",
+       "pago quincena 52": "11,612.16",
+       "pago quincena 26": "5,806.08"
+    },
+    "109,000.00": {
+       "pago quincena 104": "23,439.36",
+       "pago quincena 78": "17,579.52",
+       "pago quincena 52": "11,719.68",
+       "pago quincena 26": "5,859.84"
+    },
+    "110,000.00": {
+       "pago quincena 104": "23,654.40",
+       "pago quincena 78": "17,740.80",
+       "pago quincena 52": "11,827.20",
+       "pago quincena 26": "5,913.60"
+    },
+    "111,000.00": {
+       "pago quincena 104": "23,869.44",
+       "pago quincena 78": "17,902.08",
+       "pago quincena 52": "11,934.72",
+       "pago quincena 26": "5,967.36"
+    },
+    "112,000.00": {
+       "pago quincena 104": "24,084.48",
+       "pago quincena 78": "18,063.36",
+       "pago quincena 52": "12,042.24",
+       "pago quincena 26": "6,021.12"
+    },
+    "113,000.00": {
+       "pago quincena 104": "24,299.52",
+       "pago quincena 78": "18,224.64",
+       "pago quincena 52": "12,149.76",
+       "pago quincena 26": "6,074.88"
+    },
+    "114,000.00": {
+       "pago quincena 104": "24,514.56",
+       "pago quincena 78": "18,385.92",
+       "pago quincena 52": "12,257.28",
+       "pago quincena 26": "6,128.64"
+    },
+    "115,000.00": {
+       "pago quincena 104": "24,729.60",
+       "pago quincena 78": "18,547.20",
+       "pago quincena 52": "12,364.80",
+       "pago quincena 26": "6,182.40"
+    },
+    "116,000.00": {
+       "pago quincena 104": "24,944.64",
+       "pago quincena 78": "18,708.48",
+       "pago quincena 52": "12,472.32",
+       "pago quincena 26": "6,236.16"
+    },
+    "117,000.00": {
+       "pago quincena 104": "25,159.68",
+       "pago quincena 78": "18,869.76",
+       "pago quincena 52": "12,579.84",
+       "pago quincena 26": "6,289.92"
+    },
+    "118,000.00": {
+       "pago quincena 104": "25,374.72",
+       "pago quincena 78": "19,031.04",
+       "pago quincena 52": "12,687.36",
+       "pago quincena 26": "6,343.68"
+    },
+    "119,000.00": {
+       "pago quincena 104": "25,589.76",
+       "pago quincena 78": "19,192.32",
+       "pago quincena 52": "12,794.88",
+       "pago quincena 26": "6,397.44"
+    },
+    "120,000.00": {
+       "pago quincena 104": "25,804.80",
+       "pago quincena 78": "19,353.60",
+       "pago quincena 52": "12,902.40",
+       "pago quincena 26": "6,451.20"
+    },
+    "121,000.00": {
+       "pago quincena 104": "26,019.84",
+       "pago quincena 78": "19,514.88",
+       "pago quincena 52": "13,009.92",
+       "pago quincena 26": "6,504.96"
+    },
+    "122,000.00": {
+       "pago quincena 104": "26,234.88",
+       "pago quincena 78": "19,676.16",
+       "pago quincena 52": "13,117.44",
+       "pago quincena 26": "6,558.72"
+    },
+    "123,000.00": {
+       "pago quincena 104": "26,449.92",
+       "pago quincena 78": "19,837.44",
+       "pago quincena 52": "13,224.96",
+       "pago quincena 26": "6,612.48"
+    },
+    "124,000.00": {
+       "pago quincena 104": "26,664.96",
+       "pago quincena 78": "19,998.72",
+       "pago quincena 52": "13,332.48",
+       "pago quincena 26": "6,666.24"
+    },
+    "125,000.00": {
+       "pago quincena 104": "26,880.00",
+       "pago quincena 78": "20,160.00",
+       "pago quincena 52": "13,440.00",
+       "pago quincena 26": "6,720.00"
+    },
+    "126,000.00": {
+       "pago quincena 104": "27,095.04",
+       "pago quincena 78": "20,321.28",
+       "pago quincena 52": "13,547.52",
+       "pago quincena 26": "6,773.76"
+    },
+    "127,000.00": {
+       "pago quincena 104": "27,310.08",
+       "pago quincena 78": "20,482.56",
+       "pago quincena 52": "13,655.04",
+       "pago quincena 26": "6,827.52"
+    },
+    "128,000.00": {
+       "pago quincena 104": "27,525.12",
+       "pago quincena 78": "20,643.84",
+       "pago quincena 52": "13,762.56",
+       "pago quincena 26": "6,881.28"
+    },
+    "129,000.00": {
+       "pago quincena 104": "27,740.16",
+       "pago quincena 78": "20,805.12",
+       "pago quincena 52": "13,870.08",
+       "pago quincena 26": "6,935.04"
+    },
+    "130,000.00": {
+       "pago quincena 104": "27,955.20",
+       "pago quincena 78": "20,966.40",
+       "pago quincena 52": "13,977.60",
+       "pago quincena 26": "6,988.80"
+    },
+    "131,000.00": {
+       "pago quincena 104": "28,170.24",
+       "pago quincena 78": "21,127.68",
+       "pago quincena 52": "14,085.12",
+       "pago quincena 26": "7,042.56"
+    },
+    "132,000.00": {
+       "pago quincena 104": "28,385.28",
+       "pago quincena 78": "21,288.96",
+       "pago quincena 52": "14,192.64",
+       "pago quincena 26": "7,096.32"
+    },
+    "133,000.00": {
+       "pago quincena 104": "28,600.32",
+       "pago quincena 78": "21,450.24",
+       "pago quincena 52": "14,300.16",
+       "pago quincena 26": "7,150.08"
+    },
+    "134,000.00": {
+       "pago quincena 104": "28,815.36",
+       "pago quincena 78": "21,611.52",
+       "pago quincena 52": "14,407.68",
+       "pago quincena 26": "7,203.84"
+    },
+    "135,000.00": {
+       "pago quincena 104": "29,030.40",
+       "pago quincena 78": "21,772.80",
+       "pago quincena 52": "14,515.20",
+       "pago quincena 26": "7,257.60"
+    },
+    "136,000.00": {
+       "pago quincena 104": "29,245.44",
+       "pago quincena 78": "21,934.08",
+       "pago quincena 52": "14,622.72",
+       "pago quincena 26": "7,311.36"
+    },
+    "137,000.00": {
+       "pago quincena 104": "29,460.48",
+       "pago quincena 78": "22,095.36",
+       "pago quincena 52": "14,730.24",
+       "pago quincena 26": "7,365.12"
+    },
+    "138,000.00": {
+       "pago quincena 104": "29,675.52",
+       "pago quincena 78": "22,256.64",
+       "pago quincena 52": "14,837.76",
+       "pago quincena 26": "7,418.88"
+    },
+    "139,000.00": {
+       "pago quincena 104": "29,890.56",
+       "pago quincena 78": "22,417.92",
+       "pago quincena 52": "14,945.28",
+       "pago quincena 26": "7,472.64"
+    },
+    "140,000.00": {
+       "pago quincena 104": "30,105.60",
+       "pago quincena 78": "22,579.20",
+       "pago quincena 52": "15,052.80",
+       "pago quincena 26": "7,526.40"
+    },
+    "141,000.00": {
+       "pago quincena 104": "30,320.64",
+       "pago quincena 78": "22,740.48",
+       "pago quincena 52": "15,160.32",
+       "pago quincena 26": "7,580.16"
+    },
+    "142,000.00": {
+       "pago quincena 104": "30,535.68",
+       "pago quincena 78": "22,901.76",
+       "pago quincena 52": "15,267.84",
+       "pago quincena 26": "7,633.92"
+    },
+    "143,000.00": {
+       "pago quincena 104": "30,750.72",
+       "pago quincena 78": "23,063.04",
+       "pago quincena 52": "15,375.36",
+       "pago quincena 26": "7,687.68"
+    },
+    "144,000.00": {
+       "pago quincena 104": "30,965.76",
+       "pago quincena 78": "23,224.32",
+       "pago quincena 52": "15,482.88",
+       "pago quincena 26": "7,741.44"
+    },
+    "145,000.00": {
+       "pago quincena 104": "31,180.80",
+       "pago quincena 78": "23,385.60",
+       "pago quincena 52": "15,590.40",
+       "pago quincena 26": "7,795.20"
+    },
+    "146,000.00": {
+       "pago quincena 104": "31,395.84",
+       "pago quincena 78": "23,546.88",
+       "pago quincena 52": "15,697.92",
+       "pago quincena 26": "7,848.96"
+    },
+    "147,000.00": {
+       "pago quincena 104": "31,610.88",
+       "pago quincena 78": "23,708.16",
+       "pago quincena 52": "15,805.44",
+       "pago quincena 26": "7,902.72"
+    },
+    "148,000.00": {
+       "pago quincena 104": "31,825.92",
+       "pago quincena 78": "23,869.44",
+       "pago quincena 52": "15,912.96",
+       "pago quincena 26": "7,956.48"
+    },
+    "149,000.00": {
+       "pago quincena 104": "32,040.96",
+       "pago quincena 78": "24,030.72",
+       "pago quincena 52": "16,020.48",
+       "pago quincena 26": "8,010.24"
+    },
+    "150,000.00": {
+       "pago quincena 104": "32,256.00",
+       "pago quincena 78": "24,192.00",
+       "pago quincena 52": "16,128.00",
+       "pago quincena 26": "8,064.00"
+    },
+    "151,000.00": {
+       "pago quincena 104": "32,471.04",
+       "pago quincena 78": "24,353.28",
+       "pago quincena 52": "16,235.52",
+       "pago quincena 26": "8,117.76"
+    },
+    "152,000.00": {
+       "pago quincena 104": "32,686.08",
+       "pago quincena 78": "24,514.56",
+       "pago quincena 52": "16,343.04",
+       "pago quincena 26": "8,171.52"
+    },
+    "153,000.00": {
+       "pago quincena 104": "32,901.12",
+       "pago quincena 78": "24,675.84",
+       "pago quincena 52": "16,450.56",
+       "pago quincena 26": "8,225.28"
+    },
+    "154,000.00": {
+       "pago quincena 104": "33,116.16",
+       "pago quincena 78": "24,837.12",
+       "pago quincena 52": "16,558.08",
+       "pago quincena 26": "8,279.04"
+    },
+    "155,000.00": {
+       "pago quincena 104": "33,331.20",
+       "pago quincena 78": "24,998.40",
+       "pago quincena 52": "16,665.60",
+       "pago quincena 26": "8,332.80"
+    },
+    "156,000.00": {
+       "pago quincena 104": "33,546.24",
+       "pago quincena 78": "25,159.68",
+       "pago quincena 52": "16,773.12",
+       "pago quincena 26": "8,386.56"
+    },
+    "157,000.00": {
+       "pago quincena 104": "33,761.28",
+       "pago quincena 78": "25,320.96",
+       "pago quincena 52": "16,880.64",
+       "pago quincena 26": "8,440.32"
+    },
+    "158,000.00": {
+       "pago quincena 104": "33,976.32",
+       "pago quincena 78": "25,482.24",
+       "pago quincena 52": "16,988.16",
+       "pago quincena 26": "8,494.08"
+    },
+    "159,000.00": {
+       "pago quincena 104": "34,191.36",
+       "pago quincena 78": "25,643.52",
+       "pago quincena 52": "17,095.68",
+       "pago quincena 26": "8,547.84"
+    },
+    "160,000.00": {
+       "pago quincena 104": "34,406.40",
+       "pago quincena 78": "25,804.80",
+       "pago quincena 52": "17,203.20",
+       "pago quincena 26": "8,601.60"
+    },
+    "161,000.00": {
+       "pago quincena 104": "34,621.44",
+       "pago quincena 78": "25,966.08",
+       "pago quincena 52": "17,310.72",
+       "pago quincena 26": "8,655.36"
+    },
+    "162,000.00": {
+       "pago quincena 104": "34,836.48",
+       "pago quincena 78": "26,127.36",
+       "pago quincena 52": "17,418.24",
+       "pago quincena 26": "8,709.12"
+    },
+    "163,000.00": {
+       "pago quincena 104": "35,051.52",
+       "pago quincena 78": "26,288.64",
+       "pago quincena 52": "17,525.76",
+       "pago quincena 26": "8,762.88"
+    },
+    "164,000.00": {
+       "pago quincena 104": "35,266.56",
+       "pago quincena 78": "26,449.92",
+       "pago quincena 52": "17,633.28",
+       "pago quincena 26": "8,816.64"
+    },
+    "165,000.00": {
+       "pago quincena 104": "35,481.60",
+       "pago quincena 78": "26,611.20",
+       "pago quincena 52": "17,740.80",
+       "pago quincena 26": "8,870.40"
+    },
+    "166,000.00": {
+       "pago quincena 104": "35,696.64",
+       "pago quincena 78": "26,772.48",
+       "pago quincena 52": "17,848.32",
+       "pago quincena 26": "8,924.16"
+    },
+    "167,000.00": {
+       "pago quincena 104": "35,911.68",
+       "pago quincena 78": "26,933.76",
+       "pago quincena 52": "17,955.84",
+       "pago quincena 26": "8,977.92"
+    },
+    "168,000.00": {
+       "pago quincena 104": "36,126.72",
+       "pago quincena 78": "27,095.04",
+       "pago quincena 52": "18,063.36",
+       "pago quincena 26": "9,031.68"
+    },
+    "169,000.00": {
+       "pago quincena 104": "36,341.76",
+       "pago quincena 78": "27,256.32",
+       "pago quincena 52": "18,170.88",
+       "pago quincena 26": "9,085.44"
+    },
+    "170,000.00": {
+       "pago quincena 104": "36,556.80",
+       "pago quincena 78": "27,417.60",
+       "pago quincena 52": "18,278.40",
+       "pago quincena 26": "9,139.20"
+    },
+    "171,000.00": {
+       "pago quincena 104": "36,771.84",
+       "pago quincena 78": "27,578.88",
+       "pago quincena 52": "18,385.92",
+       "pago quincena 26": "9,192.96"
+    },
+    "172,000.00": {
+       "pago quincena 104": "36,986.88",
+       "pago quincena 78": "27,740.16",
+       "pago quincena 52": "18,493.44",
+       "pago quincena 26": "9,246.72"
+    },
+    "173,000.00": {
+       "pago quincena 104": "37,201.92",
+       "pago quincena 78": "27,901.44",
+       "pago quincena 52": "18,600.96",
+       "pago quincena 26": "9,300.48"
+    },
+    "174,000.00": {
+       "pago quincena 104": "37,416.96",
+       "pago quincena 78": "28,062.72",
+       "pago quincena 52": "18,708.48",
+       "pago quincena 26": "9,354.24"
+    },
+    "175,000.00": {
+       "pago quincena 104": "37,632.00",
+       "pago quincena 78": "28,224.00",
+       "pago quincena 52": "18,816.00",
+       "pago quincena 26": "9,408.00"
+    },
+    "176,000.00": {
+       "pago quincena 104": "37,847.04",
+       "pago quincena 78": "28,385.28",
+       "pago quincena 52": "18,923.52",
+       "pago quincena 26": "9,461.76"
+    },
+    "177,000.00": {
+       "pago quincena 104": "38,062.08",
+       "pago quincena 78": "28,546.56",
+       "pago quincena 52": "19,031.04",
+       "pago quincena 26": "9,515.52"
+    },
+    "178,000.00": {
+       "pago quincena 104": "38,277.12",
+       "pago quincena 78": "28,707.84",
+       "pago quincena 52": "19,138.56",
+       "pago quincena 26": "9,569.28"
+    },
+    "179,000.00": {
+       "pago quincena 104": "38,492.16",
+       "pago quincena 78": "28,869.12",
+       "pago quincena 52": "19,246.08",
+       "pago quincena 26": "9,623.04"
+    },
+    "180,000.00": {
+       "pago quincena 104": "38,707.20",
+       "pago quincena 78": "29,030.40",
+       "pago quincena 52": "19,353.60",
+       "pago quincena 26": "9,676.80"
+    },
+    "181,000.00": {
+       "pago quincena 104": "38,922.24",
+       "pago quincena 78": "29,191.68",
+       "pago quincena 52": "19,461.12",
+       "pago quincena 26": "9,730.56"
+    },
+    "182,000.00": {
+       "pago quincena 104": "39,137.28",
+       "pago quincena 78": "29,352.96",
+       "pago quincena 52": "19,568.64",
+       "pago quincena 26": "9,784.32"
+    },
+    "183,000.00": {
+       "pago quincena 104": "39,352.32",
+       "pago quincena 78": "29,514.24",
+       "pago quincena 52": "19,676.16",
+       "pago quincena 26": "9,838.08"
+    },
+    "184,000.00": {
+       "pago quincena 104": "39,567.36",
+       "pago quincena 78": "29,675.52",
+       "pago quincena 52": "19,783.68",
+       "pago quincena 26": "9,891.84"
+    },
+    "185,000.00": {
+       "pago quincena 104": "39,782.40",
+       "pago quincena 78": "29,836.80",
+       "pago quincena 52": "19,891.20",
+       "pago quincena 26": "9,945.60"
+    },
+    "186,000.00": {
+       "pago quincena 104": "39,997.44",
+       "pago quincena 78": "29,998.08",
+       "pago quincena 52": "19,998.72",
+       "pago quincena 26": "9,999.36"
+    },
+    "187,000.00": {
+       "pago quincena 104": "40,212.48",
+       "pago quincena 78": "30,159.36",
+       "pago quincena 52": "20,106.24",
+       "pago quincena 26": "10,053.12"
+    },
+    "188,000.00": {
+       "pago quincena 104": "40,427.52",
+       "pago quincena 78": "30,320.64",
+       "pago quincena 52": "20,213.76",
+       "pago quincena 26": "10,106.88"
+    },
+    "189,000.00": {
+       "pago quincena 104": "40,642.56",
+       "pago quincena 78": "30,481.92",
+       "pago quincena 52": "20,321.28",
+       "pago quincena 26": "10,160.64"
+    },
+    "190,000.00": {
+       "pago quincena 104": "40,857.60",
+       "pago quincena 78": "30,643.20",
+       "pago quincena 52": "20,428.80",
+       "pago quincena 26": "10,214.40"
+    },
+    "191,000.00": {
+       "pago quincena 104": "41,072.64",
+       "pago quincena 78": "30,804.48",
+       "pago quincena 52": "20,536.32",
+       "pago quincena 26": "10,268.16"
+    },
+    "192,000.00": {
+       "pago quincena 104": "41,287.68",
+       "pago quincena 78": "30,965.76",
+       "pago quincena 52": "20,643.84",
+       "pago quincena 26": "10,321.92"
+    },
+    "193,000.00": {
+       "pago quincena 104": "41,502.72",
+       "pago quincena 78": "31,127.04",
+       "pago quincena 52": "20,751.36",
+       "pago quincena 26": "10,375.68"
+    },
+    "194,000.00": {
+       "pago quincena 104": "41,717.76",
+       "pago quincena 78": "31,288.32",
+       "pago quincena 52": "20,858.88",
+       "pago quincena 26": "10,429.44"
+    },
+    "195,000.00": {
+       "pago quincena 104": "41,932.80",
+       "pago quincena 78": "31,449.60",
+       "pago quincena 52": "20,966.40",
+       "pago quincena 26": "10,483.20"
+    },
+    "196,000.00": {
+       "pago quincena 104": "42,147.84",
+       "pago quincena 78": "31,610.88",
+       "pago quincena 52": "21,073.92",
+       "pago quincena 26": "10,536.96"
+    },
+    "197,000.00": {
+       "pago quincena 104": "42,362.88",
+       "pago quincena 78": "31,772.16",
+       "pago quincena 52": "21,181.44",
+       "pago quincena 26": "10,590.72"
+    },
+    "198,000.00": {
+       "pago quincena 104": "42,577.92",
+       "pago quincena 78": "31,933.44",
+       "pago quincena 52": "21,288.96",
+       "pago quincena 26": "10,644.48"
+    },
+    "199,000.00": {
+       "pago quincena 104": "42,792.96",
+       "pago quincena 78": "32,094.72",
+       "pago quincena 52": "21,396.48",
+       "pago quincena 26": "10,698.24"
+    },
+    "200,000.00": {
+       "pago quincena 104": "43,008.00",
+       "pago quincena 78": "32,256.00",
+       "pago quincena 52": "21,504.00",
+       "pago quincena 26": "10,752.00"
+    },
+    "201,000.00": {
+       "pago quincena 104": "43,223.04",
+       "pago quincena 78": "32,417.28",
+       "pago quincena 52": "21,611.52",
+       "pago quincena 26": "10,805.76"
+    },
+    "202,000.00": {
+       "pago quincena 104": "43,438.08",
+       "pago quincena 78": "32,578.56",
+       "pago quincena 52": "21,719.04",
+       "pago quincena 26": "10,859.52"
+    },
+    "203,000.00": {
+       "pago quincena 104": "43,653.12",
+       "pago quincena 78": "32,739.84",
+       "pago quincena 52": "21,826.56",
+       "pago quincena 26": "10,913.28"
+    },
+    "204,000.00": {
+       "pago quincena 104": "43,868.16",
+       "pago quincena 78": "32,901.12",
+       "pago quincena 52": "21,934.08",
+       "pago quincena 26": "10,967.04"
+    },
+    "205,000.00": {
+       "pago quincena 104": "44,083.20",
+       "pago quincena 78": "33,062.40",
+       "pago quincena 52": "22,041.60",
+       "pago quincena 26": "11,020.80"
+    },
+    "206,000.00": {
+       "pago quincena 104": "44,298.24",
+       "pago quincena 78": "33,223.68",
+       "pago quincena 52": "22,149.12",
+       "pago quincena 26": "11,074.56"
+    },
+    "207,000.00": {
+       "pago quincena 104": "44,513.28",
+       "pago quincena 78": "33,384.96",
+       "pago quincena 52": "22,256.64",
+       "pago quincena 26": "11,128.32"
+    },
+    "208,000.00": {
+       "pago quincena 104": "44,728.32",
+       "pago quincena 78": "33,546.24",
+       "pago quincena 52": "22,364.16",
+       "pago quincena 26": "11,182.08"
+    },
+    "209,000.00": {
+       "pago quincena 104": "44,943.36",
+       "pago quincena 78": "33,707.52",
+       "pago quincena 52": "22,471.68",
+       "pago quincena 26": "11,235.84"
+    },
+    "210,000.00": {
+       "pago quincena 104": "45,158.40",
+       "pago quincena 78": "33,868.80",
+       "pago quincena 52": "22,579.20",
+       "pago quincena 26": "11,289.60"
+    },
+    "211,000.00": {
+       "pago quincena 104": "45,373.44",
+       "pago quincena 78": "34,030.08",
+       "pago quincena 52": "22,686.72",
+       "pago quincena 26": "11,343.36"
+    },
+    "212,000.00": {
+       "pago quincena 104": "45,588.48",
+       "pago quincena 78": "34,191.36",
+       "pago quincena 52": "22,794.24",
+       "pago quincena 26": "11,397.12"
+    },
+    "213,000.00": {
+       "pago quincena 104": "45,803.52",
+       "pago quincena 78": "34,352.64",
+       "pago quincena 52": "22,901.76",
+       "pago quincena 26": "11,450.88"
+    },
+    "214,000.00": {
+       "pago quincena 104": "46,018.56",
+       "pago quincena 78": "34,513.92",
+       "pago quincena 52": "23,009.28",
+       "pago quincena 26": "11,504.64"
+    },
+    "215,000.00": {
+       "pago quincena 104": "46,233.60",
+       "pago quincena 78": "34,675.20",
+       "pago quincena 52": "23,116.80",
+       "pago quincena 26": "11,558.40"
+    },
+    "216,000.00": {
+       "pago quincena 104": "46,448.64",
+       "pago quincena 78": "34,836.48",
+       "pago quincena 52": "23,224.32",
+       "pago quincena 26": "11,612.16"
+    },
+    "217,000.00": {
+       "pago quincena 104": "46,663.68",
+       "pago quincena 78": "34,997.76",
+       "pago quincena 52": "23,331.84",
+       "pago quincena 26": "11,665.92"
+    },
+    "218,000.00": {
+       "pago quincena 104": "46,878.72",
+       "pago quincena 78": "35,159.04",
+       "pago quincena 52": "23,439.36",
+       "pago quincena 26": "11,719.68"
+    },
+    "219,000.00": {
+       "pago quincena 104": "47,093.76",
+       "pago quincena 78": "35,320.32",
+       "pago quincena 52": "23,546.88",
+       "pago quincena 26": "11,773.44"
+    },
+    "220,000.00": {
+       "pago quincena 104": "47,308.80",
+       "pago quincena 78": "35,481.60",
+       "pago quincena 52": "23,654.40",
+       "pago quincena 26": "11,827.20"
+    },
+    "221,000.00": {
+       "pago quincena 104": "47,523.84",
+       "pago quincena 78": "35,642.88",
+       "pago quincena 52": "23,761.92",
+       "pago quincena 26": "11,880.96"
+    },
+    "222,000.00": {
+       "pago quincena 104": "47,738.88",
+       "pago quincena 78": "35,804.16",
+       "pago quincena 52": "23,869.44",
+       "pago quincena 26": "11,934.72"
+    },
+    "223,000.00": {
+       "pago quincena 104": "47,953.92",
+       "pago quincena 78": "35,965.44",
+       "pago quincena 52": "23,976.96",
+       "pago quincena 26": "11,988.48"
+    },
+    "224,000.00": {
+       "pago quincena 104": "48,168.96",
+       "pago quincena 78": "36,126.72",
+       "pago quincena 52": "24,084.48",
+       "pago quincena 26": "12,042.24"
+    },
+    "225,000.00": {
+       "pago quincena 104": "48,384.00",
+       "pago quincena 78": "36,288.00",
+       "pago quincena 52": "24,192.00",
+       "pago quincena 26": "12,096.00"
+    },
+    "226,000.00": {
+       "pago quincena 104": "48,599.04",
+       "pago quincena 78": "36,449.28",
+       "pago quincena 52": "24,299.52",
+       "pago quincena 26": "12,149.76"
+    },
+    "227,000.00": {
+       "pago quincena 104": "48,814.08",
+       "pago quincena 78": "36,610.56",
+       "pago quincena 52": "24,407.04",
+       "pago quincena 26": "12,203.52"
+    },
+    "228,000.00": {
+       "pago quincena 104": "49,029.12",
+       "pago quincena 78": "36,771.84",
+       "pago quincena 52": "24,514.56",
+       "pago quincena 26": "12,257.28"
+    },
+    "229,000.00": {
+       "pago quincena 104": "49,244.16",
+       "pago quincena 78": "36,933.12",
+       "pago quincena 52": "24,622.08",
+       "pago quincena 26": "12,311.04"
+    },
+    "230,000.00": {
+       "pago quincena 104": "49,459.20",
+       "pago quincena 78": "37,094.40",
+       "pago quincena 52": "24,729.60",
+       "pago quincena 26": "12,364.80"
+    },
+    "231,000.00": {
+       "pago quincena 104": "49,674.24",
+       "pago quincena 78": "37,255.68",
+       "pago quincena 52": "24,837.12",
+       "pago quincena 26": "12,418.56"
+    },
+    "232,000.00": {
+       "pago quincena 104": "49,889.28",
+       "pago quincena 78": "37,416.96",
+       "pago quincena 52": "24,944.64",
+       "pago quincena 26": "12,472.32"
+    },
+    "233,000.00": {
+       "pago quincena 104": "50,104.32",
+       "pago quincena 78": "37,578.24",
+       "pago quincena 52": "25,052.16",
+       "pago quincena 26": "12,526.08"
+    },
+    "234,000.00": {
+       "pago quincena 104": "50,319.36",
+       "pago quincena 78": "37,739.52",
+       "pago quincena 52": "25,159.68",
+       "pago quincena 26": "12,579.84"
+    },
+    "235,000.00": {
+       "pago quincena 104": "50,534.40",
+       "pago quincena 78": "37,900.80",
+       "pago quincena 52": "25,267.20",
+       "pago quincena 26": "12,633.60"
+    },
+    "236,000.00": {
+       "pago quincena 104": "50,749.44",
+       "pago quincena 78": "38,062.08",
+       "pago quincena 52": "25,374.72",
+       "pago quincena 26": "12,687.36"
+    },
+    "237,000.00": {
+       "pago quincena 104": "50,964.48",
+       "pago quincena 78": "38,223.36",
+       "pago quincena 52": "25,482.24",
+       "pago quincena 26": "12,741.12"
+    },
+    "238,000.00": {
+       "pago quincena 104": "51,179.52",
+       "pago quincena 78": "38,384.64",
+       "pago quincena 52": "25,589.76",
+       "pago quincena 26": "12,794.88"
+    },
+    "239,000.00": {
+       "pago quincena 104": "51,394.56",
+       "pago quincena 78": "38,545.92",
+       "pago quincena 52": "25,697.28",
+       "pago quincena 26": "12,848.64"
+    },
+    "240,000.00": {
+       "pago quincena 104": "51,609.60",
+       "pago quincena 78": "38,707.20",
+       "pago quincena 52": "25,804.80",
+       "pago quincena 26": "12,902.40"
+    },
+    "241,000.00": {
+       "pago quincena 104": "51,824.64",
+       "pago quincena 78": "38,868.48",
+       "pago quincena 52": "25,912.32",
+       "pago quincena 26": "12,956.16"
+    },
+    "242,000.00": {
+       "pago quincena 104": "52,039.68",
+       "pago quincena 78": "39,029.76",
+       "pago quincena 52": "26,019.84",
+       "pago quincena 26": "13,009.92"
+    },
+    "243,000.00": {
+       "pago quincena 104": "52,254.72",
+       "pago quincena 78": "39,191.04",
+       "pago quincena 52": "26,127.36",
+       "pago quincena 26": "13,063.68"
+    },
+    "244,000.00": {
+       "pago quincena 104": "52,469.76",
+       "pago quincena 78": "39,352.32",
+       "pago quincena 52": "26,234.88",
+       "pago quincena 26": "13,117.44"
+    },
+    "245,000.00": {
+       "pago quincena 104": "52,684.80",
+       "pago quincena 78": "39,513.60",
+       "pago quincena 52": "26,342.40",
+       "pago quincena 26": "13,171.20"
+    },
+    "246,000.00": {
+       "pago quincena 104": "52,899.84",
+       "pago quincena 78": "39,674.88",
+       "pago quincena 52": "26,449.92",
+       "pago quincena 26": "13,224.96"
+    },
+    "247,000.00": {
+       "pago quincena 104": "53,114.88",
+       "pago quincena 78": "39,836.16",
+       "pago quincena 52": "26,557.44",
+       "pago quincena 26": "13,278.72"
+    },
+    "248,000.00": {
+       "pago quincena 104": "53,329.92",
+       "pago quincena 78": "39,997.44",
+       "pago quincena 52": "26,664.96",
+       "pago quincena 26": "13,332.48"
+    },
+    "249,000.00": {
+       "pago quincena 104": "53,544.96",
+       "pago quincena 78": "40,158.72",
+       "pago quincena 52": "26,772.48",
+       "pago quincena 26": "13,386.24"
+    },
+    "250,000.00": {
+       "pago quincena 104": "53,760.00",
+       "pago quincena 78": "40,320.00",
+       "pago quincena 52": "26,880.00",
+       "pago quincena 26": "13,440.00"
+    },
+    "251,000.00": {
+       "pago quincena 104": "53,975.04",
+       "pago quincena 78": "40,481.28",
+       "pago quincena 52": "26,987.52",
+       "pago quincena 26": "13,493.76"
+    },
+    "252,000.00": {
+       "pago quincena 104": "54,190.08",
+       "pago quincena 78": "40,642.56",
+       "pago quincena 52": "27,095.04",
+       "pago quincena 26": "13,547.52"
+    },
+    "253,000.00": {
+       "pago quincena 104": "54,405.12",
+       "pago quincena 78": "40,803.84",
+       "pago quincena 52": "27,202.56",
+       "pago quincena 26": "13,601.28"
+    },
+    "254,000.00": {
+       "pago quincena 104": "54,620.16",
+       "pago quincena 78": "40,965.12",
+       "pago quincena 52": "27,310.08",
+       "pago quincena 26": "13,655.04"
+    },
+    "255,000.00": {
+       "pago quincena 104": "54,835.20",
+       "pago quincena 78": "41,126.40",
+       "pago quincena 52": "27,417.60",
+       "pago quincena 26": "13,708.80"
+    },
+    "256,000.00": {
+       "pago quincena 104": "55,050.24",
+       "pago quincena 78": "41,287.68",
+       "pago quincena 52": "27,525.12",
+       "pago quincena 26": "13,762.56"
+    },
+    "257,000.00": {
+       "pago quincena 104": "55,265.28",
+       "pago quincena 78": "41,448.96",
+       "pago quincena 52": "27,632.64",
+       "pago quincena 26": "13,816.32"
+    },
+    "258,000.00": {
+       "pago quincena 104": "55,480.32",
+       "pago quincena 78": "41,610.24",
+       "pago quincena 52": "27,740.16",
+       "pago quincena 26": "13,870.08"
+    },
+    "259,000.00": {
+       "pago quincena 104": "55,695.36",
+       "pago quincena 78": "41,771.52",
+       "pago quincena 52": "27,847.68",
+       "pago quincena 26": "13,923.84"
+    },
+    "260,000.00": {
+       "pago quincena 104": "55,910.40",
+       "pago quincena 78": "41,932.80",
+       "pago quincena 52": "27,955.20",
+       "pago quincena 26": "13,977.60"
+    },
+    "261,000.00": {
+       "pago quincena 104": "56,125.44",
+       "pago quincena 78": "42,094.08",
+       "pago quincena 52": "28,062.72",
+       "pago quincena 26": "14,031.36"
+    },
+    "262,000.00": {
+       "pago quincena 104": "56,340.48",
+       "pago quincena 78": "42,255.36",
+       "pago quincena 52": "28,170.24",
+       "pago quincena 26": "14,085.12"
+    },
+    "263,000.00": {
+       "pago quincena 104": "56,555.52",
+       "pago quincena 78": "42,416.64",
+       "pago quincena 52": "28,277.76",
+       "pago quincena 26": "14,138.88"
+    },
+    "264,000.00": {
+       "pago quincena 104": "56,770.56",
+       "pago quincena 78": "42,577.92",
+       "pago quincena 52": "28,385.28",
+       "pago quincena 26": "14,192.64"
+    },
+    "265,000.00": {
+       "pago quincena 104": "56,985.60",
+       "pago quincena 78": "42,739.20",
+       "pago quincena 52": "28,492.80",
+       "pago quincena 26": "14,246.40"
+    },
+    "266,000.00": {
+       "pago quincena 104": "57,200.64",
+       "pago quincena 78": "42,900.48",
+       "pago quincena 52": "28,600.32",
+       "pago quincena 26": "14,300.16"
+    },
+    "267,000.00": {
+       "pago quincena 104": "57,415.68",
+       "pago quincena 78": "43,061.76",
+       "pago quincena 52": "28,707.84",
+       "pago quincena 26": "14,353.92"
+    },
+    "268,000.00": {
+       "pago quincena 104": "57,630.72",
+       "pago quincena 78": "43,223.04",
+       "pago quincena 52": "28,815.36",
+       "pago quincena 26": "14,407.68"
+    },
+    "269,000.00": {
+       "pago quincena 104": "57,845.76",
+       "pago quincena 78": "43,384.32",
+       "pago quincena 52": "28,922.88",
+       "pago quincena 26": "14,461.44"
+    },
+    "270,000.00": {
+       "pago quincena 104": "58,060.80",
+       "pago quincena 78": "43,545.60",
+       "pago quincena 52": "29,030.40",
+       "pago quincena 26": "14,515.20"
+    },
+    "271,000.00": {
+       "pago quincena 104": "58,275.84",
+       "pago quincena 78": "43,706.88",
+       "pago quincena 52": "29,137.92",
+       "pago quincena 26": "14,568.96"
+    },
+    "272,000.00": {
+       "pago quincena 104": "58,490.88",
+       "pago quincena 78": "43,868.16",
+       "pago quincena 52": "29,245.44",
+       "pago quincena 26": "14,622.72"
+    },
+    "273,000.00": {
+       "pago quincena 104": "58,705.92",
+       "pago quincena 78": "44,029.44",
+       "pago quincena 52": "29,352.96",
+       "pago quincena 26": "14,676.48"
+    },
+    "274,000.00": {
+       "pago quincena 104": "58,920.96",
+       "pago quincena 78": "44,190.72",
+       "pago quincena 52": "29,460.48",
+       "pago quincena 26": "14,730.24"
+    },
+    "275,000.00": {
+       "pago quincena 104": "59,136.00",
+       "pago quincena 78": "44,352.00",
+       "pago quincena 52": "29,568.00",
+       "pago quincena 26": "14,784.00"
+    },
+    "276,000.00": {
+       "pago quincena 104": "59,351.04",
+       "pago quincena 78": "44,513.28",
+       "pago quincena 52": "29,675.52",
+       "pago quincena 26": "14,837.76"
+    },
+    "277,000.00": {
+       "pago quincena 104": "59,566.08",
+       "pago quincena 78": "44,674.56",
+       "pago quincena 52": "29,783.04",
+       "pago quincena 26": "14,891.52"
+    },
+    "278,000.00": {
+       "pago quincena 104": "59,781.12",
+       "pago quincena 78": "44,835.84",
+       "pago quincena 52": "29,890.56",
+       "pago quincena 26": "14,945.28"
+    },
+    "279,000.00": {
+       "pago quincena 104": "59,996.16",
+       "pago quincena 78": "44,997.12",
+       "pago quincena 52": "29,998.08",
+       "pago quincena 26": "14,999.04"
+    },
+    "280,000.00": {
+       "pago quincena 104": "60,211.20",
+       "pago quincena 78": "45,158.40",
+       "pago quincena 52": "30,105.60",
+       "pago quincena 26": "15,052.80"
+    },
+    "281,000.00": {
+       "pago quincena 104": "60,426.24",
+       "pago quincena 78": "45,319.68",
+       "pago quincena 52": "30,213.12",
+       "pago quincena 26": "15,106.56"
+    },
+    "282,000.00": {
+       "pago quincena 104": "60,641.28",
+       "pago quincena 78": "45,480.96",
+       "pago quincena 52": "30,320.64",
+       "pago quincena 26": "15,160.32"
+    },
+    "283,000.00": {
+       "pago quincena 104": "60,856.32",
+       "pago quincena 78": "45,642.24",
+       "pago quincena 52": "30,428.16",
+       "pago quincena 26": "15,214.08"
+    },
+    "284,000.00": {
+       "pago quincena 104": "61,071.36",
+       "pago quincena 78": "45,803.52",
+       "pago quincena 52": "30,535.68",
+       "pago quincena 26": "15,267.84"
+    },
+    "285,000.00": {
+       "pago quincena 104": "61,286.40",
+       "pago quincena 78": "45,964.80",
+       "pago quincena 52": "30,643.20",
+       "pago quincena 26": "15,321.60"
+    },
+    "286,000.00": {
+       "pago quincena 104": "61,501.44",
+       "pago quincena 78": "46,126.08",
+       "pago quincena 52": "30,750.72",
+       "pago quincena 26": "15,375.36"
+    },
+    "287,000.00": {
+       "pago quincena 104": "61,716.48",
+       "pago quincena 78": "46,287.36",
+       "pago quincena 52": "30,858.24",
+       "pago quincena 26": "15,429.12"
+    },
+    "288,000.00": {
+       "pago quincena 104": "61,931.52",
+       "pago quincena 78": "46,448.64",
+       "pago quincena 52": "30,965.76",
+       "pago quincena 26": "15,482.88"
+    },
+    "289,000.00": {
+       "pago quincena 104": "62,146.56",
+       "pago quincena 78": "46,609.92",
+       "pago quincena 52": "31,073.28",
+       "pago quincena 26": "15,536.64"
+    },
+    "290,000.00": {
+       "pago quincena 104": "62,361.60",
+       "pago quincena 78": "46,771.20",
+       "pago quincena 52": "31,180.80",
+       "pago quincena 26": "15,590.40"
+    },
+    "291,000.00": {
+       "pago quincena 104": "62,576.64",
+       "pago quincena 78": "46,932.48",
+       "pago quincena 52": "31,288.32",
+       "pago quincena 26": "15,644.16"
+    },
+    "292,000.00": {
+       "pago quincena 104": "62,791.68",
+       "pago quincena 78": "47,093.76",
+       "pago quincena 52": "31,395.84",
+       "pago quincena 26": "15,697.92"
+    },
+    "293,000.00": {
+       "pago quincena 104": "63,006.72",
+       "pago quincena 78": "47,255.04",
+       "pago quincena 52": "31,503.36",
+       "pago quincena 26": "15,751.68"
+    },
+    "294,000.00": {
+       "pago quincena 104": "63,221.76",
+       "pago quincena 78": "47,416.32",
+       "pago quincena 52": "31,610.88",
+       "pago quincena 26": "15,805.44"
+    },
+    "295,000.00": {
+       "pago quincena 104": "63,436.80",
+       "pago quincena 78": "47,577.60",
+       "pago quincena 52": "31,718.40",
+       "pago quincena 26": "15,859.20"
+    },
+    "296,000.00": {
+       "pago quincena 104": "63,651.84",
+       "pago quincena 78": "47,738.88",
+       "pago quincena 52": "31,825.92",
+       "pago quincena 26": "15,912.96"
+    },
+    "297,000.00": {
+       "pago quincena 104": "63,866.88",
+       "pago quincena 78": "47,900.16",
+       "pago quincena 52": "31,933.44",
+       "pago quincena 26": "15,966.72"
+    },
+    "298,000.00": {
+       "pago quincena 104": "64,081.92",
+       "pago quincena 78": "48,061.44",
+       "pago quincena 52": "32,040.96",
+       "pago quincena 26": "16,020.48"
+    },
+    "299,000.00": {
+       "pago quincena 104": "64,296.96",
+       "pago quincena 78": "48,222.72",
+       "pago quincena 52": "32,148.48",
+       "pago quincena 26": "16,074.24"
+    },
+    "300,000.00": {
+       "pago quincena 104": "64,512.00",
+       "pago quincena 78": "48,384.00",
+       "pago quincena 52": "32,256.00",
+       "pago quincena 26": "16,128.00"
+    }
+ }

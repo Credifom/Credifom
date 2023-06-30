@@ -1,9 +1,9 @@
 import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from 'next/router'
 
-const ContactFormThree = ({ formData, setFormData }) => {
+const ContactFormThree = ({ formData, setFormData, cities }) => {
     
     const router = useRouter();
 
@@ -16,6 +16,8 @@ const ContactFormThree = ({ formData, setFormData }) => {
     // });
 
     var values = ['24', '36', '48', '72', '96']
+    const [places] = useState(require('data/results/places.json'));
+
 
     useEffect(() => {
         if (values.includes(formData.fortnightly)) {
@@ -24,9 +26,10 @@ const ContactFormThree = ({ formData, setFormData }) => {
             const html = document.querySelector('html');
             body.classList.remove('page-search-popup-opened');
             html.style.overflow = "auto"
+            const place = places.find(element => element.city === formData.city )
             router.push({
                 pathname: '/simulacion',
-                query: { monto: formData.money, plazo: formData.fortnightly }
+                query: { monto: formData.money, plazo: formData.fortnightly, ciudad: place.archive }
               })
         }
     }, [formData])
@@ -53,7 +56,12 @@ const ContactFormThree = ({ formData, setFormData }) => {
                             <option value="DEFAULT" disabled>Ciudad</option>
                             {/* <option value="Ensenada">Ensenada</option>
                             <option value="Tijuana">Tijuana</option> */}
-                            <option value="CDMX">CDMX</option>
+                            {
+                                cities.map((element, key) => (
+                                    <option key={key} value={element.city}>{element.city}</option>
+                                ))
+                            }
+                            
                             {/* <option value="EDOMEX">EDOMEX</option>
                             <option value="Veracruz">Veracruz</option>
                             <option value="Oaxaca">Oaxaca</option>

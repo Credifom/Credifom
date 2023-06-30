@@ -1,0 +1,1178 @@
+{
+    "5,000.00": {
+       "pago quincena 72": "950.40",
+       "pago quincena 48": "633.60",
+       "pago quincena 36": "475.20",
+       "pago quincena 24": "316.80"
+    },
+    "6,000.00": {
+       "pago quincena 72": "1,140.48",
+       "pago quincena 48": "760.32",
+       "pago quincena 36": "570.24",
+       "pago quincena 24": "380.16"
+    },
+    "7,000.00": {
+       "pago quincena 72": "1,330.56",
+       "pago quincena 48": "887.04",
+       "pago quincena 36": "665.28",
+       "pago quincena 24": "443.52"
+    },
+    "8,000.00": {
+       "pago quincena 72": "1,520.64",
+       "pago quincena 48": "1,013.76",
+       "pago quincena 36": "760.32",
+       "pago quincena 24": "506.88"
+    },
+    "9,000.00": {
+       "pago quincena 72": "1,710.72",
+       "pago quincena 48": "1,140.48",
+       "pago quincena 36": "855.36",
+       "pago quincena 24": "570.24"
+    },
+    "10,000.00": {
+       "pago quincena 72": "1,900.80",
+       "pago quincena 48": "1,267.20",
+       "pago quincena 36": "950.40",
+       "pago quincena 24": "633.60"
+    },
+    "11,000.00": {
+       "pago quincena 72": "2,090.88",
+       "pago quincena 48": "1,393.92",
+       "pago quincena 36": "1,045.44",
+       "pago quincena 24": "696.96"
+    },
+    "12,000.00": {
+       "pago quincena 72": "2,280.96",
+       "pago quincena 48": "1,520.64",
+       "pago quincena 36": "1,140.48",
+       "pago quincena 24": "760.32"
+    },
+    "13,000.00": {
+       "pago quincena 72": "2,471.04",
+       "pago quincena 48": "1,647.36",
+       "pago quincena 36": "1,235.52",
+       "pago quincena 24": "823.68"
+    },
+    "14,000.00": {
+       "pago quincena 72": "2,661.12",
+       "pago quincena 48": "1,774.08",
+       "pago quincena 36": "1,330.56",
+       "pago quincena 24": "887.04"
+    },
+    "15,000.00": {
+       "pago quincena 72": "2,851.20",
+       "pago quincena 48": "1,900.80",
+       "pago quincena 36": "1,425.60",
+       "pago quincena 24": "950.40"
+    },
+    "16,000.00": {
+       "pago quincena 72": "3,041.28",
+       "pago quincena 48": "2,027.52",
+       "pago quincena 36": "1,520.64",
+       "pago quincena 24": "1,013.76"
+    },
+    "17,000.00": {
+       "pago quincena 72": "3,231.36",
+       "pago quincena 48": "2,154.24",
+       "pago quincena 36": "1,615.68",
+       "pago quincena 24": "1,077.12"
+    },
+    "18,000.00": {
+       "pago quincena 72": "3,421.44",
+       "pago quincena 48": "2,280.96",
+       "pago quincena 36": "1,710.72",
+       "pago quincena 24": "1,140.48"
+    },
+    "19,000.00": {
+       "pago quincena 72": "3,611.52",
+       "pago quincena 48": "2,407.68",
+       "pago quincena 36": "1,805.76",
+       "pago quincena 24": "1,203.84"
+    },
+    "20,000.00": {
+       "pago quincena 72": "3,801.60",
+       "pago quincena 48": "2,534.40",
+       "pago quincena 36": "1,900.80",
+       "pago quincena 24": "1,267.20"
+    },
+    "21,000.00": {
+       "pago quincena 72": "3,991.68",
+       "pago quincena 48": "2,661.12",
+       "pago quincena 36": "1,995.84",
+       "pago quincena 24": "1,330.56"
+    },
+    "22,000.00": {
+       "pago quincena 72": "4,181.76",
+       "pago quincena 48": "2,787.84",
+       "pago quincena 36": "2,090.88",
+       "pago quincena 24": "1,393.92"
+    },
+    "23,000.00": {
+       "pago quincena 72": "4,371.84",
+       "pago quincena 48": "2,914.56",
+       "pago quincena 36": "2,185.92",
+       "pago quincena 24": "1,457.28"
+    },
+    "24,000.00": {
+       "pago quincena 72": "4,561.92",
+       "pago quincena 48": "3,041.28",
+       "pago quincena 36": "2,280.96",
+       "pago quincena 24": "1,520.64"
+    },
+    "25,000.00": {
+       "pago quincena 72": "4,752.00",
+       "pago quincena 48": "3,168.00",
+       "pago quincena 36": "2,376.00",
+       "pago quincena 24": "1,584.00"
+    },
+    "26,000.00": {
+       "pago quincena 72": "4,942.08",
+       "pago quincena 48": "3,294.72",
+       "pago quincena 36": "2,471.04",
+       "pago quincena 24": "1,647.36"
+    },
+    "27,000.00": {
+       "pago quincena 72": "5,132.16",
+       "pago quincena 48": "3,421.44",
+       "pago quincena 36": "2,566.08",
+       "pago quincena 24": "1,710.72"
+    },
+    "28,000.00": {
+       "pago quincena 72": "5,322.24",
+       "pago quincena 48": "3,548.16",
+       "pago quincena 36": "2,661.12",
+       "pago quincena 24": "1,774.08"
+    },
+    "29,000.00": {
+       "pago quincena 72": "5,512.32",
+       "pago quincena 48": "3,674.88",
+       "pago quincena 36": "2,756.16",
+       "pago quincena 24": "1,837.44"
+    },
+    "30,000.00": {
+       "pago quincena 72": "5,702.40",
+       "pago quincena 48": "3,801.60",
+       "pago quincena 36": "2,851.20",
+       "pago quincena 24": "1,900.80"
+    },
+    "31,000.00": {
+       "pago quincena 72": "5,892.48",
+       "pago quincena 48": "3,928.32",
+       "pago quincena 36": "2,946.24",
+       "pago quincena 24": "1,964.16"
+    },
+    "32,000.00": {
+       "pago quincena 72": "6,082.56",
+       "pago quincena 48": "4,055.04",
+       "pago quincena 36": "3,041.28",
+       "pago quincena 24": "2,027.52"
+    },
+    "33,000.00": {
+       "pago quincena 72": "6,272.64",
+       "pago quincena 48": "4,181.76",
+       "pago quincena 36": "3,136.32",
+       "pago quincena 24": "2,090.88"
+    },
+    "34,000.00": {
+       "pago quincena 72": "6,462.72",
+       "pago quincena 48": "4,308.48",
+       "pago quincena 36": "3,231.36",
+       "pago quincena 24": "2,154.24"
+    },
+    "35,000.00": {
+       "pago quincena 72": "6,652.80",
+       "pago quincena 48": "4,435.20",
+       "pago quincena 36": "3,326.40",
+       "pago quincena 24": "2,217.60"
+    },
+    "36,000.00": {
+       "pago quincena 72": "6,842.88",
+       "pago quincena 48": "4,561.92",
+       "pago quincena 36": "3,421.44",
+       "pago quincena 24": "2,280.96"
+    },
+    "37,000.00": {
+       "pago quincena 72": "7,032.96",
+       "pago quincena 48": "4,688.64",
+       "pago quincena 36": "3,516.48",
+       "pago quincena 24": "2,344.32"
+    },
+    "38,000.00": {
+       "pago quincena 72": "7,223.04",
+       "pago quincena 48": "4,815.36",
+       "pago quincena 36": "3,611.52",
+       "pago quincena 24": "2,407.68"
+    },
+    "39,000.00": {
+       "pago quincena 72": "7,413.12",
+       "pago quincena 48": "4,942.08",
+       "pago quincena 36": "3,706.56",
+       "pago quincena 24": "2,471.04"
+    },
+    "40,000.00": {
+       "pago quincena 72": "7,603.20",
+       "pago quincena 48": "5,068.80",
+       "pago quincena 36": "3,801.60",
+       "pago quincena 24": "2,534.40"
+    },
+    "41,000.00": {
+       "pago quincena 72": "7,793.28",
+       "pago quincena 48": "5,195.52",
+       "pago quincena 36": "3,896.64",
+       "pago quincena 24": "2,597.76"
+    },
+    "42,000.00": {
+       "pago quincena 72": "7,983.36",
+       "pago quincena 48": "5,322.24",
+       "pago quincena 36": "3,991.68",
+       "pago quincena 24": "2,661.12"
+    },
+    "43,000.00": {
+       "pago quincena 72": "8,173.44",
+       "pago quincena 48": "5,448.96",
+       "pago quincena 36": "4,086.72",
+       "pago quincena 24": "2,724.48"
+    },
+    "44,000.00": {
+       "pago quincena 72": "8,363.52",
+       "pago quincena 48": "5,575.68",
+       "pago quincena 36": "4,181.76",
+       "pago quincena 24": "2,787.84"
+    },
+    "45,000.00": {
+       "pago quincena 72": "8,553.60",
+       "pago quincena 48": "5,702.40",
+       "pago quincena 36": "4,276.80",
+       "pago quincena 24": "2,851.20"
+    },
+    "46,000.00": {
+       "pago quincena 72": "8,743.68",
+       "pago quincena 48": "5,829.12",
+       "pago quincena 36": "4,371.84",
+       "pago quincena 24": "2,914.56"
+    },
+    "47,000.00": {
+       "pago quincena 72": "8,933.76",
+       "pago quincena 48": "5,955.84",
+       "pago quincena 36": "4,466.88",
+       "pago quincena 24": "2,977.92"
+    },
+    "48,000.00": {
+       "pago quincena 72": "9,123.84",
+       "pago quincena 48": "6,082.56",
+       "pago quincena 36": "4,561.92",
+       "pago quincena 24": "3,041.28"
+    },
+    "49,000.00": {
+       "pago quincena 72": "9,313.92",
+       "pago quincena 48": "6,209.28",
+       "pago quincena 36": "4,656.96",
+       "pago quincena 24": "3,104.64"
+    },
+    "50,000.00": {
+       "pago quincena 72": "9,504.00",
+       "pago quincena 48": "6,336.00",
+       "pago quincena 36": "4,752.00",
+       "pago quincena 24": "3,168.00"
+    },
+    "51,000.00": {
+       "pago quincena 72": "9,694.08",
+       "pago quincena 48": "6,462.72",
+       "pago quincena 36": "4,847.04",
+       "pago quincena 24": "3,231.36"
+    },
+    "52,000.00": {
+       "pago quincena 72": "9,884.16",
+       "pago quincena 48": "6,589.44",
+       "pago quincena 36": "4,942.08",
+       "pago quincena 24": "3,294.72"
+    },
+    "53,000.00": {
+       "pago quincena 72": "10,074.24",
+       "pago quincena 48": "6,716.16",
+       "pago quincena 36": "5,037.12",
+       "pago quincena 24": "3,358.08"
+    },
+    "54,000.00": {
+       "pago quincena 72": "10,264.32",
+       "pago quincena 48": "6,842.88",
+       "pago quincena 36": "5,132.16",
+       "pago quincena 24": "3,421.44"
+    },
+    "55,000.00": {
+       "pago quincena 72": "10,454.40",
+       "pago quincena 48": "6,969.60",
+       "pago quincena 36": "5,227.20",
+       "pago quincena 24": "3,484.80"
+    },
+    "56,000.00": {
+       "pago quincena 72": "10,644.48",
+       "pago quincena 48": "7,096.32",
+       "pago quincena 36": "5,322.24",
+       "pago quincena 24": "3,548.16"
+    },
+    "57,000.00": {
+       "pago quincena 72": "10,834.56",
+       "pago quincena 48": "7,223.04",
+       "pago quincena 36": "5,417.28",
+       "pago quincena 24": "3,611.52"
+    },
+    "58,000.00": {
+       "pago quincena 72": "11,024.64",
+       "pago quincena 48": "7,349.76",
+       "pago quincena 36": "5,512.32",
+       "pago quincena 24": "3,674.88"
+    },
+    "59,000.00": {
+       "pago quincena 72": "11,214.72",
+       "pago quincena 48": "7,476.48",
+       "pago quincena 36": "5,607.36",
+       "pago quincena 24": "3,738.24"
+    },
+    "60,000.00": {
+       "pago quincena 72": "11,404.80",
+       "pago quincena 48": "7,603.20",
+       "pago quincena 36": "5,702.40",
+       "pago quincena 24": "3,801.60"
+    },
+    "61,000.00": {
+       "pago quincena 72": "11,594.88",
+       "pago quincena 48": "7,729.92",
+       "pago quincena 36": "5,797.44",
+       "pago quincena 24": "3,864.96"
+    },
+    "62,000.00": {
+       "pago quincena 72": "11,784.96",
+       "pago quincena 48": "7,856.64",
+       "pago quincena 36": "5,892.48",
+       "pago quincena 24": "3,928.32"
+    },
+    "63,000.00": {
+       "pago quincena 72": "11,975.04",
+       "pago quincena 48": "7,983.36",
+       "pago quincena 36": "5,987.52",
+       "pago quincena 24": "3,991.68"
+    },
+    "64,000.00": {
+       "pago quincena 72": "12,165.12",
+       "pago quincena 48": "8,110.08",
+       "pago quincena 36": "6,082.56",
+       "pago quincena 24": "4,055.04"
+    },
+    "65,000.00": {
+       "pago quincena 72": "12,355.20",
+       "pago quincena 48": "8,236.80",
+       "pago quincena 36": "6,177.60",
+       "pago quincena 24": "4,118.40"
+    },
+    "66,000.00": {
+       "pago quincena 72": "12,545.28",
+       "pago quincena 48": "8,363.52",
+       "pago quincena 36": "6,272.64",
+       "pago quincena 24": "4,181.76"
+    },
+    "67,000.00": {
+       "pago quincena 72": "12,735.36",
+       "pago quincena 48": "8,490.24",
+       "pago quincena 36": "6,367.68",
+       "pago quincena 24": "4,245.12"
+    },
+    "68,000.00": {
+       "pago quincena 72": "12,925.44",
+       "pago quincena 48": "8,616.96",
+       "pago quincena 36": "6,462.72",
+       "pago quincena 24": "4,308.48"
+    },
+    "69,000.00": {
+       "pago quincena 72": "13,115.52",
+       "pago quincena 48": "8,743.68",
+       "pago quincena 36": "6,557.76",
+       "pago quincena 24": "4,371.84"
+    },
+    "70,000.00": {
+       "pago quincena 72": "13,305.60",
+       "pago quincena 48": "8,870.40",
+       "pago quincena 36": "6,652.80",
+       "pago quincena 24": "4,435.20"
+    },
+    "71,000.00": {
+       "pago quincena 72": "13,495.68",
+       "pago quincena 48": "8,997.12",
+       "pago quincena 36": "6,747.84",
+       "pago quincena 24": "4,498.56"
+    },
+    "72,000.00": {
+       "pago quincena 72": "13,685.76",
+       "pago quincena 48": "9,123.84",
+       "pago quincena 36": "6,842.88",
+       "pago quincena 24": "4,561.92"
+    },
+    "73,000.00": {
+       "pago quincena 72": "13,875.84",
+       "pago quincena 48": "9,250.56",
+       "pago quincena 36": "6,937.92",
+       "pago quincena 24": "4,625.28"
+    },
+    "74,000.00": {
+       "pago quincena 72": "14,065.92",
+       "pago quincena 48": "9,377.28",
+       "pago quincena 36": "7,032.96",
+       "pago quincena 24": "4,688.64"
+    },
+    "75,000.00": {
+       "pago quincena 72": "14,256.00",
+       "pago quincena 48": "9,504.00",
+       "pago quincena 36": "7,128.00",
+       "pago quincena 24": "4,752.00"
+    },
+    "76,000.00": {
+       "pago quincena 72": "14,446.08",
+       "pago quincena 48": "9,630.72",
+       "pago quincena 36": "7,223.04",
+       "pago quincena 24": "4,815.36"
+    },
+    "77,000.00": {
+       "pago quincena 72": "14,636.16",
+       "pago quincena 48": "9,757.44",
+       "pago quincena 36": "7,318.08",
+       "pago quincena 24": "4,878.72"
+    },
+    "78,000.00": {
+       "pago quincena 72": "14,826.24",
+       "pago quincena 48": "9,884.16",
+       "pago quincena 36": "7,413.12",
+       "pago quincena 24": "4,942.08"
+    },
+    "79,000.00": {
+       "pago quincena 72": "15,016.32",
+       "pago quincena 48": "10,010.88",
+       "pago quincena 36": "7,508.16",
+       "pago quincena 24": "5,005.44"
+    },
+    "80,000.00": {
+       "pago quincena 72": "15,206.40",
+       "pago quincena 48": "10,137.60",
+       "pago quincena 36": "7,603.20",
+       "pago quincena 24": "5,068.80"
+    },
+    "81,000.00": {
+       "pago quincena 72": "15,396.48",
+       "pago quincena 48": "10,264.32",
+       "pago quincena 36": "7,698.24",
+       "pago quincena 24": "5,132.16"
+    },
+    "82,000.00": {
+       "pago quincena 72": "15,586.56",
+       "pago quincena 48": "10,391.04",
+       "pago quincena 36": "7,793.28",
+       "pago quincena 24": "5,195.52"
+    },
+    "83,000.00": {
+       "pago quincena 72": "15,776.64",
+       "pago quincena 48": "10,517.76",
+       "pago quincena 36": "7,888.32",
+       "pago quincena 24": "5,258.88"
+    },
+    "84,000.00": {
+       "pago quincena 72": "15,966.72",
+       "pago quincena 48": "10,644.48",
+       "pago quincena 36": "7,983.36",
+       "pago quincena 24": "5,322.24"
+    },
+    "85,000.00": {
+       "pago quincena 72": "16,156.80",
+       "pago quincena 48": "10,771.20",
+       "pago quincena 36": "8,078.40",
+       "pago quincena 24": "5,385.60"
+    },
+    "86,000.00": {
+       "pago quincena 72": "16,346.88",
+       "pago quincena 48": "10,897.92",
+       "pago quincena 36": "8,173.44",
+       "pago quincena 24": "5,448.96"
+    },
+    "87,000.00": {
+       "pago quincena 72": "16,536.96",
+       "pago quincena 48": "11,024.64",
+       "pago quincena 36": "8,268.48",
+       "pago quincena 24": "5,512.32"
+    },
+    "88,000.00": {
+       "pago quincena 72": "16,727.04",
+       "pago quincena 48": "11,151.36",
+       "pago quincena 36": "8,363.52",
+       "pago quincena 24": "5,575.68"
+    },
+    "89,000.00": {
+       "pago quincena 72": "16,917.12",
+       "pago quincena 48": "11,278.08",
+       "pago quincena 36": "8,458.56",
+       "pago quincena 24": "5,639.04"
+    },
+    "90,000.00": {
+       "pago quincena 72": "17,107.20",
+       "pago quincena 48": "11,404.80",
+       "pago quincena 36": "8,553.60",
+       "pago quincena 24": "5,702.40"
+    },
+    "91,000.00": {
+       "pago quincena 72": "17,297.28",
+       "pago quincena 48": "11,531.52",
+       "pago quincena 36": "8,648.64",
+       "pago quincena 24": "5,765.76"
+    },
+    "92,000.00": {
+       "pago quincena 72": "17,487.36",
+       "pago quincena 48": "11,658.24",
+       "pago quincena 36": "8,743.68",
+       "pago quincena 24": "5,829.12"
+    },
+    "93,000.00": {
+       "pago quincena 72": "17,677.44",
+       "pago quincena 48": "11,784.96",
+       "pago quincena 36": "8,838.72",
+       "pago quincena 24": "5,892.48"
+    },
+    "94,000.00": {
+       "pago quincena 72": "17,867.52",
+       "pago quincena 48": "11,911.68",
+       "pago quincena 36": "8,933.76",
+       "pago quincena 24": "5,955.84"
+    },
+    "95,000.00": {
+       "pago quincena 72": "18,057.60",
+       "pago quincena 48": "12,038.40",
+       "pago quincena 36": "9,028.80",
+       "pago quincena 24": "6,019.20"
+    },
+    "96,000.00": {
+       "pago quincena 72": "18,247.68",
+       "pago quincena 48": "12,165.12",
+       "pago quincena 36": "9,123.84",
+       "pago quincena 24": "6,082.56"
+    },
+    "97,000.00": {
+       "pago quincena 72": "18,437.76",
+       "pago quincena 48": "12,291.84",
+       "pago quincena 36": "9,218.88",
+       "pago quincena 24": "6,145.92"
+    },
+    "98,000.00": {
+       "pago quincena 72": "18,627.84",
+       "pago quincena 48": "12,418.56",
+       "pago quincena 36": "9,313.92",
+       "pago quincena 24": "6,209.28"
+    },
+    "99,000.00": {
+       "pago quincena 72": "18,817.92",
+       "pago quincena 48": "12,545.28",
+       "pago quincena 36": "9,408.96",
+       "pago quincena 24": "6,272.64"
+    },
+    "100,000.00": {
+       "pago quincena 72": "19,008.00",
+       "pago quincena 48": "12,672.00",
+       "pago quincena 36": "9,504.00",
+       "pago quincena 24": "6,336.00"
+    },
+    "101,000.00": {
+       "pago quincena 72": "19,198.08",
+       "pago quincena 48": "12,798.72",
+       "pago quincena 36": "9,599.04",
+       "pago quincena 24": "6,399.36"
+    },
+    "102,000.00": {
+       "pago quincena 72": "19,388.16",
+       "pago quincena 48": "12,925.44",
+       "pago quincena 36": "9,694.08",
+       "pago quincena 24": "6,462.72"
+    },
+    "103,000.00": {
+       "pago quincena 72": "19,578.24",
+       "pago quincena 48": "13,052.16",
+       "pago quincena 36": "9,789.12",
+       "pago quincena 24": "6,526.08"
+    },
+    "104,000.00": {
+       "pago quincena 72": "19,768.32",
+       "pago quincena 48": "13,178.88",
+       "pago quincena 36": "9,884.16",
+       "pago quincena 24": "6,589.44"
+    },
+    "105,000.00": {
+       "pago quincena 72": "19,958.40",
+       "pago quincena 48": "13,305.60",
+       "pago quincena 36": "9,979.20",
+       "pago quincena 24": "6,652.80"
+    },
+    "106,000.00": {
+       "pago quincena 72": "20,148.48",
+       "pago quincena 48": "13,432.32",
+       "pago quincena 36": "10,074.24",
+       "pago quincena 24": "6,716.16"
+    },
+    "107,000.00": {
+       "pago quincena 72": "20,338.56",
+       "pago quincena 48": "13,559.04",
+       "pago quincena 36": "10,169.28",
+       "pago quincena 24": "6,779.52"
+    },
+    "108,000.00": {
+       "pago quincena 72": "20,528.64",
+       "pago quincena 48": "13,685.76",
+       "pago quincena 36": "10,264.32",
+       "pago quincena 24": "6,842.88"
+    },
+    "109,000.00": {
+       "pago quincena 72": "20,718.72",
+       "pago quincena 48": "13,812.48",
+       "pago quincena 36": "10,359.36",
+       "pago quincena 24": "6,906.24"
+    },
+    "110,000.00": {
+       "pago quincena 72": "20,908.80",
+       "pago quincena 48": "13,939.20",
+       "pago quincena 36": "10,454.40",
+       "pago quincena 24": "6,969.60"
+    },
+    "111,000.00": {
+       "pago quincena 72": "21,098.88",
+       "pago quincena 48": "14,065.92",
+       "pago quincena 36": "10,549.44",
+       "pago quincena 24": "7,032.96"
+    },
+    "112,000.00": {
+       "pago quincena 72": "21,288.96",
+       "pago quincena 48": "14,192.64",
+       "pago quincena 36": "10,644.48",
+       "pago quincena 24": "7,096.32"
+    },
+    "113,000.00": {
+       "pago quincena 72": "21,479.04",
+       "pago quincena 48": "14,319.36",
+       "pago quincena 36": "10,739.52",
+       "pago quincena 24": "7,159.68"
+    },
+    "114,000.00": {
+       "pago quincena 72": "21,669.12",
+       "pago quincena 48": "14,446.08",
+       "pago quincena 36": "10,834.56",
+       "pago quincena 24": "7,223.04"
+    },
+    "115,000.00": {
+       "pago quincena 72": "21,859.20",
+       "pago quincena 48": "14,572.80",
+       "pago quincena 36": "10,929.60",
+       "pago quincena 24": "7,286.40"
+    },
+    "116,000.00": {
+       "pago quincena 72": "22,049.28",
+       "pago quincena 48": "14,699.52",
+       "pago quincena 36": "11,024.64",
+       "pago quincena 24": "7,349.76"
+    },
+    "117,000.00": {
+       "pago quincena 72": "22,239.36",
+       "pago quincena 48": "14,826.24",
+       "pago quincena 36": "11,119.68",
+       "pago quincena 24": "7,413.12"
+    },
+    "118,000.00": {
+       "pago quincena 72": "22,429.44",
+       "pago quincena 48": "14,952.96",
+       "pago quincena 36": "11,214.72",
+       "pago quincena 24": "7,476.48"
+    },
+    "119,000.00": {
+       "pago quincena 72": "22,619.52",
+       "pago quincena 48": "15,079.68",
+       "pago quincena 36": "11,309.76",
+       "pago quincena 24": "7,539.84"
+    },
+    "120,000.00": {
+       "pago quincena 72": "22,809.60",
+       "pago quincena 48": "15,206.40",
+       "pago quincena 36": "11,404.80",
+       "pago quincena 24": "7,603.20"
+    },
+    "121,000.00": {
+       "pago quincena 72": "22,999.68",
+       "pago quincena 48": "15,333.12",
+       "pago quincena 36": "11,499.84",
+       "pago quincena 24": "7,666.56"
+    },
+    "122,000.00": {
+       "pago quincena 72": "23,189.76",
+       "pago quincena 48": "15,459.84",
+       "pago quincena 36": "11,594.88",
+       "pago quincena 24": "7,729.92"
+    },
+    "123,000.00": {
+       "pago quincena 72": "23,379.84",
+       "pago quincena 48": "15,586.56",
+       "pago quincena 36": "11,689.92",
+       "pago quincena 24": "7,793.28"
+    },
+    "124,000.00": {
+       "pago quincena 72": "23,569.92",
+       "pago quincena 48": "15,713.28",
+       "pago quincena 36": "11,784.96",
+       "pago quincena 24": "7,856.64"
+    },
+    "125,000.00": {
+       "pago quincena 72": "23,760.00",
+       "pago quincena 48": "15,840.00",
+       "pago quincena 36": "11,880.00",
+       "pago quincena 24": "7,920.00"
+    },
+    "126,000.00": {
+       "pago quincena 72": "23,950.08",
+       "pago quincena 48": "15,966.72",
+       "pago quincena 36": "11,975.04",
+       "pago quincena 24": "7,983.36"
+    },
+    "127,000.00": {
+       "pago quincena 72": "24,140.16",
+       "pago quincena 48": "16,093.44",
+       "pago quincena 36": "12,070.08",
+       "pago quincena 24": "8,046.72"
+    },
+    "128,000.00": {
+       "pago quincena 72": "24,330.24",
+       "pago quincena 48": "16,220.16",
+       "pago quincena 36": "12,165.12",
+       "pago quincena 24": "8,110.08"
+    },
+    "129,000.00": {
+       "pago quincena 72": "24,520.32",
+       "pago quincena 48": "16,346.88",
+       "pago quincena 36": "12,260.16",
+       "pago quincena 24": "8,173.44"
+    },
+    "130,000.00": {
+       "pago quincena 72": "24,710.40",
+       "pago quincena 48": "16,473.60",
+       "pago quincena 36": "12,355.20",
+       "pago quincena 24": "8,236.80"
+    },
+    "131,000.00": {
+       "pago quincena 72": "24,900.48",
+       "pago quincena 48": "16,600.32",
+       "pago quincena 36": "12,450.24",
+       "pago quincena 24": "8,300.16"
+    },
+    "132,000.00": {
+       "pago quincena 72": "25,090.56",
+       "pago quincena 48": "16,727.04",
+       "pago quincena 36": "12,545.28",
+       "pago quincena 24": "8,363.52"
+    },
+    "133,000.00": {
+       "pago quincena 72": "25,280.64",
+       "pago quincena 48": "16,853.76",
+       "pago quincena 36": "12,640.32",
+       "pago quincena 24": "8,426.88"
+    },
+    "134,000.00": {
+       "pago quincena 72": "25,470.72",
+       "pago quincena 48": "16,980.48",
+       "pago quincena 36": "12,735.36",
+       "pago quincena 24": "8,490.24"
+    },
+    "135,000.00": {
+       "pago quincena 72": "25,660.80",
+       "pago quincena 48": "17,107.20",
+       "pago quincena 36": "12,830.40",
+       "pago quincena 24": "8,553.60"
+    },
+    "136,000.00": {
+       "pago quincena 72": "25,850.88",
+       "pago quincena 48": "17,233.92",
+       "pago quincena 36": "12,925.44",
+       "pago quincena 24": "8,616.96"
+    },
+    "137,000.00": {
+       "pago quincena 72": "26,040.96",
+       "pago quincena 48": "17,360.64",
+       "pago quincena 36": "13,020.48",
+       "pago quincena 24": "8,680.32"
+    },
+    "138,000.00": {
+       "pago quincena 72": "26,231.04",
+       "pago quincena 48": "17,487.36",
+       "pago quincena 36": "13,115.52",
+       "pago quincena 24": "8,743.68"
+    },
+    "139,000.00": {
+       "pago quincena 72": "26,421.12",
+       "pago quincena 48": "17,614.08",
+       "pago quincena 36": "13,210.56",
+       "pago quincena 24": "8,807.04"
+    },
+    "140,000.00": {
+       "pago quincena 72": "26,611.20",
+       "pago quincena 48": "17,740.80",
+       "pago quincena 36": "13,305.60",
+       "pago quincena 24": "8,870.40"
+    },
+    "141,000.00": {
+       "pago quincena 72": "26,801.28",
+       "pago quincena 48": "17,867.52",
+       "pago quincena 36": "13,400.64",
+       "pago quincena 24": "8,933.76"
+    },
+    "142,000.00": {
+       "pago quincena 72": "26,991.36",
+       "pago quincena 48": "17,994.24",
+       "pago quincena 36": "13,495.68",
+       "pago quincena 24": "8,997.12"
+    },
+    "143,000.00": {
+       "pago quincena 72": "27,181.44",
+       "pago quincena 48": "18,120.96",
+       "pago quincena 36": "13,590.72",
+       "pago quincena 24": "9,060.48"
+    },
+    "144,000.00": {
+       "pago quincena 72": "27,371.52",
+       "pago quincena 48": "18,247.68",
+       "pago quincena 36": "13,685.76",
+       "pago quincena 24": "9,123.84"
+    },
+    "145,000.00": {
+       "pago quincena 72": "27,561.60",
+       "pago quincena 48": "18,374.40",
+       "pago quincena 36": "13,780.80",
+       "pago quincena 24": "9,187.20"
+    },
+    "146,000.00": {
+       "pago quincena 72": "27,751.68",
+       "pago quincena 48": "18,501.12",
+       "pago quincena 36": "13,875.84",
+       "pago quincena 24": "9,250.56"
+    },
+    "147,000.00": {
+       "pago quincena 72": "27,941.76",
+       "pago quincena 48": "18,627.84",
+       "pago quincena 36": "13,970.88",
+       "pago quincena 24": "9,313.92"
+    },
+    "148,000.00": {
+       "pago quincena 72": "28,131.84",
+       "pago quincena 48": "18,754.56",
+       "pago quincena 36": "14,065.92",
+       "pago quincena 24": "9,377.28"
+    },
+    "149,000.00": {
+       "pago quincena 72": "28,321.92",
+       "pago quincena 48": "18,881.28",
+       "pago quincena 36": "14,160.96",
+       "pago quincena 24": "9,440.64"
+    },
+    "150,000.00": {
+       "pago quincena 72": "28,512.00",
+       "pago quincena 48": "19,008.00",
+       "pago quincena 36": "14,256.00",
+       "pago quincena 24": "9,504.00"
+    },
+    "151,000.00": {
+       "pago quincena 72": "28,702.08",
+       "pago quincena 48": "19,134.72",
+       "pago quincena 36": "14,351.04",
+       "pago quincena 24": "9,567.36"
+    },
+    "152,000.00": {
+       "pago quincena 72": "28,892.16",
+       "pago quincena 48": "19,261.44",
+       "pago quincena 36": "14,446.08",
+       "pago quincena 24": "9,630.72"
+    },
+    "153,000.00": {
+       "pago quincena 72": "29,082.24",
+       "pago quincena 48": "19,388.16",
+       "pago quincena 36": "14,541.12",
+       "pago quincena 24": "9,694.08"
+    },
+    "154,000.00": {
+       "pago quincena 72": "29,272.32",
+       "pago quincena 48": "19,514.88",
+       "pago quincena 36": "14,636.16",
+       "pago quincena 24": "9,757.44"
+    },
+    "155,000.00": {
+       "pago quincena 72": "29,462.40",
+       "pago quincena 48": "19,641.60",
+       "pago quincena 36": "14,731.20",
+       "pago quincena 24": "9,820.80"
+    },
+    "156,000.00": {
+       "pago quincena 72": "29,652.48",
+       "pago quincena 48": "19,768.32",
+       "pago quincena 36": "14,826.24",
+       "pago quincena 24": "9,884.16"
+    },
+    "157,000.00": {
+       "pago quincena 72": "29,842.56",
+       "pago quincena 48": "19,895.04",
+       "pago quincena 36": "14,921.28",
+       "pago quincena 24": "9,947.52"
+    },
+    "158,000.00": {
+       "pago quincena 72": "30,032.64",
+       "pago quincena 48": "20,021.76",
+       "pago quincena 36": "15,016.32",
+       "pago quincena 24": "10,010.88"
+    },
+    "159,000.00": {
+       "pago quincena 72": "30,222.72",
+       "pago quincena 48": "20,148.48",
+       "pago quincena 36": "15,111.36",
+       "pago quincena 24": "10,074.24"
+    },
+    "160,000.00": {
+       "pago quincena 72": "30,412.80",
+       "pago quincena 48": "20,275.20",
+       "pago quincena 36": "15,206.40",
+       "pago quincena 24": "10,137.60"
+    },
+    "161,000.00": {
+       "pago quincena 72": "30,602.88",
+       "pago quincena 48": "20,401.92",
+       "pago quincena 36": "15,301.44",
+       "pago quincena 24": "10,200.96"
+    },
+    "162,000.00": {
+       "pago quincena 72": "30,792.96",
+       "pago quincena 48": "20,528.64",
+       "pago quincena 36": "15,396.48",
+       "pago quincena 24": "10,264.32"
+    },
+    "163,000.00": {
+       "pago quincena 72": "30,983.04",
+       "pago quincena 48": "20,655.36",
+       "pago quincena 36": "15,491.52",
+       "pago quincena 24": "10,327.68"
+    },
+    "164,000.00": {
+       "pago quincena 72": "31,173.12",
+       "pago quincena 48": "20,782.08",
+       "pago quincena 36": "15,586.56",
+       "pago quincena 24": "10,391.04"
+    },
+    "165,000.00": {
+       "pago quincena 72": "31,363.20",
+       "pago quincena 48": "20,908.80",
+       "pago quincena 36": "15,681.60",
+       "pago quincena 24": "10,454.40"
+    },
+    "166,000.00": {
+       "pago quincena 72": "31,553.28",
+       "pago quincena 48": "21,035.52",
+       "pago quincena 36": "15,776.64",
+       "pago quincena 24": "10,517.76"
+    },
+    "167,000.00": {
+       "pago quincena 72": "31,743.36",
+       "pago quincena 48": "21,162.24",
+       "pago quincena 36": "15,871.68",
+       "pago quincena 24": "10,581.12"
+    },
+    "168,000.00": {
+       "pago quincena 72": "31,933.44",
+       "pago quincena 48": "21,288.96",
+       "pago quincena 36": "15,966.72",
+       "pago quincena 24": "10,644.48"
+    },
+    "169,000.00": {
+       "pago quincena 72": "32,123.52",
+       "pago quincena 48": "21,415.68",
+       "pago quincena 36": "16,061.76",
+       "pago quincena 24": "10,707.84"
+    },
+    "170,000.00": {
+       "pago quincena 72": "32,313.60",
+       "pago quincena 48": "21,542.40",
+       "pago quincena 36": "16,156.80",
+       "pago quincena 24": "10,771.20"
+    },
+    "171,000.00": {
+       "pago quincena 72": "32,503.68",
+       "pago quincena 48": "21,669.12",
+       "pago quincena 36": "16,251.84",
+       "pago quincena 24": "10,834.56"
+    },
+    "172,000.00": {
+       "pago quincena 72": "32,693.76",
+       "pago quincena 48": "21,795.84",
+       "pago quincena 36": "16,346.88",
+       "pago quincena 24": "10,897.92"
+    },
+    "173,000.00": {
+       "pago quincena 72": "32,883.84",
+       "pago quincena 48": "21,922.56",
+       "pago quincena 36": "16,441.92",
+       "pago quincena 24": "10,961.28"
+    },
+    "174,000.00": {
+       "pago quincena 72": "33,073.92",
+       "pago quincena 48": "22,049.28",
+       "pago quincena 36": "16,536.96",
+       "pago quincena 24": "11,024.64"
+    },
+    "175,000.00": {
+       "pago quincena 72": "33,264.00",
+       "pago quincena 48": "22,176.00",
+       "pago quincena 36": "16,632.00",
+       "pago quincena 24": "11,088.00"
+    },
+    "176,000.00": {
+       "pago quincena 72": "33,454.08",
+       "pago quincena 48": "22,302.72",
+       "pago quincena 36": "16,727.04",
+       "pago quincena 24": "11,151.36"
+    },
+    "177,000.00": {
+       "pago quincena 72": "33,644.16",
+       "pago quincena 48": "22,429.44",
+       "pago quincena 36": "16,822.08",
+       "pago quincena 24": "11,214.72"
+    },
+    "178,000.00": {
+       "pago quincena 72": "33,834.24",
+       "pago quincena 48": "22,556.16",
+       "pago quincena 36": "16,917.12",
+       "pago quincena 24": "11,278.08"
+    },
+    "179,000.00": {
+       "pago quincena 72": "34,024.32",
+       "pago quincena 48": "22,682.88",
+       "pago quincena 36": "17,012.16",
+       "pago quincena 24": "11,341.44"
+    },
+    "180,000.00": {
+       "pago quincena 72": "34,214.40",
+       "pago quincena 48": "22,809.60",
+       "pago quincena 36": "17,107.20",
+       "pago quincena 24": "11,404.80"
+    },
+    "181,000.00": {
+       "pago quincena 72": "34,404.48",
+       "pago quincena 48": "22,936.32",
+       "pago quincena 36": "17,202.24",
+       "pago quincena 24": "11,468.16"
+    },
+    "182,000.00": {
+       "pago quincena 72": "34,594.56",
+       "pago quincena 48": "23,063.04",
+       "pago quincena 36": "17,297.28",
+       "pago quincena 24": "11,531.52"
+    },
+    "183,000.00": {
+       "pago quincena 72": "34,784.64",
+       "pago quincena 48": "23,189.76",
+       "pago quincena 36": "17,392.32",
+       "pago quincena 24": "11,594.88"
+    },
+    "184,000.00": {
+       "pago quincena 72": "34,974.72",
+       "pago quincena 48": "23,316.48",
+       "pago quincena 36": "17,487.36",
+       "pago quincena 24": "11,658.24"
+    },
+    "185,000.00": {
+       "pago quincena 72": "35,164.80",
+       "pago quincena 48": "23,443.20",
+       "pago quincena 36": "17,582.40",
+       "pago quincena 24": "11,721.60"
+    },
+    "186,000.00": {
+       "pago quincena 72": "35,354.88",
+       "pago quincena 48": "23,569.92",
+       "pago quincena 36": "17,677.44",
+       "pago quincena 24": "11,784.96"
+    },
+    "187,000.00": {
+       "pago quincena 72": "35,544.96",
+       "pago quincena 48": "23,696.64",
+       "pago quincena 36": "17,772.48",
+       "pago quincena 24": "11,848.32"
+    },
+    "188,000.00": {
+       "pago quincena 72": "35,735.04",
+       "pago quincena 48": "23,823.36",
+       "pago quincena 36": "17,867.52",
+       "pago quincena 24": "11,911.68"
+    },
+    "189,000.00": {
+       "pago quincena 72": "35,925.12",
+       "pago quincena 48": "23,950.08",
+       "pago quincena 36": "17,962.56",
+       "pago quincena 24": "11,975.04"
+    },
+    "190,000.00": {
+       "pago quincena 72": "36,115.20",
+       "pago quincena 48": "24,076.80",
+       "pago quincena 36": "18,057.60",
+       "pago quincena 24": "12,038.40"
+    },
+    "191,000.00": {
+       "pago quincena 72": "36,305.28",
+       "pago quincena 48": "24,203.52",
+       "pago quincena 36": "18,152.64",
+       "pago quincena 24": "12,101.76"
+    },
+    "192,000.00": {
+       "pago quincena 72": "36,495.36",
+       "pago quincena 48": "24,330.24",
+       "pago quincena 36": "18,247.68",
+       "pago quincena 24": "12,165.12"
+    },
+    "193,000.00": {
+       "pago quincena 72": "36,685.44",
+       "pago quincena 48": "24,456.96",
+       "pago quincena 36": "18,342.72",
+       "pago quincena 24": "12,228.48"
+    },
+    "194,000.00": {
+       "pago quincena 72": "36,875.52",
+       "pago quincena 48": "24,583.68",
+       "pago quincena 36": "18,437.76",
+       "pago quincena 24": "12,291.84"
+    },
+    "195,000.00": {
+       "pago quincena 72": "37,065.60",
+       "pago quincena 48": "24,710.40",
+       "pago quincena 36": "18,532.80",
+       "pago quincena 24": "12,355.20"
+    },
+    "196,000.00": {
+       "pago quincena 72": "37,255.68",
+       "pago quincena 48": "24,837.12",
+       "pago quincena 36": "18,627.84",
+       "pago quincena 24": "12,418.56"
+    },
+    "197,000.00": {
+       "pago quincena 72": "37,445.76",
+       "pago quincena 48": "24,963.84",
+       "pago quincena 36": "18,722.88",
+       "pago quincena 24": "12,481.92"
+    },
+    "198,000.00": {
+       "pago quincena 72": "37,635.84",
+       "pago quincena 48": "25,090.56",
+       "pago quincena 36": "18,817.92",
+       "pago quincena 24": "12,545.28"
+    },
+    "199,000.00": {
+       "pago quincena 72": "37,825.92",
+       "pago quincena 48": "25,217.28",
+       "pago quincena 36": "18,912.96",
+       "pago quincena 24": "12,608.64"
+    },
+    "200,000.00": {
+       "pago quincena 72": "38,016.00",
+       "pago quincena 48": "25,344.00",
+       "pago quincena 36": "19,008.00",
+       "pago quincena 24": "12,672.00"
+    }
+ }

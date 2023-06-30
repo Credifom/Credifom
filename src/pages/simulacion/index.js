@@ -14,12 +14,14 @@ export default function Simulacion() {
 
     const [monto, setMonto] = useState(0)
     const [plazo, setPlazo] = useState(0)
+    const [place, setPlace] = useState('')
 
 
     useEffect(() => {
         if (router.isReady){
             setMonto(router.query.monto); 
             setPlazo(router.query.plazo); 
+            setPlace(router.query.ciudad); 
         }
     }, [router.isReady]);
 
@@ -39,7 +41,7 @@ export default function Simulacion() {
 
                 {
                     monto != 0 && plazo !==0 ?
-                    <ResultsOne money={monto} fortnightly={plazo} />
+                    <ResultsOne money={monto} fortnightly={plazo} city={place} />
                     :
                     <></>
                 }

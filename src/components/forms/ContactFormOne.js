@@ -1,13 +1,15 @@
 import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
-const ContactFormOne = ({formData, setFormData}) => {
+const ContactFormOne = ({formData, setFormData, setCities}) => {
 
     // const [formData, setFormData] = useState({
     //     money: '2000',
     //     fortnightly: '0'
     // });
+
+    const [places] = useState(require('data/results/places.json'));
 
     var values = ['24', '36', '48', '72', '96']
 
@@ -49,6 +51,10 @@ const ContactFormOne = ({formData, setFormData}) => {
         e.preventDefault();
         console.log(formData)
 
+        const greaterThanTen = places.filter(element => element.amountMin <= formData.money && element.amountMax >= formData.money && element.terms.includes(parseInt(values[formData.fortnightly])));
+        console.log(greaterThanTen)
+        setCities(greaterThanTen)
+
         const body = document.querySelector('body');
         const html = document.querySelector('html');
 
@@ -63,14 +69,14 @@ const ContactFormOne = ({formData, setFormData}) => {
                     <Col xs={12}>
                         <div className="question">
                             <p>¿Cuánto dinero necesitas?</p>
-                            <p id="rangeValue">$2000</p>
+                            <p id="rangeValue">$2,000</p>
                         </div>
                         <div className="slider">
                             <input id="input-range" name="input-range" type="range" min="2000" max="300000" step="1000" value={formData.money}
                                 onChange={(event) => {
                                     setFormData({ ...formData, money: event.target.value })
                                 }}
-                                onInput={() => rangeValue.innerText = "$" + document.getElementById("input-range").value} />
+                                onInput={() => rangeValue.innerText = "$" + (parseInt(document.getElementById("input-range").value)).toLocaleString("en-US")} />
                             <div className="range-text">
                                 <p>$2,000</p>
                                 <p>$300,000</p>

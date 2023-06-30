@@ -3,7 +3,7 @@ import {Row, Col, Container} from 'react-bootstrap';
 import Copyright from "components/footer/Copyright";
 import ContactFormTwo from 'components/forms/ContactFormTwo';
 
-const FooterOne = ({formData, setFormData, submit}) => {
+const FooterOne = ({formData, setFormData, submit, setCities}) => {
     return (
         <footer
             className="page-footer" id="contacto" style={{scrollMarginTop:"40px"}}>
@@ -20,7 +20,7 @@ const FooterOne = ({formData, setFormData, submit}) => {
                     </Col>
 
                     <Col lg={6} xl={{span:5, offset: 1}}>
-                        <ContactFormTwo formData={formData} setFormData={setFormData}/>
+                        <ContactFormTwo formData={formData} setFormData={setFormData} setCities={setCities}/>
                     </Col>
                 </Row>
             }

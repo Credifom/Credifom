@@ -24,6 +24,7 @@ export default function Home() {
   });
 
   const [submitForm, setSubmitForm] = useState(false)
+  const [cities, setCities] = useState([])
 
   useEffect(() => {
     console.log(formData)
@@ -41,9 +42,9 @@ export default function Home() {
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
-      <LayoutDefault className="template-color-1 template-font-1 bg_color--1" formData={formData} setFormData={setFormData}>
+      <LayoutDefault className="template-color-1 template-font-1 bg_color--1" formData={formData} setFormData={setFormData} cities={cities}>
         <HeaderOne />
-        <HeroBannerOne formData={formData} setFormData={setFormData} />
+        <HeroBannerOne formData={formData} setFormData={setFormData} setCities={setCities}/>
         <ClientLogoOne
           arrows={false}
           dots={false}
@@ -56,7 +57,7 @@ export default function Home() {
 
         <AboutTwo />
         <IconBoxOne />
-        <FooterOne formData={formData} setFormData={setFormData} submit={submitForm} />
+        <FooterOne formData={formData} setFormData={setFormData} submit={submitForm} setCities={setCities} />
 
       </LayoutDefault>
     </>

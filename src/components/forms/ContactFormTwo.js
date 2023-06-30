@@ -1,13 +1,15 @@
 import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
-const ContactFormTwo = ({ formData, setFormData }) => {
+const ContactFormTwo = ({ formData, setFormData, setCities}) => {
 
     // const [formData, setFormData] = useState({
     //     money: '2000',
     //     fortnightly: '0'
     // });
+
+    const [places] = useState(require('data/results/places.json'));
 
     var values = ['24', '36', '48', '72', '96']
 
@@ -48,6 +50,10 @@ const ContactFormTwo = ({ formData, setFormData }) => {
         e.preventDefault();
         console.log(formData)
 
+        const greaterThanTen = places.filter(element => element.amountMin <= formData.money && element.amountMax >= formData.money && element.terms.includes(parseInt(values[formData.fortnightly])));
+        console.log(greaterThanTen)
+        setCities(greaterThanTen)
+
         const body = document.querySelector('body');
         const html = document.querySelector('html');
 
@@ -69,7 +75,7 @@ const ContactFormTwo = ({ formData, setFormData }) => {
                                 onChange={(event) => {
                                     setFormData({ ...formData, money: event.target.value })
                                 }}
-                                onInput={() => rangeValueF.innerText = "$" + document.getElementById("input-rangeF").value} />
+                                onInput={() => rangeValueF.innerText = "$" + (parseInt(document.getElementById("input-range").value)).toLocaleString("en-US")} />
                             <div className="range-text">
                                 <p>$2,000</p>
                                 <p>$300,000</p>
