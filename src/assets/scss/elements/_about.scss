@@ -103,6 +103,11 @@
           margin-right: auto;
           margin-left: auto;
 
+          .thumb{
+            width: 60px;
+            height: 60px;
+          }
+
           @media #{$sm-layout} {
             width: auto;
           }

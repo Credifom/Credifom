@@ -43,6 +43,10 @@
     overflow: visible;
 
     .carousel-slider {
+      .thumb{
+        width: 40px;
+        height: 40px;
+      }
       display: flex;
       justify-content: center;
       border-radius: 8px;
