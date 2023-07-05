@@ -18,7 +18,7 @@ const ClientLogoOne = ({arrows, dots, wrapClasses, variant}) => {
         grabCursor: true,
         breakpoints: {
             320: {
-                slidesPerView: 2
+                slidesPerView: 1
             },
             601: {
                 slidesPerView: 2

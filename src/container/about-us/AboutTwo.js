@@ -60,6 +60,7 @@ const AboutTwo = () => {
                 "settings": {
                     vertical: false,
                     slidesToShow: 1,
+                    waitForAnimate : false, pauseOnFocus   : false, pauseOnHover   : false, swipe : false,                   
                     arrows: false,
                 }
             }

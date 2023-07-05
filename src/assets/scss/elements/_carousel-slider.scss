@@ -2,6 +2,10 @@
     Custom Carousel Area 
 ===========================*/
 
+.slick-slider .slick-track, .slick-slider .slick-list{
+  transition-timing-function: linear !important;
+}
+
 .cities {
   display: flex;
   justify-content: center;

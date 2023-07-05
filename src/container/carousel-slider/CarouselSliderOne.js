@@ -106,7 +106,7 @@ const CarouselSliderOne = () => {
                 "breakpoint": 801,
                 "settings": {
                     arrows: false,
-                    variableWidth: false,
+                 
                     slidesToShow: 1
                 }
             },
@@ -114,7 +114,7 @@ const CarouselSliderOne = () => {
                 "breakpoint": 577,
                 "settings": {
                     arrows: false,
-                    variableWidth: false,
+ 
                     slidesToShow: 1
                 }
             }
@@ -142,7 +142,7 @@ const CarouselSliderOne = () => {
                 "breakpoint": 801,
                 "settings": {
                     arrows: false,
-                    variableWidth: false,
+    
                     slidesToShow: 1
                 }
             },
@@ -150,7 +150,7 @@ const CarouselSliderOne = () => {
                 "breakpoint": 577,
                 "settings": {
                     arrows: false,
-                    variableWidth: false,
+                    waitForAnimate : false, pauseOnFocus   : false, pauseOnHover   : false, swipe : false,                   
                     slidesToShow: 1
                 }
             }
