@@ -24,7 +24,7 @@ const ClientLogoOne = ({arrows, dots, wrapClasses, variant}) => {
                 slidesPerView: 2
             },
             992: {
-                slidesPerView: 5
+                slidesPerView: 3
             }
         }
     };
@@ -41,7 +41,7 @@ const ClientLogoOne = ({arrows, dots, wrapClasses, variant}) => {
     };
 
     return (
-        <div className={`bk-brand-area bg_color--1 pt--120 pt_md--80 pt_sm--80 ${wrapClasses ? wrapClasses : ""}`}>
+        <div className={`bk-brand-area bg_color--1 pt--150 pt_md--80 pt_sm--80 ${wrapClasses ? wrapClasses : ""}`}>
             <Container fluid="sm">
                 <Row>
                     <Col xs={12}>

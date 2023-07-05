@@ -3,8 +3,35 @@ import Button from "components/button";
 import SlickSlider from "components/slick";
 import CarouselSliderItem from "components/carousel-slider";
 import carouselSliderData from '../../data/carousel-slider/CarouselSliderThree.json';
+import SliderSwiper from "components/swiper";
+import { useState } from 'react';
 
 const AboutTwo = () => {
+
+    const [swiper, updateSwiper] = useState(null);
+
+    const params = {
+        autoplay: {
+            delay: 1,
+            disableOnInteraction: false
+        },
+        slidesPerView: "auto",
+        direction:"vertical",
+        speed: 4000,
+        loop: true,
+        grabCursor: true,
+        breakpoints: {
+            320: {
+                slidesPerView: 2
+            },
+            601: {
+                slidesPerView: 2
+            },
+            992: {
+                slidesPerView: 4
+            }
+        }
+    };
 
     const settings = {
         dots: false,
@@ -81,7 +108,26 @@ const AboutTwo = () => {
                                 />
                             ))}
                         </SlickSlider>
-                    </Col>
+                    </Col> 
+
+                    {/* <Col xs={12}>
+                        <div className="brand-wrapper">
+                            <div className={`discount__list brand-default carousel-vertical-container pt_sm--40`}>
+                                <SliderSwiper settings={params} reference={updateSwiper} classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
+                                    {carouselSliderData.map(carousel => (
+                                        <CarouselSliderItem
+                                           key={carousel.id}
+                                    center={false}
+                                    title={carousel.title}
+                                    icon={carousel.icon}
+                                            className={"swiper-slide discount-item"}
+                                        />
+                                    ))}
+                                </SliderSwiper>
+
+                            </div>
+                        </div>
+                    </Col> */}
                 </Row>
             </Container>
         </div>

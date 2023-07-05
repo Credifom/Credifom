@@ -2,6 +2,19 @@
     Custom Carousel Area 
 ===========================*/
 
+.cities {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: #EBE8FD;
+  padding: 16px;
+  margin: 0 15px;
+
+}
+
+
+
 .carousel-vertical-container {
   position: absolute;
   right: 0;

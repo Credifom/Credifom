@@ -2,6 +2,28 @@
     About Area 
 ===========================*/
 
+.discount-item {
+  width: 404px;
+  border-radius: 8px;
+  background: #FFF;
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  margin-bottom: 24px;
+  margin-right: auto;
+  margin-left: auto;
+
+  @media #{$sm-layout} {
+    width: auto;
+  }
+
+  .content{
+    h5{
+      font-size: 18px;
+    }
+  }
+}
+
 .image-section {
   img {
     width: 100%;

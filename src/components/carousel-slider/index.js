@@ -1,9 +1,9 @@
 import Image from "next/image";
 import thumb from "../../../public/img/icons/check.svg"
 
-const CarouselSliderItem = ({center, title, icon}) => {
+const CarouselSliderItem = ({center, title, icon, className}) => {
     return (
-        <div className={`carousel-slider ${center ? "text-center" : 'text-left'}`}>
+        <div className={`carousel-slider ${center ? "text-center" : 'text-left'} ${className && className}`}>
             {thumb && (
                 <div className="thumb">
                 {
