@@ -5,6 +5,7 @@ import CarouselSliderItem from "components/carousel-slider";
 import carouselSliderData from '../../data/carousel-slider/CarouselSliderThree.json';
 import SliderSwiper from "components/swiper";
 import { useState } from 'react';
+import Marquee from "react-fast-marquee";
 
 const AboutTwo = () => {
 
@@ -16,7 +17,7 @@ const AboutTwo = () => {
             disableOnInteraction: false
         },
         slidesPerView: "auto",
-        direction:"vertical",
+        direction: "vertical",
         speed: 4000,
         loop: true,
         grabCursor: true,
@@ -45,9 +46,9 @@ const AboutTwo = () => {
         cssEase: "linear",
         vertical: true,
 
-        pauseOnHover:false,
+        pauseOnHover: false,
 
-        responsive:[
+        responsive: [
             {
                 "breakpoint": 801,
                 "settings": {
@@ -60,16 +61,16 @@ const AboutTwo = () => {
                 "settings": {
                     vertical: false,
                     slidesToShow: 1,
-                    waitForAnimate : false, pauseOnFocus   : false, pauseOnHover   : false, swipe : false,                   
+                    waitForAnimate: false, pauseOnFocus: false, pauseOnHover: false, swipe: false,
                     arrows: false,
                 }
             }
         ]
-        
+
     };
 
     return (
-        <div className="about-area-two bg_color--1 mt--120 mt_md--80 mt_sm--80 ptb--90 ptb-md--80 ptb-sm--80"  id="descuentoDeNomina" style={{scrollMarginTop:"80px"}}>
+        <div className="about-area-two bg_color--1 mt--120 mt_md--80 mt_sm--80 ptb--90 ptb-md--80 ptb-sm--80" id="descuentoDeNomina" style={{ scrollMarginTop: "80px" }}>
             <Container className='position-relative' fluid="sm">
                 <Row className="align-items-center">
                     <Col lg={6}>
@@ -97,7 +98,7 @@ const AboutTwo = () => {
                         </div>
                     </Col>
 
-                    <Col lg={6} className="carousel-vertical-container pt_sm--40">
+                    {/* <Col lg={6} className="carousel-vertical-container pt_sm--40">
                         <SlickSlider settings={settings}
                             classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
                             {carouselSliderData.map(carousel => (
@@ -109,7 +110,47 @@ const AboutTwo = () => {
                                 />
                             ))}
                         </SlickSlider>
-                    </Col> 
+                    </Col> */}
+
+                    <Col lg={6} className="vertical-marquee d-none d-lg-flex">
+                        <Marquee direction='right' speed={15}>
+                            {carouselSliderData.map(carousel => (
+                                <div className="item-marquee"  key={carousel.id}>
+                                    <CarouselSliderItem
+                                        key={carousel.id}
+                                        center={false}
+                                        title={carousel.title}
+                                        icon={carousel.icon}
+                                    />
+                                </div>
+                            ))}
+                            {carouselSliderData.map(carousel => (
+                                <div className="item-marquee"  key={carousel.id}>
+                                    <CarouselSliderItem
+                                        key={carousel.id}
+                                        center={false}
+                                        title={carousel.title}
+                                        icon={carousel.icon}
+                                    />
+                                </div>
+                            ))}
+                        </Marquee>
+                    </Col>
+
+                    <Col lg={6} className="d-block d-lg-none vertical-marquee-mobile mt--40">
+                        <Marquee>
+                            {carouselSliderData.map(carousel => (
+                                <div className="item-marquee"  key={carousel.id}>
+                                    <CarouselSliderItem
+                                        key={carousel.id}
+                                        center={false}
+                                        title={carousel.title}
+                                        icon={carousel.icon}
+                                    />
+                                </div>
+                            ))}
+                        </Marquee>
+                    </Col>
 
                     {/* <Col xs={12}>
                         <div className="brand-wrapper">
