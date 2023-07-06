@@ -3,6 +3,7 @@ import {Container, Row, Col} from 'react-bootstrap';
 import SliderSwiper from "components/swiper";
 import ClientLogoItem from "components/client-logo/ClientLogoItemOne";
 import clientLogos from '../../../data/client-logo';
+import Marquee from "react-fast-marquee";
 
 const ClientLogoOne = ({arrows, dots, wrapClasses, variant}) => {
     const [swiper, updateSwiper] = useState(null);
@@ -42,32 +43,23 @@ const ClientLogoOne = ({arrows, dots, wrapClasses, variant}) => {
 
     return (
         <div className={`bk-brand-area bg_color--1 pt--150 pt_md--80 pt_sm--80 ${wrapClasses ? wrapClasses : ""}`}>
-            <Container fluid="sm">
+       
                 <Row>
                     <Col xs={12}>
                         <div className="brand-wrapper">
                             <p className='brand-logos-heading'>Convenios actuales</p>
                             <div className={`brand__list brand-default ${variant ? variant : ""}`}>
-                                <SliderSwiper settings={params} reference={updateSwiper}>
-                                    {clientLogos.slice(0,6).map(logo => (
+                                <Marquee>
+                                    {clientLogos.map(logo => (
                                         <ClientLogoItem key={logo.id} clientLogo={logo.logo} slideClass="swiper-slide"/>
                                     ))}
-                                </SliderSwiper>
-                                {arrows && (
-                                    <Fragment>
-                                        <button onClick={() => { goNext() }} className="swiper-next">
-                                            <i className="fa fa-angle-right"/>
-                                        </button>
-                                        <button onClick={() => { goPrev() }} className="swiper-prev">
-                                            <i className="fa fa-angle-left"/>
-                                        </button>
-                                    </Fragment>
-                                )}
+                                </Marquee>
+                             
                             </div>
                         </div>
                     </Col>
                 </Row>
-            </Container>
+    
         </div>
     );
 };

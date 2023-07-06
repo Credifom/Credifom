@@ -3,7 +3,7 @@ import thumb from "../../../public/img/icons/check.svg"
 
 const CarouselSliderItem = ({center, title, icon, className}) => {
     return (
-        <div className={`carousel-slider ${center ? "text-center" : 'text-left'} ${className && className}`}>
+        <div className={`carousel-slider cities-item ${center ? "text-center" : 'text-left'} ${className && className}`}>
             {thumb && (
                 <div className="thumb">
                 {

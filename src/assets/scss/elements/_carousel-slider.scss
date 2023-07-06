@@ -1,6 +1,27 @@
 /* =======================
     Custom Carousel Area 
 ===========================*/
+.cities-item{
+
+    .thumb{
+      width: 40px;
+      height: 40px;
+    }
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background: #EBE8FD;
+    padding: 16px;
+  
+}
+.marquee{
+  min-width:auto !important;
+
+  .child{
+    margin:0 20px;
+  }
+}
 
 .slick-slider .slick-track, .slick-slider .slick-list{
   transition-timing-function: linear !important;

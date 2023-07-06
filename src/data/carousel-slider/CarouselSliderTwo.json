@@ -22,5 +22,29 @@
     {
       "id": 6,
       "title": "Michoacán"
+    },
+    {
+      "id": 7,
+      "title": "Guerrero"
+    },
+    {
+      "id": 8,
+      "title": "Baja California"
+    },
+    {
+      "id": 9,
+      "title": "Sinaloa"
+    },
+    {
+      "id": 10,
+      "title": "Oaxaca"
+    },
+    {
+      "id": 11,
+      "title": "Tabasco"
+    },
+    {
+      "id": 12,
+      "title": "Michoacán"
     }
   ]

@@ -5,6 +5,7 @@ import carouselSliderData from '../../data/carousel-slider/CarouselSliderOne.jso
 import carouselSliderDataTwo from '../../data/carousel-slider/CarouselSliderTwo.json';
 import SliderSwiper from "components/swiper";
 import { useState } from 'react';
+import Marquee from "react-fast-marquee";
 
 
 const CarouselSliderOne = () => {
@@ -160,12 +161,11 @@ const CarouselSliderOne = () => {
 
     return (
         <div className="carousel-slider-entities bg_color--1 section-separator-with--border pt--150 pt_md--80 pt_sm--80">
-            <Container fluid="sm">
+       
                 <Row>
                     <h2 className='text-center mb--60'>Estamos presentes en estas entidades</h2>
                     <Col xs={12} className="pb--40">
-                        <SlickSlider settings={settings}
-                            classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
+                    <Marquee>
                             {carouselSliderData.map(carousel => (
                                 <CarouselSliderItem
                                     key={carousel.id}
@@ -173,12 +173,11 @@ const CarouselSliderOne = () => {
                                     title={carousel.title}
                                 />
                             ))}
-                        </SlickSlider>
+                            </Marquee>
                     </Col>
 
                     <Col xs={12}>
-                        <SlickSlider settings={settingsTwo}
-                            classes="brook-element-carousel slick-arrow-center slick-dots-bottom slick-gutter-15">
+                    <Marquee direction='right'>
                             {carouselSliderDataTwo.map(carousel => (
                                 <CarouselSliderItem
                                     key={carousel.id}
@@ -186,7 +185,7 @@ const CarouselSliderOne = () => {
                                     title={carousel.title}
                                 />
                             ))}
-                        </SlickSlider>
+                            </Marquee>
                     </Col>
 
                     {/* <Col xs={12}>
@@ -225,7 +224,7 @@ const CarouselSliderOne = () => {
                         </div>
                     </Col> */}
                 </Row>
-            </Container>
+
         </div>
     );
 };

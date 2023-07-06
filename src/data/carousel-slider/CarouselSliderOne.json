@@ -26,5 +26,33 @@
   {
     "id": 7,
     "title": "Michoacán"
+  },
+  {
+    "id": 8,
+    "title": "Ensenada"
+  },
+  {
+    "id": 9,
+    "title": "Tijuana"
+  },
+  {
+    "id": 10,
+    "title": "EDOMEX"
+  },
+  {
+    "id": 11,
+    "title": "Ciudad de México"
+  },
+  {
+    "id": 12,
+    "title": "Mexicali"
+  },
+  {
+    "id": 13,
+    "title": "Sonora"
+  },
+  {
+    "id": 14,
+    "title": "Michoacán"
   }
 ]
