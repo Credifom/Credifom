@@ -2,6 +2,43 @@
     Contact Area 
     http://prntscr.com/m3ajf8
 =================================*/
+.page-footer .footer-inner .error-form-model {
+  background: #ffebee;
+  display: flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 6px;
+
+  svg{
+    margin-right: 8px;
+  }
+
+  p{
+    color: #e53935;
+    font-size: 16px;
+    margin-bottom: 0;
+  }
+}
+
+.page-footer .footer-inner .success-card-form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h3{
+    color: #fff;
+    text-align: center;
+    padding-top: 24px;
+  }
+
+  p{
+    color: #fff;
+    padding-top: 8px;
+    text-align: center;
+  }
+}
+
+
 .results-section{
   h2{
     margin-bottom: 44px;
@@ -316,8 +353,7 @@ Contact Form Style 01
 .contact-form {
   select {
     appearance: none;
-    background: url('/img/icons/arrow-down-s-line.svg') no-repeat right;
-    background-position-x: 360px;
+    background: url('/img/icons/arrow-down-s-line-white.svg') no-repeat right;
   }
 
   input,
@@ -452,112 +488,86 @@ Contact Form Style 01
   }
 
   &.contact-form--4 {
-    h4 {
-      &.heading {
-        margin-bottom: 30px;
-      }
-    }
-
-    .input-box {
-      position: relative;
-
-      input {
-        padding-right: 108px
-      }
-
-      button {
-        position: absolute;
-        right: 0;
-        top: 50%;
-        transform: translateY(-50%);
-        font-size: 14px;
-        color: $theme-color;
-        border: 0 none;
-        background: transparent;
-        width: 62px;
-        height: 100%;
-        transition: 0.4s;
-
-        &:hover {
-          background: $theme-color;
-          color: #ffffff;
-        }
-      }
-    }
-
-    &.heading-hover {
-      .input-box {
-        button {
-          width: auto;
-          padding: 0 25px;
-          font-weight: 600;
-
-          &:hover {
-            background: $heading-color;
-            color: #ffffff;
-          }
-        }
-      }
-    }
-
-    &.yellow-color-2 {
-      .input-box {
-        input {
-          padding-right: 129px;
-
-          &:focus {
-            color: $yellow-color-2;
-            border-color: $yellow-color-2;
-          }
-        }
-
-        button {
-          color: $yellow-color-2;
-          width: auto;
-          height: 100%;
-          padding: 0 22px;
-
-          &:hover {
-            background: $yellow-color-2;
-            color: #ffffff;
-          }
-        }
-      }
-    }
-
-  }
-
-
-  &.contact-form--5 {
-    background: #fff;
-    padding: 60px 50px;
+    padding: 0 60px 50px;
 
     @media #{$sm-layout} {
-      padding: 60px 13px;
+      padding: 0 12px 13px;
     }
 
-    input {
+    button.brook-btn.bk-btn-theme{
+      background-color: #FCB62D;
+      color: #483293;
+    }
+
+    input,
+    select {
       border: 0 none;
-      color: #001029;
+      color: white;
       border-color: #eee;
-      background-color: #fff;
+      background-color: $theme-color;
       width: 100%;
       outline: none;
       border-bottom: 1px solid #eee;
       border-radius: 0;
-      padding: 0;
+      padding: 0 16px;
       height: 62px;
+
+      &::placeholder{
+        color: #9C8ECD;
+      }
     }
 
-    textarea {
-      border: 0 none;
-      color: #001029;
-      border-color: #eee;
-      height: 87px;
-      outline: none;
-      border-bottom: 1px solid #eee;
-      border-radius: 0;
-      padding: 0;
+    .mPayment-input{
+      position: relative;
+
+      input {
+        padding: 0 50px;
+      }
+
+      .peso-symbol {
+        
+        color: white;
+        font-size: 14px;
+        position: absolute;
+        bottom: 19px;
+        left: 28px;
+      }
+
+      .mxn-indication {
+        
+        color: white;
+        font-size: 14px;
+        position: absolute;
+        bottom: 19px;
+        right: 0;
+        padding-right: 12px;
+      }
+    }
+
+    .phone-input{
+      position: relative;
+
+      input {
+        padding-left: 84px;
+      }
+
+      .number-country {
+        p{
+          color: white;
+          font-size: 16px;
+          position: absolute;
+          bottom: 46px;
+          left: 28px;
+        }
+      }
+
+      .input-sub-text {
+        color: #C3C3C3;
+        font-size: 12px;
+        padding-left: 16px;
+        margin-top: 8px;
+      }
+
     }
   }
 }

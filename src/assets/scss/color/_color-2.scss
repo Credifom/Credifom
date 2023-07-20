@@ -341,7 +341,7 @@
       textarea,
       select {
         &:focus {
-          border-color: nth($colorList, $i);
+          border-color: #FCB62D;
         }
 
         &[type="submit"] {

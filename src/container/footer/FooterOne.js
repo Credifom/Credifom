@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import {Row, Col, Container} from 'react-bootstrap';
 import Copyright from "components/footer/Copyright";
-import ContactFormTwo from 'components/forms/ContactFormTwo';
+// import ContactFormTwo from 'components/forms/ContactFormTwo';
+import ContactFormFour from 'components/forms/ContactFormFour';
 
 const FooterOne = ({formData, setFormData, submit, setCities}) => {
     return (
@@ -20,7 +21,8 @@ const FooterOne = ({formData, setFormData, submit, setCities}) => {
                     </Col>
 
                     <Col lg={6} xl={{span:5, offset: 1}}>
-                        <ContactFormTwo formData={formData} setFormData={setFormData} setCities={setCities}/>
+                        {/* <ContactFormTwo formData={formData} setFormData={setFormData} setCities={setCities}/> */}
+                        <ContactFormFour/>
                     </Col>
                 </Row>
             }

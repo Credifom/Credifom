@@ -54,14 +54,13 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                             }}
                         >
                             <option value="DEFAULT" disabled>Ciudad</option>
-                            {/* <option value="Ensenada">Ensenada</option>
-                            <option value="Tijuana">Tijuana</option> */}
                             {
                                 cities.map((element, key) => (
                                     <option key={key} value={element.city}>{element.city}</option>
                                 ))
                             }
-                            
+                             {/* <option value="Ensenada">Ensenada</option>
+                            <option value="Tijuana">Tijuana</option> */}
                             {/* <option value="EDOMEX">EDOMEX</option>
                             <option value="Veracruz">Veracruz</option>
                             <option value="Oaxaca">Oaxaca</option>
