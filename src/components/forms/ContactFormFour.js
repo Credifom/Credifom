@@ -17,7 +17,7 @@ const ContactFormFour = () => {
         lastname: '',
         phonenumber: '',
         email: '',
-        agreement: ''
+        city: ''
     });
 
     const onSubmit = (e) => {
@@ -25,14 +25,21 @@ const ContactFormFour = () => {
         e.preventDefault();
         console.log(formData)
 
-        formData.name === '' || formData.lastname === '' || formData.phonenumber === '' || formData.email === '' || formData.agreement === '' ?
-
+        formData.name === '' || formData.lastname === '' || formData.phonenumber === '' || formData.email === '' || formData.city === '' ?
             setSubmittedForm(false)
             :
-            console.log("Todo bien")
-        setSubmittedForm(true)
-        setSuccessForm(true)
-        setShowSuccess(true)
+            emailjs.sendForm('service_dqlz2hg', 'template_haq4lb6', e.target, 'Vs7RzXK3ln-XtDheJ')
+                .then((result) => {
+                    console.log(result.text);
+                    setSubmittedForm(true)
+                    setSuccessForm(true)
+                    setShowSuccess(true)
+                }, (error) => {
+                    console.log(error.text);
+                    setSubmittedForm(true)
+                    setSuccessForm(false)
+                });
+       
     }
 
     return (
@@ -108,8 +115,8 @@ const ContactFormFour = () => {
                             </Col>
 
                             <Col xs={12} className="mt--30">
-                                <select name="agreement" id="agreement" defaultValue={'DEFAULT'} onChange={(event) => {
-                                    setFormData({ ...formData, agreement: event.target.value })
+                                <select name="city" id="city" defaultValue={'DEFAULT'} onChange={(event) => {
+                                    setFormData({ ...formData, city: event.target.value })
                                 }}>
                                     <option value="DEFAULT" disabled>Convenio</option>
                                     <option value="Ensenada">Ensenada</option>

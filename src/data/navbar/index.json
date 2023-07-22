@@ -29,13 +29,6 @@
   },
   {
     "id": 5,
-    "title": "Educación Financiera",
-    "link": "/#educacionFinanciera",
-    "subMenu": false,
-    "megaMenu": false
-  },
-  {
-    "id": 6,
     "title": "Contacto",
     "link": "/#contacto",
     "subMenu": false,

@@ -18,7 +18,7 @@ const HeroBannerOne = ({formData, setFormData, setCities}) => {
                                 ¿Eres trabajador del <span className='highlighted'>sector público</span>?
                             </h1>
                             <p className="line-height-1-5 dark-2 wow move-up">
-                                Te prestamos desde $2,000 a $300,000 pesos
+                                Te prestamos desde $2,000.00 hasta $300,000.00
                             </p>
                             <div className="bk-separator--42" />
                             <ContactFormOne formData={formData} setFormData={setFormData} setCities={setCities}/>

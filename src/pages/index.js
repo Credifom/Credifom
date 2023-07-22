@@ -10,6 +10,7 @@ import IconBoxOne from 'container/icon-box/elements/IconBoxOne'
 import FooterOne from 'container/footer/FooterOne'
 import ImageSection from 'container/image-section/ImageSection'
 import { useEffect, useState } from 'react'
+import IconBoxTwo from 'container/icon-box/elements/IconBoxTwo'
 
 export default function Home() {
 
@@ -52,6 +53,7 @@ export default function Home() {
           wrapClasses="section-separator-with--border"
         />
         <AboutOne />
+        <IconBoxTwo/>
         <CarouselSliderOne />
         <ImageSection />
 

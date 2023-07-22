@@ -1,0 +1,26 @@
+[
+    {
+      "id": 1,
+      "title": "Contacto",
+      "content": "Contáctanos y haznos saber tus necesidades o dudas.",
+      "icon": "step-1.svg"
+    },
+    {
+      "id": 2,
+      "title": "Asesoría",
+      "content": "Un ejecutivo se pondrá en contacto para solicitar tus documentos y validar tu capacidad de crédito.",
+      "icon": "step-2.svg"
+    },
+    {
+      "id": 3,
+      "title": "Análisis y aprobación",
+      "content": "Tu expediente de crédito será revisado por el equipo operativo.",
+      "icon": "step-3.svg"
+    },
+    {
+      "id": 4,
+      "title": "Dispersión del crédito",
+      "content": "En menos de 24 horas recibirás la dispersión de tu crédito en tu cuenta de nómina.",
+      "icon": "step-4.svg"
+    }
+  ]

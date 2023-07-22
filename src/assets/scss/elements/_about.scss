@@ -2,6 +2,17 @@
     About Area 
 ===========================*/
 
+.av-conatiner{
+  a {
+    color: #483293;
+    text-decoration: underline;
+
+    &:hover{
+      color: #483293;
+    }
+}
+}
+
 .discount-item {
   width: 404px;
   border-radius: 8px;

@@ -11,7 +11,7 @@ const Navbar = ({ className }) => {
 
                 <Logo />
                 <ul className="mainmenu">
-                    <NavbarItem start={3} end={6} />
+                    <NavbarItem start={3} end={5} />
                 </ul>
             </nav>
         </div>

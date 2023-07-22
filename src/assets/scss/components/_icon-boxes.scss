@@ -22,6 +22,22 @@
   }
 }
 
+.row-icon-box-process {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-gap: 31px;
+
+  @media #{$sm-layout} {
+    grid-template-columns: 1fr;
+  }
+}
+
+.icon-box-process {
+  .icon-box.with-padding .inner {
+    padding: 24px 24px 32px;
+  }
+}
+
 .brook-icon-boxes-area {
   .space_dec--110 {
     @media #{$md-layout} {

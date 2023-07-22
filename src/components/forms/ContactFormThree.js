@@ -1,11 +1,13 @@
 import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { useRouter } from 'next/router'
+import emailjs from '@emailjs/browser';
 
 const ContactFormThree = ({ formData, setFormData, cities }) => {
-    
+
     const router = useRouter();
+    const form = useRef();
 
     // const [formData, setFormData] = useState({
     //     city: '',
@@ -22,15 +24,30 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
     useEffect(() => {
         if (values.includes(formData.fortnightly)) {
             console.log(formData)
+
+
+            formData.name === '' || formData.lastname === '' || formData.phonenumber === '' || formData.email === '' || formData.city === '' ?
+                null
+                :
+                emailjs.sendForm('service_dqlz2hg', 'template_yikjr27', form.current, 'Vs7RzXK3ln-XtDheJ')
+                    .then((result) => {
+                        console.log(result.text);
+                      
+                    }, (error) => {
+                        console.log(error.text);
+                    
+                    });
+              
+
             const body = document.querySelector('body');
             const html = document.querySelector('html');
             body.classList.remove('page-search-popup-opened');
             html.style.overflow = "auto"
-            const place = places.find(element => element.city === formData.city )
+            const place = places.find(element => element.city === formData.city)
             router.push({
                 pathname: '/simulacion',
                 query: { monto: formData.money, plazo: formData.fortnightly, ciudad: place.archive }
-              })
+            })
         }
     }, [formData])
 
@@ -45,7 +62,7 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
 
     return (
         <div className="contact-form">
-            <form onSubmit={onSubmit} id="form-three">
+            <form onSubmit={onSubmit} ref={form} id="form-three">
                 <Row>
                     <Col xs={12}>
                         <select name="city" id="city" required defaultValue={'DEFAULT'}
@@ -59,7 +76,7 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                                     <option key={key} value={element.city}>{element.city}</option>
                                 ))
                             }
-                             {/* <option value="Ensenada">Ensenada</option>
+                            {/* <option value="Ensenada">Ensenada</option>
                             <option value="Tijuana">Tijuana</option> */}
                             {/* <option value="EDOMEX">EDOMEX</option>
                             <option value="Veracruz">Veracruz</option>
@@ -74,6 +91,34 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                             <option value="Baja California">Baja California</option>
                             <option value="Sonora">Sonora</option> */}
                         </select>
+                    </Col>
+
+                    <Col xs={12} className="mt--24 d-none">
+                        <Input
+                            id={'money'}
+                            name={'money'}
+                            type={'text'}
+                            placeholder={'money'}
+                            required={true}
+                            value={formData.money}
+                            onChange={(event) => {
+                                setFormData({ ...formData, money: event.target.value })
+                            }}
+                        />
+                    </Col>
+
+                    <Col xs={12} className="mt--24 d-none">
+                        <Input
+                            id={'fortnightly'}
+                            name={'fortnightly'}
+                            type={'text'}
+                            placeholder={'fortnightly'}
+                            required={true}
+                            value={formData.fortnightly}
+                            onChange={(event) => {
+                                setFormData({ ...formData, fortnightly: event.target.value })
+                            }}
+                        />
                     </Col>
 
                     <Col xs={12} className="mt--24">
@@ -92,8 +137,8 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
 
                     <Col xs={12} className="mt--24">
                         <Input
-                            id={'lastName'}
-                            name={'lastName'}
+                            id={'lastname'}
+                            name={'lastname'}
                             type={'text'}
                             placeholder={'Apellido(s)'}
                             required={true}
@@ -120,8 +165,8 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
 
                     <Col xs={12} className="mt--24">
                         <Input
-                            id={'phoneNumber'}
-                            name={'phoneNumber'}
+                            id={'phonenumber'}
+                            name={'phonenumber'}
                             type={'text'}
                             placeholder={'Número celular'}
                             required={false}
@@ -135,7 +180,7 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                     <Col xs={12} className="mt--26 accept-checkbox">
                         <label>
                             <input type="checkbox" name="checkbox" required />
-                            <p>Acepto los <a href="/terminos-y-condiciones" target="_blank" rel="noopener noreferrer" className="form-popup-link">términos y condiciones</a></p>
+                            <p>Acepto el <a href="/aviso-de-privacidad" target="_blank" rel="noopener noreferrer" className="form-popup-link">aviso de privacidad</a></p>
                         </label>
                     </Col>
 

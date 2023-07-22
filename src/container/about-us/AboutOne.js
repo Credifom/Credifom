@@ -23,7 +23,7 @@ const AboutOne = () => {
                             <Button
                                 type={'link'}
                                 btnText={'Contacto'}
-                                btnLink={'/'}
+                                btnLink={'#contacto'}
                                 size={'lg'}
                                 color={'theme'}
                                 btnStyle={'rounded'}

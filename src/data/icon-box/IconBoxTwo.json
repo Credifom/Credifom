@@ -4,31 +4,31 @@
     "title": "CDMX",
     "content": "Jose María Izazaga 65, Planta Baja Isabel la Católica, Ciudad de México, C.P. 06090",
     "icon": "location.svg",
-    "btnText": "Llámanos (55) 55311453",
-    "btnLink": "tel:(55)55311453"
+    "btnText": "Llámanos 800 703 7623",
+    "btnLink": "tel:800 703 7623"
   },
   {
     "id": 2,
     "title": "Toluca",
     "content": "Calle Allende Sur número 106, colonia Centro, Toluca Estado de México C.P. 50000",
     "icon": "location.svg",
-    "btnText": "Llámanos (55) 55311453",
-    "btnLink": "tel:(55)55311453"
+    "btnText": "Llámanos 800 703 7623",
+    "btnLink": "tel:800 703 7623"
   },
   {
     "id": 3,
     "title": "Ensenada",
     "content": "Jose María Izazaga 65, Planta Baja Isabel la Católica, Ciudad de México, C.P. 06090",
     "icon": "location.svg",
-    "btnText": "Llámanos (646) 5961824",
-    "btnLink": "tel:(646)5961824"
+    "btnText": "Llámanos 800 703 7623",
+    "btnLink": "tel:800 703 7623"
   },
   {
     "id": 4,
     "title": "Tabasco",
     "content": "Av. Paseo Tabasco 114, Local 4, Col. Centro Delegacional 1, Centro, Tabasco, C.P. 86077",
     "icon": "location.svg",
-    "btnText": "Llámanos",
-    "btnLink": "/"
+    "btnText": "Llámanos 800 703 7623",
+    "btnLink": "tel:800 703 7623"
   }
 ]
