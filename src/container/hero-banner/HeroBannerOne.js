@@ -33,7 +33,7 @@ const HeroBannerOne = ({formData, setFormData, setCities}) => {
                         <div className='card-hero-image'>
                             <Image src={icon} width={70} height={70} alt="thumb" />
                             <div className='inner'>
-                                <h2>+1,200</h2>
+                                <h2>+21,000</h2>
                                 <p>Créditos dispersados</p>
                             </div>
 

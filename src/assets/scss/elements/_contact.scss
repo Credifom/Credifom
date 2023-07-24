@@ -382,6 +382,10 @@ Contact Form Style 01
       -webkit-transition: all .3s cubic-bezier(.645, .045, .355, 1);
       transition: all .3s cubic-bezier(.645, .045, .355, 1);
 
+      @media #{$sm-layout} {
+        padding: 0;
+      }
+
       &:hover {
         -webkit-transform: translateY(-3px);
         -ms-transform: translateY(-3px);

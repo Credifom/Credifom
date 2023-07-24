@@ -1,13 +1,13 @@
 /* ==========================
     Popup Style 
 =============================*/
-.accept-checkbox{
-  label{
+.accept-checkbox {
+  label {
     display: flex;
     align-items: center;
   }
 
-  input{
+  input {
     width: auto;
     height: auto;
   }
@@ -55,7 +55,7 @@
     z-index: 99991;
     margin-right: auto;
     margin-left: auto;
-   
+
 
     & .search-header {
       position: absolute;
@@ -132,6 +132,7 @@
           }
 
           &:hover {
+
             &::before,
             &::after {
               -webkit-transform: none;
@@ -145,6 +146,10 @@
 
     & .search-content {
       padding: 32px 50px 34px;
+
+      @media #{$sm-layout} {
+        padding: 32px 24px 34px;
+      }
 
       form {
         position: relative;
@@ -167,7 +172,7 @@
             display: grid;
             place-content: center;
           }
-          
+
           input[type="checkbox"]::before {
             content: "";
             width: 14px;
@@ -176,16 +181,16 @@
             transition: 120ms transform ease-in-out;
             box-shadow: inset 1em 1em #483293;
           }
-          
+
           input[type="checkbox"]:checked::before {
             transform: scale(1);
           }
 
-          p{
+          p {
             font-size: 16px;
             margin-left: 12px;
 
-            a{
+            a {
               color: #483293;
               text-decoration: underline;
             }
@@ -244,17 +249,3 @@
     }
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
