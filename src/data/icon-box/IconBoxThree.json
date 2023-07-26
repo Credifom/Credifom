@@ -22,23 +22,5 @@
       "title": "Dispersión del crédito",
       "content": "En menos de 24 horas recibirás la dispersión de tu crédito en tu cuenta de nómina.",
       "icon": "step-4.svg"
-    },
-    {
-      "id": 5,
-      "title": "Sin aval",
-      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
-      "icon": "step-5.svg"
-    },
-    {
-      "id": 6,
-      "title": "Sin adelanto",
-      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
-      "icon": "step-6.svg"
-    },
-    {
-      "id": 7,
-      "title": "La mejor tasa de interés",
-      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
-      "icon": "step-7.svg"
     }
   ]
