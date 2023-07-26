@@ -334,6 +334,16 @@
 
   .copyright-left,
   .copyright-right {
+
+    a{
+      color: #7262aa;
+      text-decoration: underline;
+
+      &:hover{
+        color: #fff;
+      }
+    }
+
     ul {
       &.bk-copyright-menu {
         list-style: none;
