@@ -8,15 +8,15 @@
   },
   {
     "id": 2,
-    "title": "Descuento de nómina",
-    "link": "/#descuentoDeNomina",
+    "title": "Proceso",
+    "link": "/#proceso",
     "subMenu": false,
     "megaMenu": false
   },
   {
     "id": 3,
-    "title": "Proceso",
-    "link": "/#proceso",
+    "title": "Descuento de nómina",
+    "link": "/#descuentoDeNomina",
     "subMenu": false,
     "megaMenu": false
   },
