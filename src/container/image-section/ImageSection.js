@@ -12,7 +12,10 @@ const ImageSection = () => {
                     <Col xs={12} className='position-relative d-flex justify-content-center'>
                         <Image src={thumb} className='d-none d-lg-block' alt="section-image"/>
                         <Image src={thumbMobile} className='d-lg-none' alt="section-image"/>
-                        <h2 className='text-center mb--60 text-white'>Te prestamos desde <br></br> $2,000 a $300,000 pesos</h2>
+                        <p className='text-center text-white'>🫰Así de fácil, así de rápido</p>
+                        <h2 className='text-center text-white'>
+                        Te prestamos desde <br></br> $2,000.00 hasta $300,000.00
+                        </h2>
                     </Col>
                 </Row>
             </Container>
