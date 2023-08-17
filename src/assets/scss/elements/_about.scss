@@ -41,19 +41,9 @@
     height: auto;
   }
 
-  p{
-    position: absolute;
-    top: 59%;
-
-    @media #{$sm-layout} {
-      top: 52%;
-      width: 300px;
-    }
-  }
-
   h2 {
     position: absolute;
-    top: 64%;
+    top: 63%;
 
     @media #{$sm-layout} {
       top: 62%;

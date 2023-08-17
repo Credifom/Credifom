@@ -29,9 +29,6 @@ export default function Simulacion() {
         <>
             <Head>
                 <title>Simulación de crédito | Credifom</title>
-                <meta name="description" content="Te prestamos desde $2,000 a $300,000 pesos" />
-                <meta name="viewport" content="width=device-width, initial-scale=1" />
-                <link rel="icon" href="/favicon.ico" />
             </Head>
 
             <LayoutDefault className="template-color-1 template-font-1 bg_color--1" unshowPopForm={true}>

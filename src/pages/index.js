@@ -1,4 +1,3 @@
-import Head from 'next/head'
 import LayoutDefault from 'layouts/LayoutDefault'
 import HeaderOne from 'components/header/HeaderOne'
 import HeroBannerOne from 'container/hero-banner/HeroBannerOne'
@@ -36,12 +35,6 @@ export default function Home() {
 
   return (
     <>
-      <Head>
-        <title>Credifom</title>
-        <meta name="description" content="Te prestamos desde $2,000 a $300,000 pesos" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/favicon.ico" />
-      </Head>
 
       <LayoutDefault className="template-color-1 template-font-1 bg_color--1" formData={formData} setFormData={setFormData} cities={cities}>
         <HeaderOne />
