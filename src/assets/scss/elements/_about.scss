@@ -133,7 +133,7 @@
   }
 
   .vertical-marquee {
-    .marquee-container{
+    .marquee-container, .rfm-marquee-container{
       transform: translateY(27px) rotate(270deg);
     }
 

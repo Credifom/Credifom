@@ -7,8 +7,7 @@ export default function Document() {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="true" />
         <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-        <title>🫰Así de fácil, así de rápido</title>
+        
         <meta name="title" content="🫰Así de fácil, así de rápido" />
         <meta name="description" content="Te prestamos desde $2,000.00 hasta $300,000.00" />
 

@@ -10,6 +10,8 @@ import FooterOne from 'container/footer/FooterOne'
 import ImageSection from 'container/image-section/ImageSection'
 import { useEffect, useState } from 'react'
 import IconBoxTwo from 'container/icon-box/elements/IconBoxTwo'
+import Offices from 'container/offices/Offices'
+import Head from 'next/head'
 
 export default function Home() {
 
@@ -36,9 +38,13 @@ export default function Home() {
   return (
     <>
 
+      <Head>
+        <title>🫰Así de fácil, así de rápido</title>
+      </Head>
+
       <LayoutDefault className="template-color-1 template-font-1 bg_color--1" formData={formData} setFormData={setFormData} cities={cities}>
         <HeaderOne />
-        <HeroBannerOne formData={formData} setFormData={setFormData} setCities={setCities}/>
+        <HeroBannerOne formData={formData} setFormData={setFormData} setCities={setCities} />
         <ClientLogoOne
           arrows={false}
           dots={false}
@@ -46,12 +52,13 @@ export default function Home() {
           wrapClasses="section-separator-with--border"
         />
         <AboutOne />
-        <IconBoxTwo/>
+        <IconBoxTwo />
         <CarouselSliderOne />
         <ImageSection />
 
         <AboutTwo />
         <IconBoxOne />
+        <Offices />
         <FooterOne formData={formData} setFormData={setFormData} submit={submitForm} setCities={setCities} />
 
       </LayoutDefault>

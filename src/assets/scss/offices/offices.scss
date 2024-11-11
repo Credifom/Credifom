@@ -1,0 +1,105 @@
+.offices-section {
+    background-color: #EBE8FD;
+
+    .rowOffices {
+        gap: 40px;
+    }
+
+    h2 {
+        line-height: 1;
+        padding-bottom: 20px;
+    }
+
+    .listContact {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+
+        @media #{$sm-layout} {
+            flex-direction: column;
+        }
+
+        .cardContact {
+            background-color: #FFFFFF;
+            padding: 24px 0 39px 24px;
+            width: 394px;
+            border-radius: 16px;
+
+            @media #{$sm-layout} {
+                width: auto;
+            }
+
+            .icon-wrapper {
+                max-width: 90px;
+                height: auto;
+                padding-bottom: 24px;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+
+            h5 {
+                padding-bottom: 8px;
+            }
+
+            p {
+                padding-bottom: 24px;
+            }
+
+            button {
+                background-color: transparent;
+                border: none;
+                color: #483293;
+                text-decoration: underline;
+                margin: 0;
+                padding: 0;
+            }
+        }
+    }
+
+    .titleCard {
+        padding-top: 32px;
+        padding-bottom: 60px;
+    }
+
+    .itemCard {
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+
+        p {
+            padding-bottom: 8px;
+        }
+
+        a {
+            color: #483293;
+            text-decoration: underline;
+            padding-bottom: 5px;
+        }
+
+        .listNumbers {
+            height: 200px;
+            overflow-y: scroll;
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    .item1 {
+        margin-bottom: 24px;
+    }
+}
+
+.pt--120 {
+    padding-top: 90px !important;
+    padding-bottom: 80px !important;
+}
+
+.modal-content {
+    @media #{$sm-layout} {
+        width: 90% !important;
+        padding: 20px !important;
+    }
+}

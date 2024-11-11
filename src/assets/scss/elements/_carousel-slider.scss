@@ -15,10 +15,10 @@
     padding: 16px;
   
 }
-.marquee{
+.marquee, .rfm-marquee{
   min-width:auto !important;
 
-  .child{
+  .child, .rfm-child{
     margin:0 20px;
   }
 }
