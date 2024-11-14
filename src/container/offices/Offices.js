@@ -107,7 +107,7 @@ const Offices = () => {
                                     <a href='mailto:administración@cmonit.com.mx' target='_blank'>administración@cmonit.com.mx</a>
                                 </div>
                                 <div className='itemCard'>
-                                    <p>Teléfono</p>
+                                    <p>Teléfonos</p>
                                     <div className='listNumbers'>
                                         <ContactNumbers />
                                     </div>

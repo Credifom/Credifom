@@ -5,7 +5,7 @@ const ContactNumbers = () => {
   const [page, setPage] = useState(1);
   const [loading, setLoading] = useState(false);
 
-  const phonesPerPage = 10; // Puedes ajustar la cantidad de teléfonos por página
+  const phonesPerPage = 7; // Puedes ajustar la cantidad de teléfonos por página
 
   useEffect(() => {
     const loadPhones = async () => {
