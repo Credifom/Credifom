@@ -77,13 +77,50 @@
             color: #483293;
             text-decoration: underline;
             padding-bottom: 5px;
+
+            @media #{$sm-layout} {
+                line-break: anywhere;
+            }
+       
         }
 
         .listNumbers {
-            height: 200px;
+            height: 300px;
             overflow-y: scroll;
             display: flex;
             flex-direction: column;
+
+            .numbersWrapper {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .pagination {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+                flex-wrap: wrap;
+                margin-top: 20px;
+
+                p{
+                    padding: 0;
+
+                    @media #{$sm-layout} {
+                        font-size: 18px;
+                    }
+                }
+
+                button {
+                    border: none;
+                    color: #483293;
+                    text-decoration: underline;
+
+                    @media #{$sm-layout} {
+                        font-size: 18px;
+                    }
+                }
+            }
         }
     }
 

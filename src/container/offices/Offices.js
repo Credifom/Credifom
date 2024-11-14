@@ -5,6 +5,8 @@ import Image from 'next/image';
 import contactIcon from '../../assets/img/offices/contactIcon.svg';
 import close from '../../assets/img/offices/close.svg';
 
+import ContactNumbers from 'components/contact-numbers/ContactNumbers';
+
 const Offices = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [modalTitle, setModalTitle] = useState('');
@@ -69,7 +71,7 @@ const Offices = () => {
                         borderRadius: '8px',
                         width: '500px',
                         textAlign: 'center',
-                        maxHeight: '500px'
+                  
                     }}>
                         <button onClick={handleCloseModal} style={{
                             position: 'absolute',
@@ -107,18 +109,7 @@ const Offices = () => {
                                 <div className='itemCard'>
                                     <p>Teléfono</p>
                                     <div className='listNumbers'>
-                                        <a href='tel:555590880882' target='_blank'>555590880882</a>
-                                        <a href='tel:555683204977' target='_blank'>555683204977</a>
-                                        <a href='tel:555695256143' target='_blank'>555695256143</a>
-                                        <a href='tel:555590880882' target='_blank'>555590880882</a>
-                                        <a href='tel:555683204977' target='_blank'>555683204977</a>
-                                        <a href='tel:555695256143' target='_blank'>555695256143</a>
-                                        <a href='tel:555590880882' target='_blank'>555590880882</a>
-                                        <a href='tel:555683204977' target='_blank'>555683204977</a>
-                                        <a href='tel:555695256143' target='_blank'>555695256143</a>
-                                        <a href='tel:555590880882' target='_blank'>555590880882</a>
-                                        <a href='tel:555683204977' target='_blank'>555683204977</a>
-                                        <a href='tel:555695256143' target='_blank'>555695256143</a>
+                                        <ContactNumbers />
                                     </div>
                                 </div>
                             </>
