@@ -103,6 +103,10 @@
                 flex-wrap: wrap;
                 margin-top: 20px;
 
+                @media #{$sm-layout} {
+                    gap: 5px;
+                }
+
                 p{
                     padding: 0;
 
@@ -118,6 +122,7 @@
 
                     @media #{$sm-layout} {
                         font-size: 18px;
+                        padding: 0;
                     }
                 }
             }
