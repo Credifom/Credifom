@@ -28,7 +28,7 @@ const Offices = () => {
                 <Row className='rowOffices'>
                     <Col>
                         <h2>Despachos de cobranza</h2>
-                        <p>Trabajamos con soluciones personalizadas, asegurando un proceso sencillo para apoyar su tu avance económico.</p>
+                        <p>CREDIFOM S.A.P.I de C.V SOFOM E.N.R, informa al publico en general que cuenta con los siguientes despachos de cobranza, que gestionan nuestra cartera y están inscritos en el Registro de Despachos de Cobranza de la CONDUSEF: <a href='https://eduweb.condusef.gob.mx/redeco/paginas-error/500.html?aspxerrorpath=/redeco/wpresultados.aspx' target='_blank'>Resultados</a></p>
                     </Col>
                     <Col className='listContact'>
                         <div className='cardContact'>
@@ -36,7 +36,7 @@ const Offices = () => {
                                 <Image src={contactIcon} alt='Contact'></Image>
                             </div>
                             <h5>Ignea</h5>
-                            <p>Ignea Servicios y Consultoria, S.A. de C.V.</p>
+                            <p>Ignea Servicios y Consultoria, S.A. de C.V. <br></br><br></br> Juan Escutia No. 94, Col. Condesa, Alcaldía Cuauhtemoc, C.P. 03940</p>
                             <button onClick={() => handleOpenModal('Ignea')}>Contactar</button>
                         </div>
                         <div className='cardContact'>
@@ -44,7 +44,7 @@ const Offices = () => {
                                 <Image src={contactIcon} alt='Contact'></Image>
                             </div>
                             <h5>Cmonit</h5>
-                            <p>Corporativo de Servicios Integrales RJG, S.A. de C.V.</p>
+                            <p>Corporativo de Servicios Integrales RJG, S.A. de C.V. <br></br><br></br>  Calzada Vallejo No. 1758, Col. Santa Rosa, Alcaldía Gustavo A. Madero, C.P. 07620</p>
                             <button onClick={() => handleOpenModal('Cmonit')}>Contactar</button>
                         </div>
                     </Col>

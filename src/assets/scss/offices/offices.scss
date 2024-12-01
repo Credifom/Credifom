@@ -10,6 +10,14 @@
         padding-bottom: 20px;
     }
 
+    a {
+        text-decoration: underline !important;
+
+        &:hover {
+            color: initial;
+        }
+    }
+
     .listContact {
         display: flex;
         align-items: center;
@@ -81,7 +89,7 @@
             @media #{$sm-layout} {
                 line-break: anywhere;
             }
-       
+
         }
 
         .listNumbers {
@@ -107,7 +115,7 @@
                     gap: 5px;
                 }
 
-                p{
+                p {
                     padding: 0;
 
                     @media #{$sm-layout} {
