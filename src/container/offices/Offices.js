@@ -28,7 +28,7 @@ const Offices = () => {
                 <Row className='rowOffices'>
                     <Col>
                         <h2>Despachos de cobranza</h2>
-                        <p>CREDIFOM S.A.P.I de C.V SOFOM E.N.R, informa al publico en general que cuenta con los siguientes despachos de cobranza, que gestionan nuestra cartera y están inscritos en el Registro de Despachos de Cobranza de la CONDUSEF: <a href='https://eduweb.condusef.gob.mx/redeco/paginas-error/500.html?aspxerrorpath=/redeco/wpresultados.aspx' target='_blank'>Resultados</a></p>
+                        <p>CREDIFOM S.A.P.I de C.V SOFOM E.N.R, informa al publico en general que cuenta con los siguientes despachos de cobranza, que gestionan nuestra cartera y están inscritos en el Registro de Despachos de Cobranza de la CONDUSEF: <a href='https://eduweb.condusef.gob.mx/redeco/wpresultados.aspx?0,CREDIFOM,,0,,,' target='_blank'>Resultados</a></p>
                     </Col>
                     <Col className='listContact'>
                         <div className='cardContact'>

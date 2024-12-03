@@ -3,6 +3,10 @@
 
     .rowOffices {
         gap: 40px;
+
+        @media #{$sm-layout} {
+            flex-direction: column;
+        }
     }
 
     h2 {
