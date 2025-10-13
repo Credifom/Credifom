@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Col, Container, Row } from "react-bootstrap";
 import Image from 'next/image';
 
@@ -11,6 +11,8 @@ const Offices = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [modalData, setModalData] = useState(null);
     const [currentSlide, setCurrentSlide] = useState(0);
+    const [slides, setSlides] = useState([]);
+    const sliderRef = useRef(null);
 
     const cards = [
         {
@@ -68,9 +70,6 @@ const Offices = () => {
         }
     ];
 
-    const slides = [];
-    for (let i = 0; i < cards.length; i += 2) slides.push(cards.slice(i, i + 2));
-
     const handleOpenModal = (title) => {
         const data = cards.find(c => c.title === title);
         setModalData(data);
@@ -97,6 +96,62 @@ const Offices = () => {
     }, [currentSlide, isModalOpen]);
     // -----------------------------------
 
+    // --- CALCULAR SLIDES DEPENDIENDO DE MOBILE O DESKTOP ---
+    useEffect(() => {
+        const updateSlides = () => {
+            const isMobile = window.innerWidth <= 768; // tu breakpoint sm
+            const perSlide = isMobile ? 1 : 2;
+            const newSlides = [];
+            for (let i = 0; i < cards.length; i += perSlide) {
+                newSlides.push(cards.slice(i, i + perSlide));
+            }
+            setSlides(newSlides);
+        };
+
+        updateSlides();
+        window.addEventListener('resize', updateSlides);
+        return () => window.removeEventListener('resize', updateSlides);
+    }, []);
+    // -----------------------------------
+
+    // --- TOUCH EVENTS PARA SWIPE ---
+    useEffect(() => {
+        const slider = sliderRef.current;
+        if (!slider) return;
+
+        let startX = 0;
+        let endX = 0;
+
+        const handleTouchStart = (e) => {
+            startX = e.touches[0].clientX;
+        };
+
+        const handleTouchMove = (e) => {
+            endX = e.touches[0].clientX;
+        };
+
+        const handleTouchEnd = () => {
+            const diff = startX - endX;
+            if (Math.abs(diff) > 50) { // umbral para swipe
+                if (diff > 0) {
+                    nextSlide();
+                } else {
+                    prevSlide();
+                }
+            }
+        };
+
+        slider.addEventListener('touchstart', handleTouchStart);
+        slider.addEventListener('touchmove', handleTouchMove);
+        slider.addEventListener('touchend', handleTouchEnd);
+
+        return () => {
+            slider.removeEventListener('touchstart', handleTouchStart);
+            slider.removeEventListener('touchmove', handleTouchMove);
+            slider.removeEventListener('touchend', handleTouchEnd);
+        };
+    }, [slides]);
+
     return (
         <div className="offices-section pt--120 pt_md--80 pt_sm--80" id='despachos'>
             <Container fluid="sm">
@@ -111,6 +166,7 @@ const Offices = () => {
                     <Col className='listContact'>
                         <div className="slider-container">
                             <div
+                                ref={sliderRef}
                                 className="slider"
                                 style={{ transform: `translateX(-${currentSlide * 100}%)` }}
                             >

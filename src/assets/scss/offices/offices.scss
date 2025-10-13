@@ -193,7 +193,7 @@
         left: 10px;
 
         @media #{$md-layout,$sm-layout} {
-            display: none;
+         display: none;
         }
     }
 
@@ -201,7 +201,7 @@
         right: 10px;
 
         @media #{$md-layout,$sm-layout} {
-            display: none;
+           display: none;
         }
     }
 
