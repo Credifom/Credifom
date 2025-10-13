@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Col, Container, Row } from "react-bootstrap";
 import Image from 'next/image';
 
@@ -9,12 +9,71 @@ import ContactNumbers from 'components/contact-numbers/ContactNumbers';
 
 const Offices = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
-    const [modalTitle, setModalTitle] = useState('');
-    const [isIgnea, setIsIgnea] = useState(false); // Nuevo estado para diferenciar los modales
+    const [modalData, setModalData] = useState(null);
+    const [currentSlide, setCurrentSlide] = useState(0);
+
+    const cards = [
+        {
+            title: 'Ignea',
+            description: 'Ignea Servicios y Consultoria, S.A. de C.V. <br/><br/> Juan Escutia No. 94, Col. Condesa, Alcaldía Cuauhtemoc, C.P. 03940',
+            emails: ["lizcortes@recit.mx", "victor.fernandez@recit.mx"],
+            phones: ["5587894721", "5586628815", "5563634196"]
+        },
+        {
+            title: 'Cmonit',
+            description: 'Corporativo de Servicios Integrales RJG, S.A. de C.V. <br/><br/> Calzada Vallejo No. 1758, Col. Santa Rosa, Alcaldía Gustavo A. Madero, C.P. 07620',
+            emails: ["administración@cmonit.com.mx"],
+            phones: ContactNumbers,
+        },
+        {
+            title: 'Delgado',
+            description: 'Delgado Perdomo Virginia <br/><br/> Vicente Guerrero No. Ext. 3 Col. Santa Ana Tlapaltitlán Mun. Toluca C.P. 50160',
+            emails: ['viky310372@hotmail.com'],
+            phones: ["5555555555", "7221571282", "7228414988"]
+        },
+        {
+            title: 'JGS',
+            description: 'Jgs Servicios De Recuperación De Cartera S.C. <br/><br/> Revolución No. Ext. 2 No. Int. 401 Col. Los Reyes Mun. Tultitlán C.P. 54900',
+            emails: ['ogutierrez@jgscyc.com.mx'],
+            phones: ["5620895666", "5550350764", "5550350746"]
+        },
+        {
+            title: 'Aim',
+            description: 'Servicios Profesionales Y Empresariales Aim De Oriente, S.A. De C.V. <br/><br/> Manuel J Tello No. Ext. 126 Col. Adolfo López Mateos Mun. Venustiano Carranza C.P. 15670',
+            emails: ["contacto@profesionalesaim.com", "j.hernandez@profesionalesaim.com"],
+            phones: ["5568668300", "5543960352"]
+        },
+        {
+            title: 'Legons',
+            description: 'Sistemas De Contacto Legons, S.A. De C.V. <br/><br/> Calle 13 No. Ext. 146 No. Int. 6 Col. Progreso Nacional Mun. Gustavo A. Madero C.P. 7600',
+            emails: ["c.najera@tutrato.com.mx", "i.benumea@somostutrato.com"],
+            phones: ["5566117182", "5598043374"]
+        },
+        {
+            title: 'SRI',
+            description: 'Sistemas De Recuperación Integral S.A. De C.V. <br/><br/> Av. Instituto Politécnico Nacional No. Ext. 2021 No. Int. 4 Col. Lindavista Mun. Gustavo A. Madero C.P. 7300',
+            emails: ['jguzman@coefreex.com'],
+            phones: ["5593170914",
+                "4776431187",
+                "5578163641",
+                "5626520922",
+                "5529815629",
+                "5632551246",
+                "5616574455",
+                "5635310171",
+                "5566024202",
+                "5635310171",
+                "5518351712",
+                "5610364967"]
+        }
+    ];
+
+    const slides = [];
+    for (let i = 0; i < cards.length; i += 2) slides.push(cards.slice(i, i + 2));
 
     const handleOpenModal = (title) => {
-        setModalTitle(title);
-        setIsIgnea(title === 'Ignea'); // True si es "Ignea", false si es "Cmonit"
+        const data = cards.find(c => c.title === title);
+        setModalData(data);
         setIsModalOpen(true);
     };
 
@@ -22,97 +81,123 @@ const Offices = () => {
         setIsModalOpen(false);
     };
 
+    const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % slides.length);
+    const prevSlide = () => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
+    const goToSlide = (index) => setCurrentSlide(index);
+
+    // --- AUTO SLIDE CADA 5 SEGUNDOS, PAUSADO SI MODAL ESTÁ ABIERTO ---
+    useEffect(() => {
+        if (!isModalOpen) {
+            const interval = setInterval(() => {
+                nextSlide();
+            }, 5000);
+
+            return () => clearInterval(interval);
+        }
+    }, [currentSlide, isModalOpen]);
+    // -----------------------------------
+
     return (
         <div className="offices-section pt--120 pt_md--80 pt_sm--80" id='despachos'>
             <Container fluid="sm">
                 <Row className='rowOffices'>
                     <Col>
                         <h2>Despachos de cobranza</h2>
-                        <p>CREDIFOM S.A.P.I de C.V SOFOM E.N.R, informa al publico en general que cuenta con los siguientes despachos de cobranza, que gestionan nuestra cartera y están inscritos en el Registro de Despachos de Cobranza de la CONDUSEF: <a href='https://eduweb.condusef.gob.mx/redeco/wpresultados.aspx?0,CREDIFOM,,0,,,' target='_blank'>Resultados</a></p>
+                        <p>
+                            CREDIFOM S.A.P.I de C.V SOFOM E.N.R, informa al publico en general que cuenta con los siguientes despachos de cobranza, que gestionan nuestra cartera y están inscritos en el Registro de Despachos de Cobranza de la CONDUSEF:{" "}
+                            <a href='https://eduweb.condusef.gob.mx/redeco/wpresultados.aspx?0,CREDIFOM,,0,,,' target='_blank'>Resultados</a>
+                        </p>
                     </Col>
                     <Col className='listContact'>
-                        <div className='cardContact'>
-                            <div className='icon-wrapper'>
-                                <Image src={contactIcon} alt='Contact'></Image>
+                        <div className="slider-container">
+                            <div
+                                className="slider"
+                                style={{ transform: `translateX(-${currentSlide * 100}%)` }}
+                            >
+                                {slides.map((slide, idx) => (
+                                    <div key={idx} className="slide">
+                                        {slide.map((card, i) => (
+                                            <div key={i} className='cardContact'>
+                                                <div className='icon-wrapper'>
+                                                    <Image src={contactIcon} alt='Contact'></Image>
+                                                </div>
+                                                <h5>{card.title}</h5>
+                                                <p dangerouslySetInnerHTML={{ __html: card.description }}></p>
+                                                <button onClick={() => handleOpenModal(card.title)}>Contactar</button>
+                                            </div>
+                                        ))}
+                                    </div>
+                                ))}
                             </div>
-                            <h5>Ignea</h5>
-                            <p>Ignea Servicios y Consultoria, S.A. de C.V. <br></br><br></br> Juan Escutia No. 94, Col. Condesa, Alcaldía Cuauhtemoc, C.P. 03940</p>
-                            <button onClick={() => handleOpenModal('Ignea')}>Contactar</button>
-                        </div>
-                        <div className='cardContact'>
-                            <div className='icon-wrapper'>
-                                <Image src={contactIcon} alt='Contact'></Image>
+
+                            <button className='arrow left' onClick={prevSlide}>&lt;</button>
+                            <button className='arrow right' onClick={nextSlide}>&gt;</button>
+
+                            <div className='dots'>
+                                {slides.map((_, idx) => (
+                                    <span
+                                        key={idx}
+                                        className={currentSlide === idx ? 'dot active' : 'dot'}
+                                        onClick={() => goToSlide(idx)}
+                                    ></span>
+                                ))}
                             </div>
-                            <h5>Cmonit</h5>
-                            <p>Corporativo de Servicios Integrales RJG, S.A. de C.V. <br></br><br></br>  Calzada Vallejo No. 1758, Col. Santa Rosa, Alcaldía Gustavo A. Madero, C.P. 07620</p>
-                            <button onClick={() => handleOpenModal('Cmonit')}>Contactar</button>
                         </div>
                     </Col>
                 </Row>
             </Container>
 
             {/* Modal */}
-            {isModalOpen && (
+            {isModalOpen && modalData && (
                 <div className="modal-overlay" style={{
-                    position: 'fixed',
-                    top: 0,
-                    left: 0,
-                    right: 0,
-                    bottom: 0,
+                    position: 'fixed', top: 0, left: 0, right: 0, bottom: 0,
                     backgroundColor: 'rgba(0, 0, 0, 0.5)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    zIndex: '500',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: '500',
                 }}>
                     <div className="modal-content" style={{
-                        backgroundColor: 'white',
-                        padding: '24px 50px 60px 50px',
-                        borderRadius: '8px',
-                        width: '500px',
-                        textAlign: 'center',
-                  
+                        backgroundColor: 'white', padding: '24px 50px 60px 50px',
+                        borderRadius: '8px', width: '500px', textAlign: 'center',
+                        position: 'relative'
                     }}>
                         <button onClick={handleCloseModal} style={{
-                            position: 'absolute',
-                            top: '24px',
-                            right: '24px',
-                            background: 'none',
-                            border: 'none',
-                            fontSize: '16px',
-                            cursor: 'pointer',
+                            position: 'absolute', top: '24px', right: '24px',
+                            background: 'none', border: 'none', fontSize: '16px', cursor: 'pointer',
                             marginBottom: '16px'
                         }}>
                             <Image src={close} alt="Cerrar"></Image>
                         </button>
 
-                        {/* Contenido dinámico del modal */}
-                        {isIgnea ? (
-                            <>
-                                <h5 className='titleCard'>Contacta a Ignea</h5>
-                                <div className='itemCard item1'>
-                                    <p>Correo</p>
-                                    <a href='mailto:contacto@igneaservicios.com' target='_blank'>contacto@igneaservicios.com</a>
-                                </div>
-                                <div className='itemCard'>
-                                    <p>Teléfono</p>
-                                    <a href='tel:555586628815' target='_blank'>555586628815</a>
-                                </div>
-                            </>
-                        ) : (
-                            <>
-                                <h5 className='titleCard'>Contacta a Cmonit</h5>
-                                <div className='itemCard item1'>
-                                    <p>Correo</p>
-                                    <a href='mailto:administración@cmonit.com.mx' target='_blank'>administración@cmonit.com.mx</a>
-                                </div>
-                                <div className='itemCard'>
-                                    <p>Teléfonos</p>
-                                    <div className='listNumbers'>
-                                        <ContactNumbers />
+                        <h5 className='titleCard'>Contacta a {modalData.title}</h5>
+
+                        {/* Correos */}
+                        {modalData.emails && modalData.emails.length > 0 && (
+                            <div className='itemCard item1'>
+                                <p>Correo{modalData.emails.length > 1 ? 's' : ''}</p>
+                                {modalData.emails.map((email, index) => (
+                                    <div key={index}>
+                                        <a href={`mailto:${email}`} target='_blank'>{email}</a>
                                     </div>
+                                ))}
+                            </div>
+                        )}
+
+                        {/* Teléfonos */}
+                        {modalData.phones && modalData.phones.length > 0 ? (
+                            <div className='itemCard'>
+                                <p>Teléfono{modalData.phones.length > 1 ? 's' : ''}</p>
+                                {modalData.phones.map((phone, index) => (
+                                    <div key={index}>
+                                        <a href={`tel:${phone}`} target='_blank'>{phone}</a>
+                                    </div>
+                                ))}
+                            </div>
+                        ) : (
+                            <div className='itemCard'>
+                                <p>Teléfonos</p>
+                                <div className='listNumbers'>
+                                    <ContactNumbers />
                                 </div>
-                            </>
+                            </div>
                         )}
                     </div>
                 </div>
@@ -122,4 +207,3 @@ const Offices = () => {
 };
 
 export default Offices;
-

@@ -3,6 +3,7 @@
 
     .rowOffices {
         gap: 40px;
+        display: flex;
 
         @media #{$sm-layout} {
             flex-direction: column;
@@ -45,7 +46,7 @@
             border-radius: 16px;
 
             @media #{$sm-layout} {
-                width: auto;
+                width: 394px;
             }
 
             .icon-wrapper {
@@ -151,6 +152,79 @@
     .item1 {
         margin-bottom: 24px;
     }
+
+    .slider-container {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%;
+    }
+
+    .slide {
+        display: flex;
+        gap: 40px;
+        min-width: 100%;
+        justify-content: center;
+
+        @media #{$sm-layout} {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    .arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: #6A5CA3;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        cursor: pointer;
+        border-radius: 4px;
+        z-index: 10;
+    }
+
+    .arrow.left {
+        left: 10px;
+
+        @media #{$md-layout,$sm-layout} {
+            display: none;
+        }
+    }
+
+    .arrow.right {
+        right: 10px;
+
+        @media #{$md-layout,$sm-layout} {
+            display: none;
+        }
+    }
+
+    .dots {
+        display: flex;
+        justify-content: center;
+        margin-top: 24px;
+        gap: 8px;
+    }
+
+    .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: gray;
+        cursor: pointer;
+    }
+
+    .dot.active {
+        background: #483293;
+    }
+
+
 }
 
 .pt--120 {
