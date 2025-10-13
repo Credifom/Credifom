@@ -7,6 +7,9 @@ import close from '../../assets/img/offices/close.svg';
 
 import ContactNumbers from 'components/contact-numbers/ContactNumbers';
 
+import leftArrow from '../../assets/img/offices/arrow-left-s-line.svg';
+import rightArrow from '../../assets/img/offices/arrow-right-s-line.svg';
+
 const Offices = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [modalData, setModalData] = useState(null);
@@ -186,8 +189,13 @@ const Offices = () => {
                                 ))}
                             </div>
 
-                            <button className='arrow left' onClick={prevSlide}>&lt;</button>
-                            <button className='arrow right' onClick={nextSlide}>&gt;</button>
+                            {/* FLECHAS REEMPLAZADAS POR IMÁGENES */}
+                            <button className='arrow left' onClick={prevSlide}>
+                                <Image src={leftArrow} alt="Anterior" />
+                            </button>
+                            <button className='arrow right' onClick={nextSlide}>
+                                <Image src={rightArrow} alt="Siguiente" />
+                            </button>
 
                             <div className='dots'>
                                 {slides.map((_, idx) => (
