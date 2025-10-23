@@ -4,9 +4,7 @@ import Image from 'next/image';
 
 import contactIcon from '../../assets/img/offices/contactIcon.svg';
 import close from '../../assets/img/offices/close.svg';
-
 import ContactNumbers from 'components/contact-numbers/ContactNumbers';
-
 import leftArrow from '../../assets/img/offices/arrow-left-s-line.svg';
 import rightArrow from '../../assets/img/offices/arrow-right-s-line.svg';
 
@@ -16,6 +14,7 @@ const Offices = () => {
     const [currentSlide, setCurrentSlide] = useState(0);
     const [slides, setSlides] = useState([]);
     const sliderRef = useRef(null);
+    const intervalRef = useRef(null);
 
     const cards = [
         {
@@ -24,12 +23,6 @@ const Offices = () => {
             emails: ["lizcortes@recit.mx", "victor.fernandez@recit.mx"],
             phones: ["5587894721", "5586628815", "5563634196"]
         },
-        // {
-        //     title: 'Cmonit',
-        //     description: 'Corporativo de Servicios Integrales RJG, S.A. de C.V. <br/><br/> Calzada Vallejo No. 1758, Col. Santa Rosa, Alcaldía Gustavo A. Madero, C.P. 07620',
-        //     emails: ["administración@cmonit.com.mx"],
-        //     phones: ContactNumbers,
-        // },
         {
             title: 'Abogados y Consultores Asociados',
             description: 'Delgado Perdomo Virginia <br/><br/> Vicente Guerrero No. Ext. 3 Col. Santa Ana Tlapaltitlán Mun. Toluca C.P. 50160',
@@ -58,18 +51,11 @@ const Offices = () => {
             title: 'COEFREEX',
             description: 'Sistemas De Recuperación Integral S.A. De C.V. <br/><br/> Av. Instituto Politécnico Nacional No. Ext. 2021 No. Int. 4 Col. Lindavista Mun. Gustavo A. Madero C.P. 7300',
             emails: ['jguzman@coefreex.com'],
-            phones: ["5593170914",
-                "4776431187",
-                "5578163641",
-                "5626520922",
-                "5529815629",
-                "5632551246",
-                "5616574455",
-                "5635310171",
-                "5566024202",
-                "5635310171",
-                "5518351712",
-                "5610364967"]
+            phones: [
+                "5593170914", "4776431187", "5578163641", "5626520922",
+                "5529815629", "5632551246", "5616574455", "5635310171",
+                "5566024202", "5635310171", "5518351712", "5610364967"
+            ]
         }
     ];
 
@@ -77,47 +63,67 @@ const Offices = () => {
         const data = cards.find(c => c.title === title);
         setModalData(data);
         setIsModalOpen(true);
+        clearInterval(intervalRef.current);
     };
 
     const handleCloseModal = () => {
         setIsModalOpen(false);
+        restartAutoSlide();
     };
 
-    const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % slides.length);
-    const prevSlide = () => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
-    const goToSlide = (index) => setCurrentSlide(index);
-
-    // --- AUTO SLIDE CADA 5 SEGUNDOS, PAUSADO SI MODAL ESTÁ ABIERTO ---
-    useEffect(() => {
-        if (!isModalOpen) {
-            const interval = setInterval(() => {
-                nextSlide();
+    // ---- Función que reinicia el auto-slide ----
+    const restartAutoSlide = () => {
+        clearInterval(intervalRef.current);
+        if (!isModalOpen && slides.length > 0) {
+            intervalRef.current = setInterval(() => {
+                setCurrentSlide(prev => (prev + 1) % slides.length);
             }, 5000);
-
-            return () => clearInterval(interval);
         }
-    }, [currentSlide, isModalOpen]);
-    // -----------------------------------
+    };
 
-    // --- CALCULAR SLIDES DEPENDIENDO DE MOBILE O DESKTOP ---
+    // ---- Funciones de navegación manual con reinicio del temporizador ----
+    const nextSlide = () => {
+        setCurrentSlide(prev => (prev + 1) % slides.length);
+        restartAutoSlide();
+    };
+
+    const prevSlide = () => {
+        setCurrentSlide(prev => (prev - 1 + slides.length) % slides.length);
+        restartAutoSlide();
+    };
+
+    const goToSlide = (index) => {
+        setCurrentSlide(index);
+        restartAutoSlide();
+    };
+
+    // ---- Efecto de auto-slide (inicial y al abrir/cerrar modal) ----
+    useEffect(() => {
+        restartAutoSlide();
+        return () => clearInterval(intervalRef.current);
+    }, [slides, isModalOpen]);
+    // ------------------------------------------------------------
+
+    // --- Generar slides según ancho de pantalla ---
     useEffect(() => {
         const updateSlides = () => {
-            const isMobile = window.innerWidth <= 768; // tu breakpoint sm
+            const isMobile = window.innerWidth <= 768;
             const perSlide = isMobile ? 1 : 2;
             const newSlides = [];
             for (let i = 0; i < cards.length; i += perSlide) {
                 newSlides.push(cards.slice(i, i + perSlide));
             }
             setSlides(newSlides);
+            setCurrentSlide(0);
         };
 
         updateSlides();
         window.addEventListener('resize', updateSlides);
         return () => window.removeEventListener('resize', updateSlides);
     }, []);
-    // -----------------------------------
+    // ------------------------------------------------------------
 
-    // --- TOUCH EVENTS PARA SWIPE ---
+    // --- Swipe táctil ---
     useEffect(() => {
         const slider = sliderRef.current;
         if (!slider) return;
@@ -125,22 +131,12 @@ const Offices = () => {
         let startX = 0;
         let endX = 0;
 
-        const handleTouchStart = (e) => {
-            startX = e.touches[0].clientX;
-        };
-
-        const handleTouchMove = (e) => {
-            endX = e.touches[0].clientX;
-        };
-
+        const handleTouchStart = (e) => (startX = e.touches[0].clientX);
+        const handleTouchMove = (e) => (endX = e.touches[0].clientX);
         const handleTouchEnd = () => {
             const diff = startX - endX;
-            if (Math.abs(diff) > 50) { // umbral para swipe
-                if (diff > 0) {
-                    nextSlide();
-                } else {
-                    prevSlide();
-                }
+            if (Math.abs(diff) > 50) {
+                diff > 0 ? nextSlide() : prevSlide();
             }
         };
 
@@ -154,6 +150,7 @@ const Offices = () => {
             slider.removeEventListener('touchend', handleTouchEnd);
         };
     }, [slides]);
+    // ------------------------------------------------------------
 
     return (
         <div className="offices-section pt--120 pt_md--80 pt_sm--80" id='despachos'>
@@ -162,10 +159,11 @@ const Offices = () => {
                     <Col>
                         <h2>Despachos de cobranza</h2>
                         <p>
-                            CREDIFOM S.A.P.I de C.V SOFOM E.N.R, informa al publico en general que cuenta con los siguientes despachos de cobranza, que gestionan nuestra cartera y están inscritos en el Registro de Despachos de Cobranza de la CONDUSEF:{" "}
+                            CREDIFOM S.A.P.I de C.V SOFOM E.N.R, informa al público en general que cuenta con los siguientes despachos de cobranza, que gestionan nuestra cartera y están inscritos en el Registro de Despachos de Cobranza de la CONDUSEF:{" "}
                             <a href='https://eduweb.condusef.gob.mx/redeco/wpresultados.aspx?0,CREDIFOM,,0,,,' target='_blank'>Resultados</a>
                         </p>
                     </Col>
+
                     <Col className='listContact'>
                         <div className="slider-container">
                             <div
@@ -178,7 +176,7 @@ const Offices = () => {
                                         {slide.map((card, i) => (
                                             <div key={i} className='cardContact'>
                                                 <div className='icon-wrapper'>
-                                                    <Image src={contactIcon} alt='Contact'></Image>
+                                                    <Image src={contactIcon} alt='Contact' />
                                                 </div>
                                                 <h5>{card.title}</h5>
                                                 <p dangerouslySetInnerHTML={{ __html: card.description }}></p>
@@ -189,7 +187,7 @@ const Offices = () => {
                                 ))}
                             </div>
 
-                            {/* FLECHAS REEMPLAZADAS POR IMÁGENES */}
+                            {/* Flechas */}
                             <button className='arrow left' onClick={prevSlide}>
                                 <Image src={leftArrow} alt="Anterior" />
                             </button>
@@ -197,6 +195,7 @@ const Offices = () => {
                                 <Image src={rightArrow} alt="Siguiente" />
                             </button>
 
+                            {/* Dots */}
                             <div className='dots'>
                                 {slides.map((_, idx) => (
                                     <span
@@ -226,15 +225,14 @@ const Offices = () => {
                         <button onClick={handleCloseModal} style={{
                             position: 'absolute', top: '24px', right: '24px',
                             background: 'none', border: 'none', fontSize: '16px', cursor: 'pointer',
-                            marginBottom: '16px'
                         }}>
-                            <Image src={close} alt="Cerrar"></Image>
+                            <Image src={close} alt="Cerrar" />
                         </button>
 
                         <h5 className='titleCard'>Contacta a {modalData.title}</h5>
 
                         {/* Correos */}
-                        {modalData.emails && modalData.emails.length > 0 && (
+                        {modalData.emails?.length > 0 && (
                             <div className='itemCard item1'>
                                 <p>Correo{modalData.emails.length > 1 ? 's' : ''}</p>
                                 {modalData.emails.map((email, index) => (
@@ -246,7 +244,7 @@ const Offices = () => {
                         )}
 
                         {/* Teléfonos */}
-                        {modalData.phones && modalData.phones.length > 0 ? (
+                        {modalData.phones?.length > 0 ? (
                             <div className='itemCard'>
                                 <p>Teléfono{modalData.phones.length > 1 ? 's' : ''}</p>
                                 {modalData.phones.map((phone, index) => (
