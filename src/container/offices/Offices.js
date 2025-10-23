@@ -24,14 +24,14 @@ const Offices = () => {
             emails: ["lizcortes@recit.mx", "victor.fernandez@recit.mx"],
             phones: ["5587894721", "5586628815", "5563634196"]
         },
+        // {
+        //     title: 'Cmonit',
+        //     description: 'Corporativo de Servicios Integrales RJG, S.A. de C.V. <br/><br/> Calzada Vallejo No. 1758, Col. Santa Rosa, Alcaldía Gustavo A. Madero, C.P. 07620',
+        //     emails: ["administración@cmonit.com.mx"],
+        //     phones: ContactNumbers,
+        // },
         {
-            title: 'Cmonit',
-            description: 'Corporativo de Servicios Integrales RJG, S.A. de C.V. <br/><br/> Calzada Vallejo No. 1758, Col. Santa Rosa, Alcaldía Gustavo A. Madero, C.P. 07620',
-            emails: ["administración@cmonit.com.mx"],
-            phones: ContactNumbers,
-        },
-        {
-            title: 'Delgado',
+            title: 'Abogados y Consultores Asociados',
             description: 'Delgado Perdomo Virginia <br/><br/> Vicente Guerrero No. Ext. 3 Col. Santa Ana Tlapaltitlán Mun. Toluca C.P. 50160',
             emails: ['viky310372@hotmail.com'],
             phones: ["5555555555", "7221571282", "7228414988"]
@@ -49,13 +49,13 @@ const Offices = () => {
             phones: ["5568668300", "5543960352"]
         },
         {
-            title: 'Legons',
+            title: 'TUTRATO',
             description: 'Sistemas De Contacto Legons, S.A. De C.V. <br/><br/> Calle 13 No. Ext. 146 No. Int. 6 Col. Progreso Nacional Mun. Gustavo A. Madero C.P. 7600',
             emails: ["c.najera@tutrato.com.mx", "i.benumea@somostutrato.com"],
             phones: ["5566117182", "5598043374"]
         },
         {
-            title: 'SRI',
+            title: 'COEFREEX',
             description: 'Sistemas De Recuperación Integral S.A. De C.V. <br/><br/> Av. Instituto Politécnico Nacional No. Ext. 2021 No. Int. 4 Col. Lindavista Mun. Gustavo A. Madero C.P. 7300',
             emails: ['jguzman@coefreex.com'],
             phones: ["5593170914",
