@@ -101,6 +101,12 @@
           background: nth($colorList, $i);
           color: #fff;
         }
+
+        &.bk-btn-secondary {
+          background:#fff;
+          color: nth($colorList, $i);
+          border: 2px solid nth($colorList, $i);
+        }
       }
     }
 

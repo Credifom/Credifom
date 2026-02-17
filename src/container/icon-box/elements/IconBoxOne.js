@@ -9,9 +9,9 @@ const IconBoxOne = () => {
                 <h2 className='text-center mb--60'>Visítanos en nuestras 4 sucursales</h2>
                 <Row className='row-icon-box-locations'>
                     {iconBoxData.map(iconbox => (
-                        <Col key={iconbox.id}>
+                        <div key={iconbox.id} className='icon-box-wrapper'>
                             <IconBoxItemOne data={iconbox} border={false} padding={true} showBtn={true} iconType={"img"} />
-                        </Col>
+                        </div>
                     ))}
                 </Row>
             </Container>

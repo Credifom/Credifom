@@ -2,14 +2,30 @@
     Icon Boxes 
 ========================*/
 
-.row-icon-box-locations {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  grid-gap: 31px;
+// .row-icon-box-locations {
+//   display: grid;
+//   grid-template-columns: 1fr 1fr 1fr 1fr;
+//   grid-gap: 31px;
 
-  @media #{$sm-layout} {
-    grid-template-columns: 1fr;
+//   @media #{$sm-layout} {
+//     grid-template-columns: 1fr;
+//   }
+// }
+
+.row-icon-box-locations {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+
+  .icon-box-wrapper{
+    max-width: 394px;
   }
+
+   @media #{$sm-layout} {
+    flex-direction: column;
+  }
+
 }
 
 .icon-box-locations {

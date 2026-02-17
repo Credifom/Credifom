@@ -264,6 +264,10 @@ button {
       line-height: 62px;
       font-size: 22px;
       font-weight: 700;
+
+      @media #{$sm-layout} {
+      padding: 0 18px;
+}
     }
 
     &:hover {

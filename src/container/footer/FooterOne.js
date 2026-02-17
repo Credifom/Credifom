@@ -1,11 +1,15 @@
-import Link from 'next/link';
+// import Link from 'next/link';
 import { Row, Col, Container } from 'react-bootstrap';
-import Copyright from "components/footer/Copyright";
+// import Copyright from "components/footer/Copyright";
 // import ContactFormTwo from 'components/forms/ContactFormTwo';
 import ContactFormFour from 'components/forms/ContactFormFour';
 import thumb1 from '../../../public/img/icons/email.svg';
 import thumb2 from '../../../public/img/icons/phone.svg';
 import AboutThumbOne from 'components/about-us/thumbnail/AboutThumbOne';
+
+import thumb from '../../../public/img/about/burologo.png'
+import Image from 'next/image';
+
 
 const FooterOne = ({ formData, setFormData, submit, setCities }) => {
     return (
@@ -68,7 +72,55 @@ const FooterOne = ({ formData, setFormData, submit, setCities }) => {
                     <Row className="align-items-center">
                         <Col xs={12}>
                             <div className="copyright-right">
-                                <Copyright />
+
+                                <p>
+                                    CREDIFOM S.A.P.I de C.V SOFOM E.N.R para su constitución y operación en tal carácter, no requiere de autorización de la Secretaría de Hacienda y Crédito Público, no obstante se encuentra sujeta a la supervisión de la Comisión Nacional Bancaria y de valores, únicamente para efectos de lo dispuesto por el artículo 56 de la Ley General de Organizaciones y Actividades Auxiliares del crédito.
+                                    Consulta nuestro <a href="/aviso-de-privacidad" target="_blank" rel="noopener noreferrer">Aviso de Privacidad</a> | <a href="http://www.amden.org.mx/codigo-de-etica.html" target="_blank" rel="noopener noreferrer">Código de ética de la AMDEM</a> | <a href="https://www.condusef.gob.mx" target="_blank" rel="noopener noreferrer">CONSUCEF</a> | <a href="/CODIGO_DE_ÉTICA_CREDIFOM_Público.pdf" target="_blank" rel="noopener noreferrer">Código de ética de Credifom</a>.
+                                </p>
+                            </div>
+                        </Col>
+                    </Row>
+                </div>
+
+                <div className="copyright">
+                    <Row className="align-items-center">
+                        <Col xs={12}>
+                            <div className="copyright-right">
+                                <p>
+                                    COMISIONES <br />
+                                    CREDIFOM, S.A.P.I. de C.V., SOFOM, E.N.R., no contempla el cobro de comisión alguna en sus contratos de crédito.
+                                </p>
+                            </div>
+                        </Col>
+                    </Row>
+                </div>
+
+                <div className="copyright">
+                    <Row className="align-items-center">
+                        <Col xs={12}>
+                            <div className='copy-img'>
+                                <div className="copyright-right">
+                                    <p>
+                                        BURÓ DE ENTIDADES <br />
+                                        "El Buró de Entidades Financieras contiene información de CREDIFOM, S.A.P.I. DE C.V., SOFOM, E.N.R. sobre las características de nuestros productos y nuestro desempeño frente a los Usuarios en la prestación de servicios. Te invitamos a consultarlo en la página <a href="https://www.buro.gob.mx/" target="_blank" rel="noopener noreferrer">https://www.buro.gob.mx/</a> o en nuestra página de internet <a href="https://credifom.com.mx" target="_blank" rel="noopener noreferrer">https://credifom.com.mx</a>"
+                                    </p>
+                                </div>
+
+                                <Image src={thumb} alt="Buró" />
+
+                            </div>
+
+                        </Col>
+                    </Row>
+                </div>
+
+                <div className="copyright last-copy">
+                    <Row className="align-items-center">
+                        <Col xs={12}>
+                            <div className="copyright-right">
+                                <p>
+                                    <a href="/FichasTecnicas.pdf" target="_blank" rel="noopener noreferrer">Fichas técnicas</a>
+                                </p>
                             </div>
                         </Col>
                     </Row>

@@ -5,11 +5,11 @@ import iconBoxData from '../../data/icon-box/IconBoxOne.json';
 
 const AboutOne = () => {
     return (
-        <div className="about-area-one bg_color--1 pt--120 pt_md--80 pt_sm--80" id='nosotros' style={{scrollMarginTop:"40px"}}>
+        <div className="about-area-one bg_color--1 pt--120 pt_md--80 pt_sm--80" id='nosotros' style={{ scrollMarginTop: "40px" }}>
             <Container fluid="sm">
                 <Row>
                     <Col lg={4}>
-                        <div className="about-inner authentic-about pr--30">
+                        <div className="about-inner authentic-about pr--30 pr_sm--0">
                             <h2 className="heading heading-h2 heading-font wow move-up">
                                 Créditos de nómina
                             </h2>
@@ -20,14 +20,27 @@ const AboutOne = () => {
 
                             <div className="bk-separator--40" />
 
-                            <Button
-                                type={'link'}
-                                btnText={'Contacto'}
-                                btnLink={'#contacto'}
-                                size={'lg'}
-                                color={'theme'}
-                                btnStyle={'rounded'}
-                            />
+                            <div className="about-btn-wrapper">
+                                <Button
+                                    type={'link'}
+                                    btnText={'Contacto'}
+                                    btnLink={'#contacto'}
+                                    size={'lg'}
+                                    color={'theme'}
+                                    btnStyle={'rounded'}
+                                />
+
+                                <Button
+                                    type={'link'}
+                                    linkType={'external'}
+                                    btnText={'Fichas técnicas de producto'}
+                                    btnLink={'/FichasTecnicas.pdf'}
+                                    size={'lg'}
+                                    color={'secondary'}
+                                    btnStyle={'rounded'}
+                                />
+                            </div>
+
                         </div>
                     </Col>
 

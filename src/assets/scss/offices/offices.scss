@@ -193,7 +193,7 @@
         left: 10px;
 
         @media #{$md-layout,$sm-layout} {
-         display: none;
+            display: none;
         }
     }
 
@@ -201,7 +201,7 @@
         right: 10px;
 
         @media #{$md-layout,$sm-layout} {
-           display: none;
+            display: none;
         }
     }
 
@@ -225,6 +225,18 @@
     }
 
 
+
+    .legals-wrapper {
+        padding-top: 40px;
+        border-top: 1px solid #B3A7FF;
+
+        p {
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+        }
+    }
 }
 
 .pt--120 {

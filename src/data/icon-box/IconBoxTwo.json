@@ -14,21 +14,5 @@
     "icon": "location.svg",
     "btnText": "Llámanos 800 703 7623",
     "btnLink": "tel:800 703 7623"
-  },
-  {
-    "id": 3,
-    "title": "Ensenada",
-    "content": "Jose María Izazaga 65, Planta Baja Isabel la Católica, Ciudad de México, C.P. 06090",
-    "icon": "location.svg",
-    "btnText": "Llámanos 800 703 7623",
-    "btnLink": "tel:800 703 7623"
-  },
-  {
-    "id": 4,
-    "title": "Tabasco",
-    "content": "Av. Paseo Tabasco 114, Local 4, Col. Centro Delegacional 1, Centro, Tabasco, C.P. 86077",
-    "icon": "location.svg",
-    "btnText": "Llámanos 800 703 7623",
-    "btnLink": "tel:800 703 7623"
   }
 ]
