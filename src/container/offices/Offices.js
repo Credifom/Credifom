@@ -215,7 +215,7 @@ const Offices = () => {
                             <p>
                                 Los Despachos de Cobranza sólo pueden realizar gestiones de cobro entre las 8:00 y las 21:00 horas de acuerdo con los husos horarios de la persona a quien se busque.
                                 <br /><br />
-                                Cualquier convenio de pago y los pagos por recuperación sólo pueden ser celebrados y recibidos directamente por CREDIFOM, por lo que los Despachos de Cobranza no están autorizados para recibir pago alguno."
+                                Cualquier convenio de pago y los pagos por recuperación sólo pueden ser celebrados y recibidos directamente por CREDIFOM, por lo que los Despachos de Cobranza no están autorizados para recibir pago alguno.
                                 <br /><br />
                                 Nuestros clientes pueden solicitar la información detallada de los Despachos de Cobranza en el área de recepción de nuestras sucursales.
                             </p>
