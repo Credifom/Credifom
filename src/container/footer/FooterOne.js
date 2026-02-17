@@ -102,7 +102,7 @@ const FooterOne = ({ formData, setFormData, submit, setCities }) => {
                                 <div className="copyright-right">
                                     <p>
                                         BURÓ DE ENTIDADES <br />
-                                        &quot;El Buró de Entidades Financieras contiene información de CREDIFOM, S.A.P.I. DE C.V., SOFOM, E.N.R. sobre las características de nuestros productos y nuestro desempeño frente a los Usuarios en la prestación de servicios. Te invitamos a consultarlo en la página <a href="https://www.buro.gob.mx/" target="_blank" rel="noopener noreferrer">https://www.buro.gob.mx/</a> o en nuestra página de internet <a href="https://credifom.com.mx" target="_blank" rel="noopener noreferrer">https://credifom.com.mx</a>&quot;
+                                        El Buró de Entidades Financieras contiene información de CREDIFOM, S.A.P.I. DE C.V., SOFOM, E.N.R. sobre las características de nuestros productos y nuestro desempeño frente a los Usuarios en la prestación de servicios. Te invitamos a consultarlo en la página <a href="https://www.buro.gob.mx/" target="_blank" rel="noopener noreferrer">https://www.buro.gob.mx/</a> o en nuestra página de internet <a href="https://credifom.com.mx" target="_blank" rel="noopener noreferrer">https://credifom.com.mx</a>
                                     </p>
                                 </div>
 
