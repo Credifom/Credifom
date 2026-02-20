@@ -20,6 +20,16 @@
   margin-bottom: 28px;
 }
 
+.brand-wrapper{
+  .brand__list{
+    img{
+      width: auto;
+      height: auto;
+      max-height: 100%;
+    }
+  }
+}
+
 .brook-brand-area {
   &.bg-shape {
     background-image: url(../../img/slider/revolution/slider-4.png);
