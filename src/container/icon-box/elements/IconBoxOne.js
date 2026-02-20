@@ -6,7 +6,7 @@ const IconBoxOne = () => {
     return (
         <div className="icon-box-locations ptb--120 ptb-md--80 ptb-sm--80" id="sucursales" style={{scrollMarginTop:"40px"}}>
             <Container fluid="sm">
-                <h2 className='text-center mb--60'>Visítanos en nuestras 4 sucursales</h2>
+                <h2 className='text-center mb--60'>Visítanos en nuestras sucursales</h2>
                 <Row className='row-icon-box-locations'>
                     {iconBoxData.map(iconbox => (
                         <div key={iconbox.id} className='icon-box-wrapper'>
