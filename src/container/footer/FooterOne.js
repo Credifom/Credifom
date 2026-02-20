@@ -117,9 +117,13 @@ const FooterOne = ({ formData, setFormData, submit, setCities }) => {
                 <div className="copyright last-copy">
                     <Row className="align-items-center">
                         <Col xs={12}>
-                            <div className="copyright-right">
+                            <div className="copyright-right bottom-links">
                                 <p>
                                     <a href="/FichasTecnicas.pdf" target="_blank" rel="noopener noreferrer">Fichas técnicas</a>
+                                </p>
+
+                                <p>
+                                    <a href="/Buro.Ent.Fin(InfoRelevante).pdf" target="_blank" rel="noopener noreferrer">Buró de Entidades Financieras</a>
                                 </p>
                             </div>
                         </Col>
