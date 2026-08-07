@@ -25,7 +25,7 @@ const PopupForm = ({ formData, setFormData, cities }) => {
                     <button className="search-close" onClick={() => {
                         closeSearchPopup();
                     }} />
-                    <h3 className="text-center">Comparte tus datos para obtener tu simulación</h3>
+                    <h3 className="text-center">Comparte tus datos para un ejemplo de crédito</h3>
                 </div>
                 <div className="search-content">
                     <ContactFormThree formData={formData} setFormData={setFormData} cities={cities}/>

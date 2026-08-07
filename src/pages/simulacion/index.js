@@ -28,7 +28,7 @@ export default function Simulacion() {
     return (
         <>
             <Head>
-                <title>Simulación de crédito | Credifom</title>
+                <title>Ejemplo de credito | Credifom</title>
             </Head>
 
             <LayoutDefault className="template-color-1 template-font-1 bg_color--1" unshowPopForm={true}>
