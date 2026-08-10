@@ -105,15 +105,29 @@ const FooterOne = ({ formData, setFormData, submit, setCities }) => {
                                         El Buró de Entidades Financieras contiene información de CREDIFOM, S.A.P.I. DE C.V., SOFOM, E.N.R. sobre las características de nuestros productos y nuestro desempeño frente a los Usuarios en la prestación de servicios. Te invitamos a consultarlo en la página <a href="https://www.buro.gob.mx/" target="_blank" rel="noopener noreferrer">https://www.buro.gob.mx/</a> o en nuestra página de internet <a href="https://credifom.com.mx" target="_blank" rel="noopener noreferrer">https://credifom.com.mx</a>
                                     </p>
                                 </div>
-
+                     
                                 <Image src={thumb} alt="Buró" />
 
                             </div>
 
                         </Col>
                     </Row>
+                    
                 </div>
-
+                 <div className="copyright">
+                       <Row className="align-items-center">
+                         <Col xs={12}>
+                            <div className="copyright-right">
+                               <p>
+                    Unidad Especializada de Atención a Usuarios de CREDIFOM: Teléfonos 55 4742 3960, en un horario de 10:00 a 17:00 horas; dirección de correo electrónico <a href="mailto:une@credifom.com.mx">une@credifom.com.mx</a>.
+                                </p>
+                                   <p>
+                                     CONDUSEF: Teléfonos 55 5340 0999 o 800-999-8080 (lada sin costo), página de Internet <a href="https://www.condusef.gob.mx" target="_blank" rel="noopener noreferrer">www.condusef.gob.mx</a>.
+                                         </p>
+                                                </div>
+                                               </Col>
+                                              </Row>
+                                            </div>
                 <div className="copyright last-copy">
                     <Row className="align-items-center">
                         <Col xs={12}>
@@ -129,6 +143,7 @@ const FooterOne = ({ formData, setFormData, submit, setCities }) => {
                         </Col>
                     </Row>
                 </div>
+                
             </Container>
         </footer>
     );

@@ -28,7 +28,7 @@ const ResultsOne = ({ money, fortnightly, city }) => {
     return (
         <div className="results-section pt--150 pt_md--100 pt_sm--100">
             <Container fluid="sm">
-                <h2 className='text-center heading-h2'>Simulación de crédito</h2>
+                <h2 className='text-center heading-h2'>Ejemplo de Crédito</h2>
                 <Row className='d-flex justify-content-center'>
                     <div className='d-flex flex-column data-calculated'>
                         <div className='d-flex justify-content-between element'>
@@ -47,10 +47,7 @@ const ResultsOne = ({ money, fortnightly, city }) => {
                             <p>Tasa de interes mensual</p>
                             <p className='result-number'>{tasaIM}</p>
                         </div>
-                        <div className='d-flex justify-content-between element'>
-                            <p>CAT</p>
-                            <p className='result-number'>{cat}</p>
-                        </div>
+                        
                     </div>
                 </Row>
             </Container>
