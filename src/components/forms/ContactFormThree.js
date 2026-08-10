@@ -189,7 +189,7 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                             id={'submit_btn'}
                             name={'submit_btn'}
                             type={'submit'}
-                            value={'Simular mi crédito'}
+                            value={'Ver ejemplo'}
                             className=""
                         />
                     </Col>
