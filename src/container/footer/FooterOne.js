@@ -122,7 +122,7 @@ const FooterOne = ({ formData, setFormData, submit, setCities }) => {
                     Unidad Especializada de Atención a Usuarios de CREDIFOM: Teléfonos 55 4742 3960, en un horario de 10:00 a 17:00 horas; dirección de correo electrónico <a href="mailto:une@credifom.com.mx">une@credifom.com.mx</a>.
                                 </p>
                                    <p>
-                                     CONDUSEF: Teléfonos 55 5340 0999 o 800-999-8080 (lada sin costo), página de Internet <a href="https://www.condusef.gob.mx" target="_blank" rel="noopener noreferrer">www.condusef.gob.mx</a>.
+                                     CONDUSEF: Teléfonos 55 5340 0999 o 800 999 8080 (lada sin costo), página de Internet <a href="https://www.condusef.gob.mx" target="_blank" rel="noopener noreferrer">www.condusef.gob.mx</a>.
                                          </p>
                                                 </div>
                                                </Col>
