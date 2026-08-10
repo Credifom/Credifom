@@ -39,6 +39,15 @@ const AboutOne = () => {
                                     color={'secondary'}
                                     btnStyle={'rounded'}
                                 />
+                                <Button
+                                  type={'link'}
+                                  linkType={'external'}
+                                  btnText={'Características del producto'}
+                                  btnLink={'/Caracteristicas_Producto.pdf'}
+                                  size={'lg'}
+                                  color={'secondary'}
+                                  btnStyle={'rounded'}
+                                  />
                             </div>
 
                         </div>
