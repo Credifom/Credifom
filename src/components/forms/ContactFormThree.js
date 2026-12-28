@@ -1,41 +1,66 @@
 import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useRef } from "react";
+import { useRouter } from 'next/router'
 import emailjs from '@emailjs/browser';
 
 const ContactFormThree = ({ formData, setFormData, cities }) => {
 
+    const router = useRouter();
     const form = useRef();
-    const [status, setStatus] = useState('idle')
+
+    // const [formData, setFormData] = useState({
+    //     city: '',
+    //     name: '',
+    //     lastName: '',
+    //     email: '',
+    //     phoneNumber: ''
+    // });
 
     var values = ['24', '36', '48', '72', '96']
 
-    // Cada vez que se abre la ventana desde "Conoce tu crédito" se muestra el formulario de nuevo
+
     useEffect(() => {
-        setStatus('idle')
-    }, [cities])
+        if (values.includes(formData.fortnightly)) {
+            console.log(formData)
+
+
+            formData.name === '' || formData.lastname === '' || formData.phonenumber === '' || formData.email === '' ?
+                null
+                :
+                emailjs.sendForm('service_dqlz2hg', 'template_yikjr27', form.current, 'Vs7RzXK3ln-XtDheJ')
+                    .then((result) => {
+                        console.log(result.text);
+                      
+                    }, (error) => {
+                        console.log(error.text);
+                    
+                    });
+              
+
+            const body = document.querySelector('body');
+            const html = document.querySelector('html');
+            body.classList.remove('page-search-popup-opened');
+            html.style.overflow = "auto"
+            router.push({
+                pathname: '/simulacion',
+                query: { monto: formData.money, plazo: formData.fortnightly, ciudad: 'cdmx' }
+            })
+        }
+    }, [formData])
 
     const onSubmit = (e) => {
+        // display form data on success
         e.preventDefault();
-        if (status === 'sending') return
-
-        setStatus('sending')
-        emailjs.sendForm('service_dqlz2hg', 'template_yikjr27', form.current, 'Vs7RzXK3ln-XtDheJ')
-            .then(() => {
-                form.current.reset()
-                setStatus('sent')
-            }, (error) => {
-                console.log(error.text);
-                setStatus('error')
-            });
+        setFormData({
+            ...formData,
+            fortnightly: values[formData.fortnightly]
+        })
     }
 
     return (
         <div className="contact-form">
-            {status === 'sent' &&
-                <p className="text-center">¡Gracias! Un asesor te contactará pronto.</p>
-            }
-            <form onSubmit={onSubmit} ref={form} id="form-three" className={status === 'sent' ? 'd-none' : ''}>
+            <form onSubmit={onSubmit} ref={form} id="form-three">
                 <Row>
                     <Col xs={12} className="mt--24 d-none">
                         <Input
@@ -58,14 +83,14 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                             type={'text'}
                             placeholder={'fortnightly'}
                             required={true}
-                            value={values[formData.fortnightly]}
+                            value={formData.fortnightly}
                             onChange={(event) => {
                                 setFormData({ ...formData, fortnightly: event.target.value })
                             }}
                         />
                     </Col>
 
-                    <Col xs={12}>
+                    <Col xs={12} className="mt--24">
                         <Input
                             id={'name'}
                             name={'name'}
@@ -127,12 +152,6 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                             <p>Acepto el <a href="/aviso-de-privacidad" target="_blank" rel="noopener noreferrer" className="form-popup-link">aviso de privacidad</a></p>
                         </label>
                     </Col>
-
-                    {status === 'error' &&
-                        <Col xs={12} className="mt--24 text-center">
-                            <p>No pudimos enviar tus datos. Intenta de nuevo.</p>
-                        </Col>
-                    }
 
                     <Col xs={12} className="mt--34 text-center">
                         <Input
