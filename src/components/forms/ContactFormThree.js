@@ -1,98 +1,42 @@
 import { Col, Row } from "react-bootstrap";
 import Input from "components/input";
 import { useEffect, useState, useRef } from "react";
-import { useRouter } from 'next/router'
 import emailjs from '@emailjs/browser';
 
 const ContactFormThree = ({ formData, setFormData, cities }) => {
 
-    const router = useRouter();
     const form = useRef();
-
-    // const [formData, setFormData] = useState({
-    //     city: '',
-    //     name: '',
-    //     lastName: '',
-    //     email: '',
-    //     phoneNumber: ''
-    // });
+    const [status, setStatus] = useState('idle')
 
     var values = ['24', '36', '48', '72', '96']
-    const [places] = useState(require('data/results/places.json'));
 
-
+    // Cada vez que se abre la ventana desde "Conoce tu crédito" se muestra el formulario de nuevo
     useEffect(() => {
-        if (values.includes(formData.fortnightly)) {
-            console.log(formData)
-
-
-            formData.name === '' || formData.lastname === '' || formData.phonenumber === '' || formData.email === '' || formData.city === '' ?
-                null
-                :
-                emailjs.sendForm('service_dqlz2hg', 'template_yikjr27', form.current, 'Vs7RzXK3ln-XtDheJ')
-                    .then((result) => {
-                        console.log(result.text);
-                      
-                    }, (error) => {
-                        console.log(error.text);
-                    
-                    });
-              
-
-            const body = document.querySelector('body');
-            const html = document.querySelector('html');
-            body.classList.remove('page-search-popup-opened');
-            html.style.overflow = "auto"
-            const place = places.find(element => element.city === formData.city)
-            router.push({
-                pathname: '/simulacion',
-                query: { monto: formData.money, plazo: formData.fortnightly, ciudad: place.archive }
-            })
-        }
-    }, [formData])
+        setStatus('idle')
+    }, [cities])
 
     const onSubmit = (e) => {
-        // display form data on success
         e.preventDefault();
-        setFormData({
-            ...formData,
-            fortnightly: values[formData.fortnightly]
-        })
+        if (status === 'sending') return
+
+        setStatus('sending')
+        emailjs.sendForm('service_dqlz2hg', 'template_yikjr27', form.current, 'Vs7RzXK3ln-XtDheJ')
+            .then(() => {
+                form.current.reset()
+                setStatus('sent')
+            }, (error) => {
+                console.log(error.text);
+                setStatus('error')
+            });
     }
 
     return (
         <div className="contact-form">
-            <form onSubmit={onSubmit} ref={form} id="form-three">
+            {status === 'sent' &&
+                <p className="text-center">¡Gracias! Un asesor te contactará pronto.</p>
+            }
+            <form onSubmit={onSubmit} ref={form} id="form-three" className={status === 'sent' ? 'd-none' : ''}>
                 <Row>
-                    <Col xs={12}>
-                        <select name="city" id="city" required defaultValue={'DEFAULT'}
-                            onChange={(event) => {
-                                setFormData({ ...formData, city: event.target.value })
-                            }}
-                        >
-                            <option value="DEFAULT" disabled>Ciudad</option>
-                            {
-                                cities.map((element, key) => (
-                                    <option key={key} value={element.city}>{element.city}</option>
-                                ))
-                            }
-                            {/* <option value="Ensenada">Ensenada</option>
-                            <option value="Tijuana">Tijuana</option> */}
-                            {/* <option value="EDOMEX">EDOMEX</option>
-                            <option value="Veracruz">Veracruz</option>
-                            <option value="Oaxaca">Oaxaca</option>
-                            <option value="Tabasco">Tabasco</option>
-                            <option value="TEPJF">TEPJF</option>
-                            <option value="INDAABIN">INDAABIN</option>
-                            <option value="Mexicali">Mexicali</option>
-                            <option value="ISSEMYM">ISSEMYM</option>
-                            <option value="Sinaloa">Sinaloa</option>
-                            <option value="Guerrero">Guerrero</option>
-                            <option value="Baja California">Baja California</option>
-                            <option value="Sonora">Sonora</option> */}
-                        </select>
-                    </Col>
-
                     <Col xs={12} className="mt--24 d-none">
                         <Input
                             id={'money'}
@@ -114,14 +58,14 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                             type={'text'}
                             placeholder={'fortnightly'}
                             required={true}
-                            value={formData.fortnightly}
+                            value={values[formData.fortnightly]}
                             onChange={(event) => {
                                 setFormData({ ...formData, fortnightly: event.target.value })
                             }}
                         />
                     </Col>
 
-                    <Col xs={12} className="mt--24">
+                    <Col xs={12}>
                         <Input
                             id={'name'}
                             name={'name'}
@@ -183,6 +127,12 @@ const ContactFormThree = ({ formData, setFormData, cities }) => {
                             <p>Acepto el <a href="/aviso-de-privacidad" target="_blank" rel="noopener noreferrer" className="form-popup-link">aviso de privacidad</a></p>
                         </label>
                     </Col>
+
+                    {status === 'error' &&
+                        <Col xs={12} className="mt--24 text-center">
+                            <p>No pudimos enviar tus datos. Intenta de nuevo.</p>
+                        </Col>
+                    }
 
                     <Col xs={12} className="mt--34 text-center">
                         <Input

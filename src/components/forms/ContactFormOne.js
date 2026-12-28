@@ -114,7 +114,7 @@ const ContactFormOne = ({formData, setFormData, setCities}) => {
                             id={'submit_btn'}
                             name={'submit_btn'}
                             type={'submit'}
-                            value={'Solicitar crédito'}
+                            value={'Conoce tu crédito'}
                         />
                     </Col>
                 </Row>
