@@ -1,55 +1,39 @@
-import { useEffect, useState } from 'react';
 import { Container, Row } from 'react-bootstrap';
 
-const ResultsOne = ({ money, fortnightly, city }) => {
+const datos = [
+    ['Monto solicitado', '$25,000.00'],
+    ['Plazo', '24 quincenas'],
+    ['Pago quincenal aproximado', '$1,462.17'],
+    ['Tasa de interés mensual', '2.900%'],
+    ['CAT sin IVA', '82.62%'],
+]
 
-    const [cityData] = useState(require(`data/results/${city}.json`));
-    const [places] = useState(require('data/results/places.json'));
-
-    const [pagoQuin, setPagoQuin] = useState(0)
-    const [tasaIM, setTasaIM] = useState(0)
-    const [cat, setCat] = useState(0)
-
-    useEffect(() => {
-        // const greaterThanTen = places.filter(element => element.amountMin <= money && element.amountMax >= money && element.terms.includes(parseInt(fortnightly)));
-        // console.log(greaterThanTen)
-
-        const number = parseFloat(money);
-        const formatNumber = number.toLocaleString("en-US") + ".00";
-
-        const montoJSON = cityData[formatNumber]
-        const dataCity = places.find(element => element.archive === city)
-        setPagoQuin(montoJSON["pago quincena "+ fortnightly])
-        setTasaIM(dataCity.monthlyInterestRate)
-        setCat(dataCity.catPerTerm[fortnightly])
-
-    }, [])
-
+const ResultsOne = () => {
     return (
         <div className="results-section pt--150 pt_md--100 pt_sm--100">
             <Container fluid="sm">
                 <h2 className='text-center heading-h2'>Ejemplo de Crédito</h2>
                 <Row className='d-flex justify-content-center'>
                     <div className='d-flex flex-column data-calculated'>
-                        <div className='d-flex justify-content-between element'>
-                            <p>Monto solicitado</p>
-                            <p className='result-number'>${(parseInt(money)).toLocaleString("en-US")+".00"}</p>
-                        </div>
-                        <div className='d-flex justify-content-between element'>
-                            <p>Plazo</p>
-                            <p className='result-number'>{fortnightly} quincenas</p>
-                        </div>
-                        <div className='d-flex justify-content-between element'>
-                            <p>Pago quincenal aproximado</p>
-                            <p className='result-number'>${pagoQuin}</p>
-                        </div>
-                        <div className='d-flex justify-content-between element'>
-                            <p>Tasa de interes mensual</p>
-                            <p className='result-number'>{tasaIM}</p>
-                        </div>
-                        
+                        {datos.map(([nombre, valor]) => (
+                            <div className='d-flex justify-content-between element' key={nombre}>
+                                <p>{nombre}</p>
+                                <p className='result-number'>{valor}</p>
+                            </div>
+                        ))}
                     </div>
                 </Row>
+                <div className='text-center pt--40'>
+                    <a
+                        href="/TABLA_AMORTIZACION.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn text-white px-4 py-3"
+                        style={{ backgroundColor: '#483296', fontSize: '18px', fontWeight: 700 }}
+                    >
+                        Conoce la tabla de amortización
+                    </a>
+                </div>
             </Container>
         </div>
     );
